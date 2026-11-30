@@ -9,3 +9,18 @@ a.language-switch:hover, a.language-switch:focus-visible { text-decoration: unde
   html[lang="en"] nav .logo { min-width: 0; }
   html[lang="en"] .nav-links { flex-shrink: 0; }
 }
+@media (max-width: 520px) {
+  #nav .nav-inner:has(> .nav-right) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 5px 10px;
+    height: auto;
+    padding-block: 7px;
+  }
+  #nav .nav-right { display: contents; }
+  #nav .nav-inner:has(> .nav-right) > .logo { grid-area: 1 / 1; }
+  #nav .nav-right .language-switch { grid-area: 1 / 2; justify-self: end; }
+  #nav .nav-right .nav-search { grid-area: 2 / 1; width: 100%; max-width: none; }
+  #nav .nav-right .nav-setup { grid-area: 2 / 2; justify-self: end; }
+}
