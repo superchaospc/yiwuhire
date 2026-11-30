@@ -1,8 +1,8 @@
-# 跨境资源站 · 中英文公开测试站
+# Cross-Border Resource Hub · English preview
 
-[中文首页](https://yiwuhire.com/) · [English](https://yiwuhire.com/en/) · [跨境资源站正式站](https://kjzyz.com/)
+[English homepage](https://yiwuhire.com/) · [Original Chinese site](https://kjzyz.com/)
 
-根目录是跨境资源站的中文测试版本，`en/` 下是对应的英文页面。页面由 GitHub Pages 从本仓库的 main 分支发布。测试页带有 noindex 标记。中文测试页使用正式中文页作为 canonical。
+GitHub Pages serves the English preview from the root of the main branch. Old /en/ links redirect to their matching root pages. The preview uses noindex.
 
 以下为此前在本域名测试的厨具站记录。
 

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>如何使用专线 VPN — 跨境资源站 · kjzyz.com</title>
-<meta name="description" content="跨境资源站使用教程，覆盖 Windows、Android、iOS / Mac 全平台 VPN 客户端配置指南。">
+<title>How to Connect to a Dedicated VPN | Cross-Border Resource Hub</title>
+<meta name="description" content="Set up a VPN client on Windows, Android, iOS, or Mac with the Cross-Border Resource Hub’s step-by-step guide.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,7 +49,7 @@ body {
 ::selection { background: var(--accent); color: white; }
 a { color: inherit; text-decoration: none; }
 
-/* ============ Top Bar (免责声明) ============ */
+/* ============ Top Bar (disclaimer) ============ */
 .top-bar {
   background: var(--bg-panel);
   border-bottom: 1px solid var(--line);
@@ -378,10 +378,7 @@ footer {
 </style>
 <link rel="stylesheet" href="/assets/css/apple-id-notice.css?v=b53d412691">
 <meta name="robots" content="noindex, follow">
-<link rel="canonical" href="https://kjzyz.com/setup">
-<link rel="alternate" hreflang="zh-CN" href="https://yiwuhire.com/setup.html">
-<link rel="alternate" hreflang="en" href="https://yiwuhire.com/en/setup.html">
-<link rel="stylesheet" href="/assets/css/language.css">
+<link rel="canonical" href="https://yiwuhire.com/setup.html">
 </head>
 <body>
 
@@ -391,33 +388,32 @@ footer {
     <span class="top-bar-icon">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
     </span>
-    <span>本站工具仅供学习研究、跨境电商与海外业务等合法用途，请遵守所在地法律法规</span>
+    <span>Use these tools for lawful purposes such as study, research, cross-border commerce, or international business. Follow the laws that apply where you live.</span>
   </div>
 </div>
 
 <!-- ============ NAV ============ -->
 <nav id="nav">
   <div class="nav-inner">
-    <a href="index.html" class="logo"><span class="logo-dot"></span>跨境资源站</a>
-    <a href="index.html" class="nav-back">
+    <a href="/" class="logo"><span class="logo-dot"></span>Cross-Border Resource Hub</a>
+    <a href="/" class="nav-back">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-      返回首页
+      Back to home
     </a>
-  <a class="language-switch" href="/en/setup.html" lang="en" hreflang="en">English</a></div>
+  </div>
 </nav>
 
 <!-- ============ HERO ============ -->
 <header class="hero">
   <div class="hero-eyebrow">SETUP GUIDE</div>
-  <h1>如何使用专线 VPN</h1>
+  <h1>How to connect to a dedicated VPN</h1>
   <div class="airport-notice" role="note" aria-labelledby="lawful-use-title">
-    <strong class="notice-title" id="lawful-use-title">合法使用与责任声明</strong>
-    请遵守所在地适用的法律法规，仅将相关服务用于合法且已获授权的活动。配置或连接专线 VPN 前，请确认你有权使用该线路和目标网络。
-    本文仅供技术参考。请勿利用相关服务实施网络诈骗、未经授权访问他人系统或侵犯他人权益。使用者因违法使用相关服务造成的后果，由其依法承担。
+    <strong class="notice-title" id="lawful-use-title">Lawful use and responsibility</strong>
+    Follow the laws that apply where you are. Use these services only for lawful activities you are authorized to carry out. Before setting up or connecting to a dedicated VPN, confirm that you have permission to use the connection and the destination network. This guide is for technical reference. Do not use these services for online fraud, unauthorized access to other people’s systems, or activities that infringe on others’ rights. You are legally responsible for the consequences of unlawful use.
   </div>
-  <p class="hero-sub"><strong>使用本教程的前提是你已经自己搭好了专线，或者已经购买了专线服务。</strong></p>
-  <p class="hero-sub">如果你还没有线路，也不会自己搭建，可以先看<a href="/airport-guide.html">《如何购买和使用 VPN 机场》</a>。“机场”就是提供线路的服务商，买好套餐后就能拿到订阅链接。</p>
-  <p class="hero-sub">已经有线路的读者，请准备好自建时生成或服务商提供的链接或二维码，再选择下方对应的设备，把线路导入客户端。</p>
+  <p class="hero-sub"><strong>You’ll need a dedicated connection you’ve already set up yourself or purchased from a provider.</strong></p>
+  <p class="hero-sub">If you don’t have a connection yet and need a provider, start with <a href="/airport-guide.html">How to buy and use a proxy subscription</a>. Chinese guides often call these providers “airports.” Once you buy a plan, the provider gives you a subscription link.</p>
+  <p class="hero-sub">If you already have a connection, find the link or QR code from your provider or setup tool. Choose your device below to import it into your client.</p>
 </header>
 
 <!-- ============ TABS & PANELS ============ -->
@@ -431,36 +427,36 @@ footer {
   <!-- ========== Windows ========== -->
   <div class="panel active" id="windows">
     <div class="section-label">Platform 01</div>
-    <h2 class="panel-title">Windows 电脑</h2>
-    <p class="panel-desc">适用于 Windows 10 与 Windows 11。Windows 7 用户请联系客服获取旧版客户端。</p>
+    <h2 class="panel-title">Windows PCs</h2>
+    <p class="panel-desc">For Windows 10 and 11. If you use Windows 7, contact your provider’s support team for an older client.</p>
 
-    <h3 class="sub-heading">安装与配置</h3>
+    <h3 class="sub-heading">Installation and setup</h3>
 
     <div class="step">
       <div class="step-num">01</div>
       <div class="step-body">
-        <h4>下载并解压 v2rayN</h4>
-        <p>点击 <a class="download-link" href="https://github.com/2dust/v2rayN/releases" target="_blank" rel="noopener noreferrer">v2rayN Windows 下载</a>，在发布页的 <strong>Assets（下载文件）</strong> 中选择 Windows 压缩包，下载后解压到任意文件夹（建议新建一个固定目录长期使用）。</p>
+        <h4>Download and extract v2rayN</h4>
+        <p>Open the <a class="download-link" href="https://github.com/2dust/v2rayN/releases" target="_blank" rel="noopener noreferrer">v2rayN releases for Windows</a>. Under <strong>Assets</strong>, download the Windows archive. Extract it into a folder you can keep in the same place.</p>
       </div>
     </div>
 
     <div class="step">
       <div class="step-num">02</div>
       <div class="step-body">
-        <h4>启动程序</h4>
-        <p>打开解压后的文件夹，找到名为 <span class="kbd">v2rayN.exe</span> 的文件（图标为字母 <strong>V</strong>），双击运行。</p>
+        <h4>Launch v2rayN</h4>
+        <p>Open the extracted folder and find <span class="kbd">v2rayN.exe</span> (look for the letter <strong>V</strong> on the icon). Double-click the file to run it.</p>
       </div>
     </div>
 
     <div class="step">
       <div class="step-num">03</div>
       <div class="step-body">
-        <h4>导入订阅链接</h4>
-        <p>复制客服提供的订阅链接到剪贴板，然后：</p>
+        <h4>Import the subscription link</h4>
+        <p>Copy the subscription link from your provider to the clipboard, then follow these steps.</p>
         <ul>
-          <li>在 v2rayN 程序左上角点击 <strong>"配置"</strong></li>
-          <li>选择菜单第一项 <strong>"从剪贴板导入链接"</strong></li>
-          <li>订阅链接会自动导入并解析所有节点</li>
+          <li>In the upper-left corner of v2rayN, click <strong>Configuration</strong></li>
+          <li>Choose the first menu item, <strong>Import links from clipboard</strong></li>
+          <li>The client imports the link and loads the server list.</li>
         </ul>
       </div>
     </div>
@@ -468,80 +464,80 @@ footer {
     <div class="step">
       <div class="step-num">04</div>
       <div class="step-body">
-        <h4>设置系统代理</h4>
-        <p>在程序最下方找到 <strong>"清除系统代理"</strong>，点击展开后选择 <strong>"自动配置系统代理"</strong>。</p>
+        <h4>Set the system proxy</h4>
+        <p>At the bottom of the window, open the menu labeled <strong>Clear system proxy</strong> and choose <strong>Set system proxy automatically</strong>.</p>
       </div>
     </div>
 
     <div class="step">
       <div class="step-num">05</div>
       <div class="step-body">
-        <h4>重启程序使配置生效</h4>
+        <h4>Restart v2rayN to apply the settings</h4>
         <ul>
-          <li>在屏幕最右下角找到红色的 <strong>V</strong> 图标</li>
-          <li>右键点击，选择 <strong>"退出"</strong></li>
-          <li>重新双击 v2rayN.exe 启动程序</li>
+          <li>In the bottom-right corner of the screen, find the red <strong>V</strong> icon.</li>
+          <li>Right-click it and choose <strong>Exit</strong></li>
+          <li>Double-click v2rayN.exe again to restart the client.</li>
         </ul>
       </div>
     </div>
 
-    <h3 class="sub-heading">常见问题</h3>
+    <h3 class="sub-heading">Troubleshooting</h3>
 
     <div class="callout">
-      <div class="callout-label">延迟显示 −1</div>
-      <p>正常运行时，软件右下角延迟应为正数。如显示 <span class="kbd">−1</span>，通常是系统时间不准确导致。</p>
-      <p>解决方法：进入 Windows 系统设置 → <strong>日期和时间</strong> → <strong>同步时钟</strong>，然后重启 v2rayN 即可。</p>
+      <div class="callout-label">The latency reading shows −1</div>
+      <p>Normally the latency reading in the lower-right corner is a positive number. If you see <span class="kbd">−1</span>, an inaccurate system clock is a common cause.</p>
+      <p>In Windows Settings, open <strong>Date &amp; time</strong> → <strong>Sync now</strong>, then restart v2rayN.</p>
     </div>
 
     <div class="callout">
-      <div class="callout-label">使用 WhatsApp 桌面版</div>
-      <p>如需在 Windows 上使用 WhatsApp 客户端版本，请在软件最底部勾选 <strong>"启用 TUN"</strong> 选项，部分非浏览器应用才能走代理。</p>
+      <div class="callout-label">Using WhatsApp Desktop</div>
+      <p>To use WhatsApp Desktop on Windows, select <strong>Enable TUN</strong> at the bottom of the client. Some apps need this mode to use the proxy.</p>
     </div>
   </div>
 
   <!-- ========== Android ========== -->
   <div class="panel" id="android">
     <div class="section-label">Platform 02</div>
-    <h2 class="panel-title">Android 手机</h2>
-    <p class="panel-desc">适用于所有 Android 系统手机与平板。推荐使用 v2rayNG 或 NekoBox。</p>
+    <h2 class="panel-title">Android phones</h2>
+    <p class="panel-desc">For Android phones and tablets. This guide recommends v2rayNG or NekoBox.</p>
 
-    <h3 class="sub-heading">安装与配置</h3>
+    <h3 class="sub-heading">Installation and setup</h3>
 
     <div class="step">
       <div class="step-num">01</div>
       <div class="step-body">
-        <h4>安装 App</h4>
-        <p>点击以下链接，下载并安装任意一个 Android 客户端：</p>
+        <h4>Install a client</h4>
+        <p>Download and install either Android client.</p>
         <ul>
-          <li><a class="download-link" href="https://github.com/2dust/v2rayNG/releases" target="_blank" rel="noopener noreferrer">v2rayNG APK 下载</a> — 经典款，功能完整</li>
-          <li><a class="download-link" href="https://github.com/MatsuriDayo/NekoBoxForAndroid/releases" target="_blank" rel="noopener noreferrer">NekoBox APK 下载</a> — 界面更现代，支持协议更多</li>
+          <li><a class="download-link" href="https://github.com/2dust/v2rayNG/releases" target="_blank" rel="noopener noreferrer">Download the v2rayNG APK</a> — a long-established client with a full set of features</li>
+          <li><a class="download-link" href="https://github.com/MatsuriDayo/NekoBoxForAndroid/releases" target="_blank" rel="noopener noreferrer">Download the NekoBox APK</a> — a newer interface with support for more protocols</li>
         </ul>
-        <p style="margin-top: 10px;">打开发布页后，展开 <strong>Assets（下载文件）</strong>，选择适合手机的 <strong>.apk</strong> 安装包下载。</p>
+        <p style="margin-top: 10px;">On the release page, expand <strong>Assets</strong> and download the <strong>.apk</strong> package for your phone.</p>
       </div>
     </div>
 
     <div class="step">
       <div class="step-num">02</div>
       <div class="step-body">
-        <h4>导入订阅链接</h4>
-        <p>复制客服提供的订阅链接到剪贴板，然后：</p>
+        <h4>Import the subscription link</h4>
+        <p>Copy the subscription link from your provider to the clipboard, then follow these steps.</p>
         <ul>
-          <li>打开安装好的 App</li>
-          <li>点击右上角的 <strong>"+"</strong> 图标</li>
-          <li>选择菜单中的 <strong>"从剪贴板导入链接"</strong></li>
+          <li>Open the app you installed.</li>
+          <li>At the top right, tap the <strong>"+"</strong> icon.</li>
+          <li>From the menu, choose <strong>Import links from clipboard</strong></li>
         </ul>
-        <p style="margin-top: 10px;">如果客服提供的是二维码，也可以在 App 内选择 <strong>"扫描二维码"</strong> 直接导入。</p>
+        <p style="margin-top: 10px;">If your provider sent a QR code, choose <strong>Scan QR code</strong> in the app to import it.</p>
       </div>
     </div>
 
     <div class="step">
       <div class="step-num">03</div>
       <div class="step-body">
-        <h4>启动 VPN</h4>
+        <h4>Connect to the VPN</h4>
         <ul>
-          <li>在 App 内选中导入的线路（点选高亮）</li>
-          <li>点击 App 最底部的 <strong>三角形开关</strong> 启动连接</li>
-          <li>系统弹出 VPN 权限请求时选择"允许"</li>
+          <li>Tap the connection you imported to highlight it.</li>
+          <li>At the bottom of the app, tap the <strong>triangular button</strong> to connect.</li>
+          <li>When Android requests permission to set up a VPN connection, tap Allow.</li>
         </ul>
       </div>
     </div>
@@ -551,52 +547,52 @@ footer {
   <div class="panel" id="apple">
     <div class="section-label">Platform 03</div>
     <h2 class="panel-title">iPhone · iPad · Mac</h2>
-    <p class="panel-desc">适用于所有苹果生态设备，推荐统一使用 Shadowrocket（小火箭）。</p>
+    <p class="panel-desc">For Apple devices. This guide uses Shadowrocket, known in Chinese as “Little Rocket.”</p>
 
-    <h3 class="sub-heading">安装与配置</h3>
+    <h3 class="sub-heading">Installation and setup</h3>
 
     <div class="step">
       <div class="step-num">01</div>
       <div class="step-body">
-        <h4>下载 Shadowrocket</h4>
-        <p>使用 <strong>美区 Apple ID</strong> 登录 App Store，搜索并下载 <strong>Shadowrocket</strong>。该应用国区下架，必须使用海外区账号。</p>
-        <p style="margin-top: 8px;">没有美区 Apple ID？可从以下商城首页选择「已购 Shadowrocket」的美区独享账号。价格、库存及售后条款以商家页面为准。</p>
+        <h4>Download Shadowrocket</h4>
+        <p>Use a <strong>US Apple ID</strong> to sign in to the App Store. Search for and download <strong>Shadowrocket</strong>. The app is unavailable in the mainland China store. You’ll need an account for another storefront.</p>
+        <p style="margin-top: 8px;">Need a US Apple ID? These stores list US accounts for individual use that already include Shadowrocket. Check each seller’s current price, stock, and support terms.</p>
         <ol class="apple-purchase-links">
-          <li><a class="download-link" href="https://www.reegifts.com/" target="_blank" rel="noopener noreferrer">购买网站一</a></li>
-          <li><a class="download-link" href="https://waiquid.com/" target="_blank" rel="noopener noreferrer">购买网站二</a></li>
-          <li><a class="download-link" href="https://www.guowaiid.com/" target="_blank" rel="noopener noreferrer">购买网站三</a></li>
+          <li><a class="download-link" href="https://www.reegifts.com/" target="_blank" rel="noopener noreferrer">ReeGifts</a></li>
+          <li><a class="download-link" href="https://waiquid.com/" target="_blank" rel="noopener noreferrer">Waiqu ID</a></li>
+          <li><a class="download-link" href="https://www.guowaiid.com/" target="_blank" rel="noopener noreferrer">Guowai ID</a></li>
         </ol>
-        <aside class="apple-purchase-notice" aria-label="购买免责声明"><strong class="apple-purchase-notice-title">免责声明</strong>本站（kjzyz.com）与所列 Apple ID 销售网站<strong>没有任何合作关系</strong>，仅提供商城首页链接，不代表对后续交易或账号可用性的保证。购买、付款、发货、账号使用及退款等问题，请<strong>直接联系购买网站客服</strong>，本站不提供销售或售后服务。</aside>
+        <aside class="apple-purchase-notice" aria-label="Third-party purchase disclaimer"><strong class="apple-purchase-notice-title">Disclaimer</strong> Cross-Border Resource Hub (kjzyz.com) has <strong>no affiliation with the Apple ID sellers listed here</strong>. We link to their storefronts and cannot guarantee a transaction or continued access to an account. For purchases, payments, delivery, account access, or refunds, <strong>contact the seller’s support team directly</strong>. We do not sell accounts or provide after-sales support.</aside>
       </div>
     </div>
 
     <div class="step">
       <div class="step-num">02</div>
       <div class="step-body">
-        <h4>导入配置</h4>
+        <h4>Import the configuration</h4>
         <ul>
-          <li>打开 Shadowrocket，点击左上角的 <strong>扫码按钮</strong></li>
-          <li>扫描客服提供的订阅二维码</li>
-          <li>弹出任何权限请求，<strong>全部选择"允许"</strong></li>
+          <li>Open Shadowrocket and tap the <strong>QR scanner at the top left</strong></li>
+          <li>Scan the subscription QR code from your provider.</li>
+          <li>When the app asks for the permissions needed to import and connect, <strong>tap Allow for each prompt</strong></li>
         </ul>
-        <p style="margin-top: 10px;">如果只有订阅链接没有二维码，也可以点击右上角 <strong>"+"</strong> → 选择 <strong>"Subscribe"</strong> 粘贴链接导入。</p>
+        <p style="margin-top: 10px;">If you only have a subscription link, tap <strong>"+"</strong> at the top right, choose <strong>"Subscribe"</strong>, and paste the link to import it.</p>
       </div>
     </div>
 
     <div class="step">
       <div class="step-num">03</div>
       <div class="step-body">
-        <h4>启动 VPN</h4>
+        <h4>Connect to the VPN</h4>
         <ul>
-          <li>导入成功后，在 App 内选中线路</li>
-          <li>打开右上角的 <strong>VPN 开关</strong> 即可连接</li>
+          <li>After importing, select the connection in the app.</li>
+          <li>At the top right, turn on the <strong>VPN switch</strong> to connect.</li>
         </ul>
       </div>
     </div>
 
     <div class="callout">
-      <div class="callout-label">首次连接提示</div>
-      <p>首次连接时，系统会弹出 <strong>"是否允许添加 VPN 配置"</strong> 的提示，请选择 <strong>允许</strong>。此后再次启动 VPN 不会重复弹出此提示。</p>
+      <div class="callout-label">First connection</div>
+      <p>On your first connection, the system asks if you want to <strong>add VPN configurations</strong>. Tap <strong>Allow</strong>. You won’t see this prompt on subsequent connections.</p>
     </div>
   </div>
 </div>
@@ -604,7 +600,7 @@ footer {
 <!-- ============ FOOTER ============ -->
 <footer>
   <div class="foot-inner">
-    <div class="logo"><span class="logo-dot"></span>跨境资源站</div>
+    <div class="logo"><span class="logo-dot"></span>Cross-Border Resource Hub</div>
     <div>© 2026 KJZYZ.COM · ALL RIGHTS RESERVED</div>
   </div>
 </footer>

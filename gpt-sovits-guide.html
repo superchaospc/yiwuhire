@@ -1,73 +1,70 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>如何使用免费的 GPT-SoVITS 声音克隆？ · 跨境资源站</title>
-<meta name="description" content="Windows 和 Mac 本地声音克隆教程，含硬件选择、VPN 与 Codex 准备、安装提示词和用中文录音合成英文配音的步骤。">
-<link rel="stylesheet" href="assets/css/local-guides.css">
-<script src="assets/js/guide-prompts.js" defer></script>
+<title>Foreign-Language Dubbing with GPT-SoVITS · Cross-Border Resource Hub</title>
+<meta name="description" content="Set up GPT-SoVITS on Windows or Mac, check your hardware and use a Chinese recording to generate an English voice-over. Includes installation prompts for Codex.">
+<link rel="stylesheet" href="/assets/css/local-guides.css">
+<script src="/assets/js/guide-prompts.js" defer></script>
 <meta name="robots" content="noindex, follow">
-<link rel="canonical" href="https://kjzyz.com/gpt-sovits-guide">
-<link rel="alternate" hreflang="zh-CN" href="https://yiwuhire.com/gpt-sovits-guide.html">
-<link rel="alternate" hreflang="en" href="https://yiwuhire.com/en/gpt-sovits-guide.html">
-<link rel="stylesheet" href="/assets/css/language.css">
+<link rel="canonical" href="https://yiwuhire.com/gpt-sovits-guide.html">
 </head>
 <body>
-<nav class="site-nav" aria-label="网站导航"><div class="nav-inner"><a class="brand" href="index.html">跨境资源站</a><a href="index.html">返回首页</a><a class="language-switch" href="/en/gpt-sovits-guide.html" lang="en" hreflang="en">English</a></div></nav>
+<nav class="site-nav" aria-label="Site navigation"><div class="nav-inner"><a class="brand" href="/">Cross-Border Resource Hub</a><a href="/">Home</a></div></nav>
 <main><article>
 <header>
-<h1>如何使用免费的 GPT-SoVITS 声音克隆？</h1>
-<aside id="vpn" aria-label="安装前的两项准备">
-<p><strong>第一步：在这台电脑上连接 VPN。</strong>还没有 VPN？先看<a href="airport-guide.html">《如何购买和使用 VPN 机场》</a>。</p>
-<p><strong>第二步：在同一台电脑上安装并登录 Codex 客户端。</strong>还没安装？按你的系统查看<a href="codex-guide.html#windows">Windows 安装教程</a>或<a href="codex-guide.html#mac">Mac 安装教程</a>。装好后点「使用 Google 账号继续」，用你的 Gmail 账号登录。还没有 Gmail 账号？先看<a href="gmail-guide.html">《如何注册 Gmail 邮箱》</a>。</p>
+<h1>How to Dub in Another Language with GPT-SoVITS for Free</h1>
+<aside id="vpn" aria-label="Before you install">
+<p><strong>First, connect your computer to your VPN. </strong>Need a connection? See <a href="airport-guide.html">How to choose and use a VPN proxy subscription</a>.</p>
+<p><strong>Next, install Codex and sign in on the same computer. </strong>Follow the instructions for <a href="codex-guide.html#windows">Windows</a> or <a href="codex-guide.html#mac">Mac</a>. Select Continue with Google and use your Gmail account. If you need an account, see <a href="gmail-guide.html">How to create a Gmail account</a>.</p>
 </aside>
-<p>准备一段约 5 秒的清晰人声，就可以试着让这个声音读一段新台词。下面以「录一段中文，再用同一音色读英文」为例。先让 Codex 在电脑上装好 GPT-SoVITS，再用浏览器打开本机的配音界面，试听并保存第一段 WAV。</p>
-<p class="meta">更新于 <time datetime="2026-11-30">2026 年 11 月 30 日</time> · 适用于使用预训练模型生成配音</p>
-<nav class="contents" aria-label="文章目录"><a href="#prepare">开始前的准备</a><a href="#windows">Windows 电脑</a><a href="#mac">Mac 电脑</a><a href="#generate">生成第一段配音</a><a href="#help">常见问题</a></nav>
+<p>With about five seconds of clear audio, you can try making the same voice read a new line. This example starts with someone speaking Chinese and generates a line in English. Have Codex install GPT-SoVITS, open its local interface in a browser, then listen to and save your first WAV file.</p>
+<p class="meta">Updated  <time datetime="2026-11-30">November 30, 2026</time>  · For speech synthesis with pretrained models</p>
+<nav class="contents" aria-label="On this page"><a href="#prepare">Before you start</a><a href="#windows">Windows setup</a><a href="#mac">Mac setup</a><a href="#generate">Generate your first voice-over</a><a href="#help">FAQ</a></nav>
 </header>
-<section id="prepare"><h2>准备好 Codex 和一段录音</h2>
+<section id="prepare"><h2>Get Codex and a recording ready</h2>
 <ol>
-<li><strong>打开能操作本机的 Codex。</strong>沿用自己的 ChatGPT 账号。第一次使用，先按本站教程完成<a href="codex-guide.html#windows">Windows 安装</a>或<a href="codex-guide.html#mac">macOS 安装</a>，做到能在本机文件夹里写出测试文件。Codex 在本文中负责安装；模型和依赖下载齐全后，可以直接在本机启动 GPT-SoVITS 配音。</li>
-<li><strong>录一小段自己的声音，或准备一段已获授权的录音。</strong>找安静的地方，用平时说话的语气录一句完整的话，前后留一点空隙。例如「今天下午，我准备在家里做一道新菜。」把录音保存在本机，记下实际说的每个字。参考音频选 3～10 秒，约 5 秒即可。</li>
+<li><strong>Open Codex with access to a local project. </strong>Sign in with your existing ChatGPT account. If you’re new to Codex, follow the guide for <a href="codex-guide.html#windows">Windows</a> or <a href="codex-guide.html#mac">macOS</a> and check that Codex can write a test file in a local folder. Codex handles installation. Once the models and dependencies are downloaded, you can run GPT-SoVITS locally.</li>
+<li><strong>Record yourself or use a recording you have permission to use. </strong>In a quiet room, record one complete sentence in your normal voice. Leave a short pause on either side. For example, record <span lang="zh-CN">“今天下午，我准备在家里做一道新菜。”</span> (“This afternoon, I’m trying a new recipe at home”). Save the recording and write down exactly what you said in the original language. Aim for 3–10 seconds of audio. About five seconds is enough.</li>
 </ol>
-<aside><p><strong>要先充值吗？</strong>可以先用 ChatGPT 免费方案的 Codex 额度完成安装。如果想升级 ChatGPT 套餐，按本站的<a href="chatgpt-recharge.html">《如何充值 ChatGPT》</a>操作。装好后，直接用本机的 GPT-SoVITS 生成配音，不消耗 ChatGPT 额度，也没有按分钟收取的云配音费用。</p></aside>
+<aside><p><strong>Do I need to pay first? </strong>You can use the Codex allowance on ChatGPT’s free plan for the installation. If you prefer to upgrade, see <a href="chatgpt-recharge.html">How to pay for ChatGPT</a>. Once installed, GPT-SoVITS generates audio on your computer without using ChatGPT credits or charging a cloud fee per minute.</p></aside>
 </section>
-<section id="windows"><h2>一、在 Windows 电脑上安装 GPT-SoVITS</h2>
+<section id="windows"><h2>1. Install GPT-SoVITS on Windows</h2>
 <ol>
-<li><h3>查看内存和显卡</h3><p>按 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> 打开「任务管理器」，点「性能」。在「内存」看系统内存，在「GPU」看显卡型号和「专用 GPU 内存」总量。如果有两块 GPU，分别点开看。做短视频配音，16 GB 系统内存搭配 8 GB 显存的 NVIDIA RTX 显卡是一个实用配置。只有核显也可以先用 CPU 试短句，生成速度取决于处理器。</p>
-<figure class="step-image"><a href="assets/guides/local-voice/gpu-memory.webp" aria-label="查看大图：Windows 任务管理器性能页，左侧为 GPU，底部列出专用显存。"><img src="assets/guides/local-voice/gpu-memory.webp" width="1280" height="924" loading="lazy" alt="Windows 任务管理器性能页，左侧为 GPU，底部列出专用显存。"></a><figcaption>点左侧的 GPU，看右上角的显卡型号，再看底部 Dedicated GPU memory（专用显存）。斜杠右边是总容量，这张 Windows 10 示例图显示 2.0 GB。 <a href="https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/">微软官方截图</a></figcaption></figure></li>
-<li><h3>把安装要求发给 Codex</h3><p>在 Codex 打开本机的 <code>voice-lab</code> 文件夹，将下面这段话发到项目聊天中。</p>
-<div class="prompt"><p>请在当前 Windows 项目里安装 GPT-SoVITS，用预训练模型做中英文声音克隆。先检查系统、显卡、内存和剩余磁盘空间。按 RVC-Boss/GPT-SoVITS 官方中文说明选兼容版本，有可用的 NVIDIA CUDA 就使用显卡，否则使用 CPU。下载匹配的预训练权重，启动仅本机可访问的语音合成界面。请验证页面能打开，把实际地址发给我，并在项目目录放一个下次能双击的“启动配音.bat”。</p></div></li>
-<li><h3>打开本机配音页面</h3><p>等 Codex 给出实际地址后，用这台电脑的浏览器打开。看到「参考音频」和「目标文本」等输入项，就可以<a href="#generate">开始配音</a>。保留运行服务的窗口，下次使用时双击项目里的「启动配音.bat」。</p></li>
+<li><h3>Check your memory and graphics card</h3><p>Press  <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd>  to open Task Manager and select Performance. Under Memory, check your system RAM. Under GPU, check the card model and total dedicated GPU memory. If you have two GPUs, check both. For short voice-overs, 16 GB of RAM and an NVIDIA RTX card with 8 GB of VRAM are a practical setup. With integrated graphics, you can try short lines using the CPU. Speed depends on the processor.</p>
+<figure class="step-image"><a href="/assets/guides/local-voice/gpu-memory.webp" aria-label="Enlarge the Task Manager Performance tab showing GPU and dedicated memory."><img src="/assets/guides/local-voice/gpu-memory.webp" width="1280" height="924" loading="lazy" alt="Windows Task Manager with GPU selected and dedicated GPU memory listed below."></a><figcaption>Select GPU on the left. The model is at the top right. Under Dedicated GPU memory, the figure after the slash is the total. This Windows 10 example shows 2.0 GB.  <a href="https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/">Microsoft screenshot</a></figcaption></figure></li>
+<li><h3>Send Codex the installation instructions</h3><p>In Codex, open your local  <code>voice-lab</code>  folder and send this prompt in the project chat.</p>
+<div class="prompt"><p>Install GPT-SoVITS in this Windows project for English and Chinese voice cloning with pretrained models. Check the OS, GPU, RAM and free disk space. Use the official RVC-Boss/GPT-SoVITS installation instructions to choose compatible versions. Use NVIDIA CUDA if available, otherwise use the CPU. Download matching pretrained weights and start the speech synthesis interface on localhost only. Verify that it opens, give me the actual URL and create a Start Dubbing.bat launcher in the project folder that I can double-click next time.</p></div></li>
+<li><h3>Open the local dubbing interface</h3><p>Open the address Codex gives you in a browser on the same computer. When you see the reference audio and target text fields, you’re ready to <a href="#generate">generate your first voice-over</a>. Keep the service window open. Next time, double-click Start Dubbing.bat in the project folder.</p></li>
 </ol></section>
-<section id="mac"><h2>二、在 Mac 上安装 GPT-SoVITS</h2>
+<section id="mac"><h2>2. Install GPT-SoVITS on a Mac</h2>
 <ol>
-<li><h3>查看 Mac 的芯片和内存</h3><p>点屏幕左上角苹果菜单 →「关于本机」。如果「芯片」显示 Apple M 系列，属于官方列出的 Apple 芯片环境。16 GB 统一内存是试做短句的实用起点。Mac 版可以先用 CPU；如果看到的是 Intel 处理器，让 Codex 先核对当前系统能安装的依赖版本。</p>
-<figure class="step-image"><a href="assets/guides/local-voice/mac-chip.webp" aria-label="查看大图：关于本机窗口中的 Chip 和 Memory 两行"><img src="assets/guides/local-voice/mac-chip.webp" width="480" height="237" loading="lazy" alt="关于本机窗口中的 Chip 和 Memory 两行"></a><figcaption>在「关于本机」里找「芯片」和「内存」。图中这台 Mac 使用 Apple M2 芯片，配有 16 GB 内存。 <a href="https://support.apple.com/zh-cn/102767">Apple 官方截图</a></figcaption></figure></li>
-<li><h3>让 Codex 准备 macOS 环境</h3><p>在 Codex 打开本机的 <code>voice-lab</code> 文件夹，把下面的安装要求发过去。</p>
-<div class="prompt"><p>请在当前 Mac 项目里安装 GPT-SoVITS，用预训练模型做中英文声音克隆。先检查芯片、macOS 版本、内存和剩余磁盘空间，按 RVC-Boss/GPT-SoVITS 官方 macOS 说明创建独立环境，先用 CPU 推理。安装兼容的依赖、FFmpeg 和配套预训练权重。启动仅本机可访问的语音合成界面，验证页面能打开，把实际地址发给我。再在项目目录创建可双击的“启动配音.command”并设置执行权限。</p></div></li>
-<li><h3>在 Safari 或 Chrome 里打开配音页面</h3><p>点 Codex 给出的本机地址，看到参考音频和目标文本输入项后，继续下面的试听步骤。保留运行服务的终端窗口。下次打开访达，在项目文件夹里双击「启动配音.command」即可启动。</p></li>
+<li><h3>Check your Mac’s chip and memory</h3><p>Open the Apple menu → About This Mac. An M-series chip means you have Apple silicon, which the project lists as a supported environment. For short sentences, 16 GB of unified memory is a practical starting point. Start with CPU inference. On an Intel Mac, ask Codex to check which dependency versions your system can run.</p>
+<figure class="step-image"><a href="/assets/guides/local-voice/mac-chip.webp" aria-label="Enlarge the Chip and Memory rows in About This Mac."><img src="/assets/guides/local-voice/mac-chip.webp" width="480" height="237" loading="lazy" alt="Chip and Memory in About This Mac."></a><figcaption>Look for Chip and Memory. This example shows an Apple M2 with 16 GB of memory.  <a href="https://support.apple.com/zh-cn/102767">Apple screenshot</a></figcaption></figure></li>
+<li><h3>Ask Codex to set up the macOS environment</h3><p>In Codex, open your local  <code>voice-lab</code>  folder and send the installation prompt below.</p>
+<div class="prompt"><p>Install GPT-SoVITS in this Mac project for English and Chinese voice cloning with pretrained models. Check the chip, macOS version, memory and free disk space. Follow the official RVC-Boss/GPT-SoVITS macOS instructions to create an isolated environment, initially using the CPU. Install compatible dependencies, FFmpeg and the matching pretrained weights. Start the speech synthesis interface on localhost only, verify that it opens and give me the actual URL. Create an executable Start Dubbing.command launcher in this project that I can double-click next time.</p></div></li>
+<li><h3>Open the dubbing interface in Safari or Chrome</h3><p>Open the local URL from Codex. When the reference audio and target text fields appear, continue with the listening test below. Leave the service’s Terminal window open. Next time, double-click Start Dubbing.command in the project folder in Finder.</p></li>
 </ol></section>
-<section id="generate"><h2>三、让自己的声音读一句英文</h2>
+<section id="generate"><h2>3. Make your voice read a line in English</h2>
 <ol>
-<li><h3>放入录音，填上原话</h3><p>在本机配音页面找到「参考音频」，拖入准备好的录音。「参考音频的文本」填写录音里实际说的话，「参考音频的语种」选「中文」。如果录音说的是「今天下午，我准备在家里做一道新菜」，这里就填这句中文。</p>
-<figure class="step-image"><a href="assets/guides/local-voice/source-fields.webp" aria-label="查看大图：左边上传参考录音，右边的参考文本框填有中文原话。"><img src="assets/guides/local-voice/source-fields.webp" width="1022" height="564" loading="lazy" alt="左边上传参考录音，右边的参考文本框填有中文原话。"></a><figcaption>把录音拖到左边，右边填录音里实际说的中文。 <a href="https://lj1995-gpt-sovits-proplus.hf.space/">项目演示界面</a></figcaption></figure></li>
-<li><h3>输入希望它说的新台词</h3><p>在「目标文本」里输入 <span lang="en">This afternoon, I’m trying a new recipe at home.</span>，目标语种选「英文」。其他参数先保留默认值，点「合成语音」。</p>
-<figure class="step-image"><a href="assets/guides/local-voice/target-fields.webp" aria-label="查看大图：目标文本框填入英文台词，右边的合成语种已选为英文。"><img src="assets/guides/local-voice/target-fields.webp" width="1404" height="226" loading="lazy" alt="目标文本框填入英文台词，右边的合成语种已选为英文。"></a><figcaption>把准备配音的英文放在左边，再把右边的合成语种选为「英文」。 <a href="https://lj1995-gpt-sovits-proplus.hf.space/">项目演示界面</a></figcaption></figure></li>
-<li><h3>试听并保存 WAV</h3><p>在「输出的语音」里点播放，先听人声像不像，再听英文有没有漏词、重音是否自然。点播放器的下载图标或菜单里的下载选项，将结果保存为 WAV。要做长旁白，可以按段生成、试听后依次保存。</p>
-<figure class="step-image"><a href="assets/guides/local-voice/output-fields.webp" aria-label="查看大图：左侧是合成语音按钮，右侧是等待生成的输出区域。"><img src="assets/guides/local-voice/output-fields.webp" width="1408" height="240" loading="lazy" alt="左侧是合成语音按钮，右侧是等待生成的输出区域。"></a><figcaption>点左边的「合成语音」。生成结束后，在右边的「输出的语音」里试听。 <a href="https://lj1995-gpt-sovits-proplus.hf.space/">项目演示界面</a></figcaption></figure>
-<figure class="step-image"><a href="assets/guides/local-voice/saved-wav.webp" aria-label="查看大图：保存后的 voice-test.wav 文件"><img src="assets/guides/local-voice/saved-wav.webp" width="1440" height="258" loading="lazy" alt="保存后的 voice-test.wav 文件"></a><figcaption>打开浏览器的下载位置，找到刚保存的 WAV。图中以 voice-test.wav 为例，实际文件名以你的下载记录为准。</figcaption></figure></li>
+<li><h3>Add your recording and its exact transcript</h3><p>Drag your recording into Reference audio. Enter the words you actually spoke under Reference audio text and select Chinese as the reference language. For the recipe example, enter the original sentence in Chinese, exactly as spoken.</p>
+<figure class="step-image"><a href="/assets/guides/local-voice/source-fields.webp" aria-label="Enlarge the reference audio upload and transcript fields."><img src="/assets/guides/local-voice/source-fields.webp" width="1022" height="564" loading="lazy" alt="The recording on the left and the original Chinese transcript on the right."></a><figcaption>Drag the recording to the left and enter its exact Chinese transcript on the right.  <a href="https://lj1995-gpt-sovits-proplus.hf.space/">Project demo</a></figcaption></figure></li>
+<li><h3>Enter the new line</h3><p>Under Target text, enter  <span lang="en">This afternoon, I’m trying a new recipe at home.</span> and set the target language to English. Leave the other settings at their defaults for now and select Synthesize speech.</p>
+<figure class="step-image"><a href="/assets/guides/local-voice/target-fields.webp" aria-label="Enlarge the English target text and language selection."><img src="/assets/guides/local-voice/target-fields.webp" width="1404" height="226" loading="lazy" alt="The English line in the target field and English selected for synthesis."></a><figcaption>Enter the English script on the left and select English on the right.  <a href="https://lj1995-gpt-sovits-proplus.hf.space/">Project demo</a></figcaption></figure></li>
+<li><h3>Listen and save the WAV</h3><p>Play the output. Listen for your voice, then check for skipped words and natural English stress. Use the player’s download button or menu to save the WAV. For longer narration, generate, check and save one paragraph at a time.</p>
+<figure class="step-image"><a href="/assets/guides/local-voice/output-fields.webp" aria-label="Enlarge the synthesis button and audio output area."><img src="/assets/guides/local-voice/output-fields.webp" width="1408" height="240" loading="lazy" alt="The synthesis button on the left and output area on the right."></a><figcaption>Click the synthesis button on the left, then listen to the result in the output player on the right.  <a href="https://lj1995-gpt-sovits-proplus.hf.space/">Project demo</a></figcaption></figure>
+<figure class="step-image"><a href="/assets/guides/local-voice/saved-wav.webp" aria-label="Enlarge the saved voice-test.wav file."><img src="/assets/guides/local-voice/saved-wav.webp" width="1440" height="258" loading="lazy" alt="The downloaded file, voice-test.wav."></a><figcaption>Check your browser’s download location for the WAV. The example uses voice-test.wav. Your browser’s download history shows the actual filename.</figcaption></figure></li>
 </ol>
-<p class="meta"><a href="https://github.com/RVC-Boss/GPT-SoVITS/blob/main/docs/cn/README.md">GPT-SoVITS 官方中文说明与安装要求</a> · <a href="https://github.com/RVC-Boss/GPT-SoVITS/blob/main/GPT_SoVITS/inference_webui.py">官方界面字段与录音时长要求</a></p>
+<p class="meta"><a href="https://github.com/RVC-Boss/GPT-SoVITS/blob/main/docs/cn/README.md">Official GPT-SoVITS installation instructions (Chinese)</a> · <a href="https://github.com/RVC-Boss/GPT-SoVITS/blob/main/GPT_SoVITS/inference_webui.py">Interface fields and reference audio requirements</a></p>
 </section>
-<section id="help"><h2>常见问题</h2>
-<h3>装好之后，每次配音都要打开 VPN 和 Codex 吗？</h3><p>模型和依赖已经下载齐全时，双击对应系统的启动文件，再用浏览器打开本机地址，例如以 <code>127.0.0.1</code> 开头的地址，就能在本地生成。以后更换模型，可能需要再次联网下载。</p>
-<h3>浏览器显示「无法连接」怎么办？</h3><p>先看启动窗口是否还开着，再核对窗口显示的地址和端口。如果窗口报错，把最后几行错误文字发回原来的 Codex 聊天。若已打开训练管理页面，可让 Codex 启动「语音合成」界面并给出对应地址。</p>
-<h3>可以用它代替 ElevenLabs 的专业声音克隆吗？</h3><p>这里演示用短录音即时生成语音。想判断是否适合自己的视频，可以让两个工具读同一段英文，连续听几句，比较音色和语气。想了解需要较长录音的专业声音克隆，可看本站的<a href="elevenlabs-guide.html#professional">《如何使用 ElevenLabs》专业克隆部分</a>。</p>
+<section id="help"><h2>FAQ</h2>
+<h3>Will I need the VPN and Codex every time?</h3><p>Once the models and dependencies are downloaded, double-click your launcher and open the local URL in a browser. An address starting with  <code>127.0.0.1</code>  runs on your computer. You may need internet access again to download a different model.</p>
+<h3>My browser says it can’t connect. What should I check?</h3><p>Make sure the service window is still open. Check the address and port shown there. If you see an error, paste the last few lines into your original Codex chat. If you opened the training dashboard, ask Codex to start the speech synthesis interface and give you its URL.</p>
+<h3>Can I use this in place of ElevenLabs Professional Voice Cloning?</h3><p>This method generates speech from a short sample. To compare results for your videos, have both tools read the same English passage and listen to the tone and delivery across several sentences. For the longer samples used in professional cloning, see the <a href="elevenlabs-guide.html#professional">professional cloning section of the ElevenLabs guide</a>.</p>
 </section>
 
-<footer><a href="index.html">返回跨境资源站首页</a> · kjzyz.com</footer>
+<footer><a href="/">Back to the Cross-Border Resource Hub</a> · kjzyz.com</footer>
 </article></main>
 </body>
 </html>
