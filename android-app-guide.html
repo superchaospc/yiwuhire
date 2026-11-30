@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何在安卓手机上安装国外软件 · 跨境资源站</title>
+<meta name="description" content="安卓手机没有预装 Google Play，怎样安装 YouTube、Instagram、Facebook、Gmail、TikTok 等国外软件？本文图解如何连接 VPN、安装 APKPure 商店，并以 YouTube 为例演示应用安装步骤。">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #1d1d1f; font: 17px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  nav { border-bottom: 1px solid #dce2e8; }
+  .nav-inner { max-width: 1140px; margin: auto; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+  a { color: #0066bc; text-underline-offset: 4px; }
+  nav a { text-decoration: none; font-size: 14px; }
+  nav .brand { color: #1d1d1f; font-size: 17px; font-weight: 650; }
+  .brand::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; background: #0066cc; border-radius: 50%; }
+  main { max-width: 790px; margin: auto; padding: clamp(36px, 6vw, 68px) 22px 64px; }
+  h1, h2 { line-height: 1.3; margin: 0; }
+  h1 { font-size: clamp(32px, 5vw, 52px); letter-spacing: -.04em; text-wrap: balance; }
+  h2 { font-size: clamp(22px, 3vw, 28px); }
+  section { margin-top: 36px; }
+  .steps > li { margin: 24px 0 32px; }
+  .steps h3 { margin: 0; font-size: 20px; }
+  .steps figure { margin: 14px 0 0; }
+  .steps img { display: block; max-width: 100%; height: auto; border-radius: 12px; }
+  .steps figcaption { margin-top: 8px; color: #50545a; font-size: 14px; }
+  p { margin: 10px 0; }
+  ol, .sites { padding-left: 1.6em; }
+  li { padding-left: .3em; margin-block: .45em; }
+  aside { border-left: 3px solid #476782; padding: 12px 16px; background: #f2f6f9; }
+  .sites { margin-top: 18px; }
+  .sites li { padding-block: 7px; border-bottom: 1px solid #dce2e8; }
+  .sites a { font-weight: 600; }
+  .domain { display: block; font-size: 14px; color: #50545a; overflow-wrap: anywhere; }
+  .shots { display: grid; gap: 14px 20px; margin-top: 12px; align-items: start; }
+  .shots figure { min-width: 0; margin: 0; }
+  .shots img { width: 100%; border: 1px solid #dce2e8; }
+  .shots a { display: block; }
+  .shots.single { max-width: 370px; }
+  @media (min-width: 620px) { .shots.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 619px) { .steps { padding-left: 1.25em; } }
+</style>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://kjzyz.com/android-app-guide">
+<link rel="alternate" hreflang="zh-CN" href="https://yiwuhire.com/android-app-guide.html">
+<link rel="alternate" hreflang="en" href="https://yiwuhire.com/en/android-app-guide.html">
+<link rel="stylesheet" href="/assets/css/language.css">
+</head>
+<body>
+<nav aria-label="网站导航"><div class="nav-inner"><a class="brand" href="/">跨境资源站</a><a href="/">返回首页</a><a class="language-switch" href="/en/android-app-guide.html" lang="en" hreflang="en">English</a></div></nav>
+<main><article>
+  <header>
+    <h1>如何在安卓手机上安装国外软件</h1>
+    <p>想在安卓手机上安装 <strong>YouTube、Instagram、Facebook、Gmail、TikTok</strong> 等国外软件，却在手机自带的应用商店里搜不到？许多在中国大陆销售的安卓手机没有预装 Google Play 商店。如果你的手机支持安装安卓应用包（APK），可以先装第三方应用商店 <strong>APKPure</strong>，再到里面搜索想用的软件。</p>
+  </header>
+  <section>
+    <h2>开始前，先在手机上连好 VPN</h2>
+    <p>如果你在中国大陆，先在<strong>这台安卓手机</strong>上连接可用的 VPN。用手机浏览器打开 <a href="https://apkpure.net/cn/apkpure-app.html">APKPure 中文官网</a>。能看到客户端下载页面后，保持 VPN 连接，继续下面的步骤。</p>
+    <aside>还没有 VPN？先看本站的<a href="airport-guide.html">《如何购买和使用 VPN 机场》</a>，按里面的安卓步骤取得订阅、导入客户端并连接，再回到这里。</aside>
+    <h3>我的手机能运行 Google 应用吗？</h3>
+    <p>手机桌面上找不到 Google Play 商店时，可以到「设置 → 应用 → 查看全部应用」里搜索「Google Play 服务」（有些手机需要先选「显示系统应用」）。商店负责下载软件，Google Play 服务则为应用提供 Google 登录等功能。用 APKPure 装好应用后，它能否正常使用，还取决于手机里有没有启用它所需的服务。<a href="https://support.google.com/googleplay/answer/9037938?hl=zh-Hans">Google Play 服务说明</a></p>
+    <ul>
+      <li><strong>YouTube：</strong>缺少 Google Play 服务时，官方 App 可能装得上却打不开。本文使用的 Android 15 模拟器就出现了这种情况，点「打开」后退回了安装页。</li>
+      <li><strong>Gmail：</strong>在 Gmail App 里收发 Gmail 邮件，需要先添加 Google 账号。如果手机缺少 Google 账号登录组件，这一步可能无法完成，也就无法在 App 里同步该账号的邮件。遇到这种情况，可以用浏览器登录 <a href="https://mail.google.com/">Gmail 网页版</a>。<a href="https://support.google.com/mail/answer/6078445?hl=zh-Hans">Gmail 添加账号说明</a></li>
+      <li><strong>Chrome：</strong>缺少 Google Play 服务时，仍可能正常打开网页。依赖这些服务的功能会受影响，例如登录 Chrome 账号和投屏。<a href="https://chromium.googlesource.com/chromium/src/+/main/docs/google_play_services.md">Chromium 对安卓版 Chrome 的说明</a></li>
+    </ul>
+    <p>下面的图片截自 Android 15 中文模拟器，红框标出要点的位置，点图可以放大。不同品牌手机的设置名称可能略有不同。</p>
+  </section>
+  <section><h2>一、在手机上安装 APKPure 商店</h2>
+  <ol class="steps">
+    <li><h3>用手机浏览器下载 APKPure</h3>
+      <p>点<a href="https://d.apkpure.net/b/APK/com.apkpure.aegon?version=latest"><strong>直接下载 APKPure 安卓安装包</strong></a>，也可以进入 <a href="https://apkpure.net/cn/apkpure-app.html">APKPure 中文官网</a>，点带版本号的「下载」。浏览器弹出确认框后，看一眼文件名，里面应有 APKPure，结尾是 <strong>.apk</strong>。点「下载」，完成后在通知栏点文件，或到「文件管理 → 下载」里打开它。</p>
+      <div class="shots pair"><figure><a href="assets/guides/android-apps/browser-download.webp" aria-label="查看大图，Firefox 下载确认框内显示 APKPure 安装包文件名，右下角是下载按钮。"><img src="assets/guides/android-apps/browser-download.webp" width="720" height="440" loading="lazy" alt="Firefox 下载确认框内显示 APKPure 安装包文件名，右下角是下载按钮。"></a><figcaption>浏览器询问是否下载，点右下角「下载」。</figcaption></figure>
+<figure><a href="assets/guides/android-apps/downloads.webp" aria-label="查看大图，安卓下载目录中的 APKPure 安卓安装包。"><img src="assets/guides/android-apps/downloads.webp" width="720" height="513" loading="lazy" alt="安卓下载目录中的 APKPure 安卓安装包。"></a><figcaption>通知消失了，也可以在「下载」里找到刚才的 .apk 文件。</figcaption></figure></div>
+    </li>
+    <li><h3>允许这次打开文件的应用安装 APK</h3>
+      <p>第一次打开 APK 时，系统可能提示「不允许安装来自此来源的未知应用」。点「设置」，查看页面上方的应用名称。从浏览器打开可能显示浏览器名，从下载目录打开可能显示「文件管理」或图中的「内容下载管理器」。确认对应的是刚才用的应用，再打开「允许来自此来源的应用」。如果手机没有自动回到安装界面，按一次返回。</p>
+      <div class="shots pair"><figure><a href="assets/guides/android-apps/permission-prompt.webp" aria-label="查看大图，内容下载管理器被拦截时，提示框右下角有设置按钮。"><img src="assets/guides/android-apps/permission-prompt.webp" width="720" height="448" loading="lazy" alt="内容下载管理器被拦截时，提示框右下角有设置按钮。"></a><figcaption>先点「设置」。如果直接出现安装确认框，可以跳到下一步。</figcaption></figure>
+<figure><a href="assets/guides/android-apps/download-source.webp" aria-label="查看大图，安装未知应用页面显示内容下载管理器和允许来自此来源的应用开关。"><img src="assets/guides/android-apps/download-source.webp" width="720" height="828" loading="lazy" alt="安装未知应用页面显示内容下载管理器和允许来自此来源的应用开关。"></a><figcaption>看清上方的来源名称，再打开红框里的开关。</figcaption></figure></div>
+    </li>
+    <li><h3>确认安装，打开 APKPure</h3>
+      <p>安装弹窗上方应显示 <strong>APKPure</strong>。点右下角「安装」，等系统显示「已安装应用」，再点「打开」。如果第一次启动时出现「精选必备好应用」，可以按返回跳过，直接进入商店。</p>
+      <div class="shots single"><figure><a href="assets/guides/android-apps/install-store.webp" aria-label="查看大图，安卓询问是否安装 APKPure，右下角显示安装。"><img src="assets/guides/android-apps/install-store.webp" width="720" height="448" loading="lazy" alt="安卓询问是否安装 APKPure，右下角显示安装。"></a><figcaption>确认弹窗写着 APKPure，再点「安装」。</figcaption></figure></div>
+    </li>
+  </ol></section>
+  <section><h2>二、在 APKPure 里安装软件（以 YouTube 为例）</h2>
+  <p>下面用 YouTube 走一遍从搜索到安装的过程。想装 Instagram、Facebook、Gmail 或 TikTok 时，在搜索框输入对应的应用名称，打开详情页核对开发者，再点安装。</p>
+  <ol class="steps">
+    <li><h3>搜索 YouTube，点开手机版的结果</h3>
+      <p>点 APKPure 首页顶部搜索框，输入 <strong>YouTube</strong>，按键盘上的搜索键。找到名称为「YouTube」、图标是红底白色播放键的条目，点<strong>应用名称</strong>进入详情页。图中的第一条带「广告」标记，往下一条才是要找的应用。「YouTube for Android TV」是电视版。</p>
+      <div class="shots pair"><figure><a href="assets/guides/android-apps/search-bar.webp" aria-label="查看大图，APKPure 商店首页顶部的搜索栏。"><img src="assets/guides/android-apps/search-bar.webp" width="720" height="477" loading="lazy" alt="APKPure 商店首页顶部的搜索栏。"></a><figcaption>顶栏有时会显示推荐搜索词，点进去即可输入 YouTube。</figcaption></figure>
+<figure><a href="assets/guides/android-apps/search-results.webp" aria-label="查看大图，搜索页的广告下方是手机版 YouTube。"><img src="assets/guides/android-apps/search-results.webp" width="720" height="520" loading="lazy" alt="搜索页的广告下方是手机版 YouTube。"></a><figcaption>点红框里的 YouTube 名称。结果顺序可能变化。</figcaption></figure></div>
+    </li>
+    <li><h3>核对 Google LLC，点页面最底部的「安装」</h3>
+      <p>详情页顶部，<strong>YouTube</strong> 下面应写着开发者 <strong>Google LLC</strong>。确认后点屏幕<strong>最底部、带文件大小的绿色「安装」按钮</strong>。中间广告里的「安装」属于广告中的应用。若弹出「下载完成的通知」，可以点「取消」继续，下载大小会随版本和机型变化。</p>
+      <div class="shots single"><figure><a href="assets/guides/android-apps/youtube-detail.webp" aria-label="查看大图，YouTube 详情页上方显示 Google LLC，底部通栏按钮为安装，中部是广告。"><img src="assets/guides/android-apps/youtube-detail.webp" width="720" height="1440" loading="lazy" alt="YouTube 详情页上方显示 Google LLC，底部通栏按钮为安装，中部是广告。"></a><figcaption>上方认准 Google LLC，下载点整页最下方的红框。</figcaption></figure></div>
+    </li>
+    <li><h3>给 APKPure 安装权限，再确认安装 YouTube</h3>
+      <p>第一次由 APKPure 装软件，系统可能再次弹出来源提示。这次发起安装的是 <strong>APKPure</strong>。点「设置」，确认页面上方写着 APKPure，再开启「允许来自此来源的应用」。回到安装框，看清名称是 <strong>YouTube</strong>，再点「安装」。有的手机会先完成下载才显示这一步。</p>
+      <div class="shots pair"><figure><a href="assets/guides/android-apps/store-source.webp" aria-label="查看大图，安装未知应用页面顶部显示 APKPure，旁边是允许开关。"><img src="assets/guides/android-apps/store-source.webp" width="720" height="828" loading="lazy" alt="安装未知应用页面顶部显示 APKPure，旁边是允许开关。"></a><figcaption>这一次要给 APKPure 开权限。</figcaption></figure>
+<figure><a href="assets/guides/android-apps/install-youtube.webp" aria-label="查看大图，安卓系统弹窗中的应用名称为 YouTube，右下角为安装。"><img src="assets/guides/android-apps/install-youtube.webp" width="720" height="448" loading="lazy" alt="安卓系统弹窗中的应用名称为 YouTube，右下角为安装。"></a><figcaption>确认是 YouTube，点「安装」，等待下载和安装完成。</figcaption></figure></div>
+    </li>
+    <li><h3>看到安装成功后，点「打开」</h3>
+      <p>本次实测中，APKPure 显示 <strong>APP installed.</strong>，表示 YouTube 已装到手机。点「打开」启动，或点「DONE」完成，以后也可以从手机的应用列表打开 YouTube。</p>
+      <div class="shots single"><figure><a href="assets/guides/android-apps/youtube-installed.webp" aria-label="查看大图，APKPure 显示 YouTube、APP installed. 和打开按钮。"><img src="assets/guides/android-apps/youtube-installed.webp" width="720" height="485" loading="lazy" alt="APKPure 显示 YouTube、APP installed. 和打开按钮。"></a><figcaption>这是本次安装完成时的实际画面。</figcaption></figure></div>
+    </li>
+  </ol></section>
+  <section><h2>示例中的 YouTube 装好后打不开，怎么办？</h2>
+    <p><strong>先用同一台手机打开 <a href="https://m.youtube.com/">YouTube 网页版</a>。</strong>如果网页也打不开，先检查 VPN 是否仍然连接、线路是否可用。如果网页能打开，App 却提示需要 Google Play 服务，或者一打开就退回，请查看手机厂商对该机型的 Google 服务支持说明。也可以直接用浏览器观看。</p>
+    <p>装好后，如果平时不用浏览器或文件管理器安装软件，可以在手机设置里搜索「安装未知应用」，选中此前授权的来源，关闭开关。以后用 APKPure 安装或更新应用时，可按需重新授权。<a href="https://support.google.com/pixelphone/answer/7391672?hl=zh-Hans">Android 安装来源说明</a></p>
+  </section>
+</article></main>
+</body>
+</html>

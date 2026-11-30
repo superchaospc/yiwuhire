@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to sign up for YouTube — Cross-Border Resource Hub · kjzyz.com</title>
+<meta name="description" content="Sign up for YouTube on a computer, iPhone or Android phone. Download the app from the App Store or APKPure, create a Google Account and sign in to YouTube.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --accent: #0066cc;
+  --accent-hover: #0077ed;
+  --accent-tint: rgba(0, 102, 204, 0.06);
+  --accent-line: rgba(0, 102, 204, 0.18);
+  --ink: #1d1d1f;
+  --ink-soft: #424245;
+  --ink-mute: #6e6e73;
+  --ink-faint: #86868b;
+  --bg: #ffffff;
+  --bg-soft: #fbfbfd;
+  --bg-panel: #f5f5f7;
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  --font-display: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Inter', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection { background: var(--accent); color: white; }
+a { color: inherit; text-decoration: none; }
+
+.top-bar {
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--line);
+}
+.top-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink-mute);
+}
+.top-bar-icon { display: inline-flex; opacity: 0.7; }
+.top-bar-icon svg { width: 13px; height: 13px; }
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+nav.scrolled { border-bottom-color: var(--line); }
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.logo {
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: inline-block;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-weight: 500;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+.nav-link:hover { color: var(--accent); }
+.nav-link svg { width: 14px; height: 14px; }
+
+.hero {
+  padding: 84px 28px 40px;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hero-logo {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 24px;
+  border-radius: 18px;
+  background: white;
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+}
+.hero-logo img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.hero-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-mute);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  margin-bottom: 18px;
+}
+.hero-sub {
+  max-width: 660px;
+  margin: 0 auto;
+  font-size: 17px;
+  color: var(--ink-mute);
+  line-height: 1.65;
+}
+
+.quick-nav {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 44px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.quick-nav a {
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  background: var(--bg-soft);
+  white-space: nowrap;
+}
+.quick-nav a:hover {
+  color: var(--accent);
+  border-color: var(--accent-line);
+  background: var(--accent-tint);
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 96px;
+}
+.section {
+  padding: 56px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 78px;
+}
+.section:first-child { border-top: none; }
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.section h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 42px);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+.section-desc {
+  max-width: 720px;
+  color: var(--ink-mute);
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+.steps {
+  display: grid;
+  gap: 0;
+}
+.step {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 18px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.step:last-child { border-bottom: none; }
+.step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bg-panel);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+}
+.step-body h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+.step-body p,
+.step-body li {
+  font-size: 15px;
+  color: var(--ink-soft);
+  line-height: 1.75;
+}
+.step-body ul {
+  margin-top: 8px;
+  padding-left: 18px;
+}
+.step-body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.inline-link {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.note-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+.note {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+.note h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+.note p {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.callout {
+  background: var(--accent-tint);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-top: 26px;
+}
+.vpn-prep { max-width: 660px; margin-inline: auto; text-align: left; }
+.callout-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.callout p {
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.7;
+}
+footer {
+  padding: 48px 28px 40px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+.foot-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.foot-inner .logo {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 760px) {
+  .top-bar-inner { padding: 8px 18px; font-size: 11px; justify-content: flex-start; }
+  .nav-inner { padding: 0 18px; }
+  .nav-links { gap: 10px; }
+  .nav-link span { display: none; }
+  .hero { padding: 56px 20px 30px; }
+  .quick-nav { padding: 0 20px 30px; justify-content: center; flex-wrap: wrap; }
+  main { padding: 0 20px 72px; }
+  .section { padding: 42px 0; }
+  .step { grid-template-columns: 38px 1fr; gap: 12px; }
+  .note-grid { grid-template-columns: 1fr; }
+}
+
+.guide-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 350px); align-items: start; gap: 28px; margin-top: 12px; }
+.guide-row p + p { margin-top: 12px; }
+.guide-image img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 12px; }
+.guide-image figcaption { color: var(--ink-mute); font-size: 13px; line-height: 1.6; margin-top: 8px; }
+.guide-image a { display: block; }
+.step-body { min-width: 0; }
+@media (max-width: 760px) {
+  .guide-row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .guide-image { width: min(100%, 430px); margin: 0 auto; }
+  .step { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; }
+  .step .guide-row { grid-column: 1 / -1; }
+  .step .small-heading { align-self: center; }
+  .step .small-heading h3 { margin-bottom: 0; }
+}
+@media (min-width: 761px) {
+  .step .guide-row { grid-column: 2; margin-top: -8px; }
+}
+.guide-image img.store-account-shot { width: auto; max-width: 100%; height: 290px; margin-inline: auto; }
+.app-entry { margin-top: 28px; }
+</style>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://yiwuhire.com/en/youtube-guide.html">
+<link rel="alternate" hreflang="zh-CN" href="https://yiwuhire.com/youtube-guide.html">
+<link rel="alternate" hreflang="en" href="https://yiwuhire.com/en/youtube-guide.html">
+<link rel="stylesheet" href="/assets/css/language.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <span class="top-bar-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    </span>
+    <span>This guide covers common account registration and sign-in steps. Follow the platform’s rules and applicable local laws.</span>
+  </div>
+</div>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="/en/" class="logo"><span class="logo-dot"></span>Cross-Border Resource Hub</a>
+    <div class="nav-links">
+      <a href="/en/setup.html" aria-label="Setup guides" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span>Setup guides</span>
+      </a>
+      <a href="/en/" aria-label="Back to home" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>Back to home</span>
+      </a>
+    <a class="language-switch" href="/youtube-guide.html" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-logo">
+    <img src="/assets/logos/youtube.svg" alt="YouTube">
+  </div>
+  <div class="hero-eyebrow">ACCOUNT GUIDE</div>
+  <h1>How to sign up for YouTube</h1>
+  <p class="hero-sub">New to YouTube? You can <a class="inline-link" href="#register">sign up in a desktop browser</a> or <a class="inline-link" href="#app-register">sign up in the app</a>. Both methods create a Google Account. If you already use Gmail or have another Google Account, you can use it to sign in to YouTube.</p>
+  <aside class="callout vpn-prep" aria-label="Before you sign up">
+    <p><strong>Connect to a VPN before you start.</strong> If you’re following this guide in mainland China, install and turn on a VPN on the phone or computer you’ll use. Check that Google’s sign-in page opens. If you still need to set up a VPN, see <a class="inline-link" href="/en/airport-guide.html">How to buy and use a VPN proxy service</a>.</p>
+  </aside>
+</header>
+
+<div class="quick-nav" aria-label="On this page"><a href="#iphone">Install on iPhone</a><a href="#android">Install on Android</a><a href="#app-register">Sign up in the app</a><a href="#register">Sign up in a desktop browser</a><a href="#verification">Verification and email</a><a href="#youtube">Sign in to YouTube</a></div>
+<main>
+<section class="section" id="iphone">
+  <h2>Download the YouTube mobile app</h2>
+  <div class="guide-row">
+    <div class="step-body">
+      <h3>iPhone step 1. Sign in to the US App Store</h3>
+      <p>Open the App Store on your iPhone, tap the profile picture in the upper right and sign in with your own <strong>US Apple ID</strong>. To switch accounts, use the account page in the App Store and keep your current iCloud account signed in.</p>
+      <p>If you need to buy a US Apple ID, you can browse these stores: <a class="inline-link" href="https://www.reegifts.com/">Store 1</a>, <a class="inline-link" href="https://waiquid.com/">Store 2</a>, <a class="inline-link" href="https://www.guowaiid.com/">Store 3</a>. For instructions on switching accounts, see <a class="inline-link" href="/en/shadowrocket-apple-id.html">How to buy a US Apple ID and Shadowrocket</a>.</p>
+    </div>
+    <figure class="guide-image">
+      <a href="/assets/tiktok-iphone-setup/store-account.webp"><img class="store-account-shot" src="/assets/tiktok-iphone-setup/store-account.webp" width="595" height="1280" loading="lazy" alt="App Store home screen with an arrow pointing to the profile picture in the upper right"></a>
+      <figcaption>Tap the profile picture in the upper right to open your App Store account. Tap the image to enlarge it.</figcaption>
+    </figure>
+  </div>
+  <div class="guide-row app-entry">
+    <div class="step-body">
+      <h3>Step 2. Search the App Store for YouTube</h3>
+      <p>Tap the Search tab with the magnifying glass and enter <strong>YouTube</strong>. Tap “youtube” in the suggestions or Search on the keyboard. You can also go straight to <a class="inline-link" href="https://apps.apple.com/us/app/youtube/id544007664">YouTube in the US App Store</a>.</p>
+    </div>
+    <figure class="guide-image">
+      <a href="/assets/youtube-guide/app-store-search.webp"><img src="/assets/youtube-guide/app-store-search.webp" width="508" height="270" loading="lazy" alt="An iPhone App Store search for youtube, with youtube as the first suggestion and youtube kids below it"></a>
+      <figcaption>Tap the first suggestion, “youtube,” to see the results.</figcaption>
+    </figure>
+  </div>
+  <div class="guide-row app-entry">
+    <div class="step-body">
+      <h3>Step 3. Find the YouTube app and tap Get</h3>
+      <p>Look for the red icon with the white play button beside <strong>YouTube</strong>. If several names look similar, tap the app name to open its listing and check that the developer is Google.</p>
+      <p>If this is your first download, tap the blue <strong>GET</strong> button and confirm when prompted. If you’ve downloaded it with this Apple ID before, tap the cloud icon to download it again. When the button reads Open, tap it to launch YouTube and follow the instructions to <a class="inline-link" href="#app-register">sign in or sign up in the app</a>.</p>
+    </div>
+    <figure class="guide-image">
+      <a href="/assets/youtube-guide/app-store-get.webp"><img src="/assets/youtube-guide/app-store-get.webp" width="508" height="577" loading="lazy" alt="App Store search results showing a blue Get button to the right of the YouTube name and red-and-white icon"></a>
+      <figcaption>The Get button is to the right of YouTube. Both App Store search images are from <a class="inline-link" style="display:inline" href="https://www.ageuk.org.uk/siteassets/documents/digital-instruction-guides/a-guide-to-entertainment-and-hobbies-online.pdf#page=52">page 52 of Age UK’s illustrated guide</a>.</figcaption>
+    </figure>
+  </div>
+  <div class="app-entry" id="android" style="scroll-margin-top:78px">
+    <h3>Download YouTube through APKPure on Android</h3>
+    <div class="guide-row">
+      <div class="step-body">
+        <h3>1. Download and install APKPure in your mobile browser</h3>
+        <p>If your phone doesn’t have Google Play, you can use the APKPure store. In your Android browser, open the <a class="inline-link" href="https://apkpuredownload.com/">APKPure app download page</a> and tap the green button labeled <strong>Download APKPure App</strong>. You can also find APKPure in the <a class="inline-link" href="/en/#android-app-store">Android app stores</a> section on our homepage.</p>
+        <p>When the download finishes, open the installer from your browser’s Downloads list and tap Install. If Android asks whether to allow apps from this source, check the source, grant permission and return to the installer. Tap Open to launch the APKPure store.</p>
+      </div>
+      <figure class="guide-image">
+        <a href="/assets/guides/apkpure-download.webp"><img src="/assets/guides/apkpure-download.webp" width="780" height="887" loading="lazy" alt="APKPure download page with a green Download APKPure App button"></a>
+        <figcaption>The green button on the APKPure download page downloads the store itself.</figcaption>
+      </figure>
+    </div>
+    <div class="guide-row app-entry">
+      <div class="step-body">
+        <h3>2. Find and install YouTube in APKPure</h3>
+        <p>In the APKPure search box, enter <strong>YouTube</strong>. Open the matching app and check that the developer is <strong>Google LLC</strong>. If the listing shows a package name, it should be <code>com.google.android.youtube</code>. Tap Download or Install and follow the prompts. The first time APKPure installs an app, Android may ask for permission. Check the app name in the prompt before continuing.</p>
+        <p>After installation, open YouTube and follow the <a class="inline-link" href="#app-register">in-app sign-up steps</a>. If YouTube reports that Google Play services are missing or you can’t add an account, you can <a class="inline-link" href="#register">sign up for YouTube in your mobile browser</a>.</p>
+        <p>If you already have Google Play, you can install the app directly from <a class="inline-link" href="https://play.google.com/store/apps/details?id=com.google.android.youtube">YouTube on Google Play</a>.</p>
+      </div>
+      <figure class="guide-image">
+        <a href="/en/assets/guides/apkpure-youtube-search.svg"><img src="/en/assets/guides/apkpure-youtube-search.svg" width="432" height="244" loading="lazy" alt="YouTube search in APKPure showing the developer, Google LLC, and the package name"></a>
+        <figcaption>Example search in the store. Check the app name and developer before downloading.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="section" id="app-register">
+  <h2>Sign up in the mobile app on iPhone or Android</h2>
+  <div class="guide-row app-entry">
+    <div class="step-body">
+      <h3>1. Find the sign-up option in YouTube</h3>
+      <p>Tap your profile picture in the lower right, then tap Sign in. If you see a list of accounts, choose an existing Google Account to sign in or tap Add account to create a new one. If another account is already signed in, tap the profile picture in the lower right, go to Settings, then Account, and tap the plus sign to add an account.</p>
+    </div>
+    <figure class="guide-image">
+      <a href="/en/assets/guides/youtube-iphone-entry.svg"><img src="/en/assets/guides/youtube-iphone-entry.svg" width="380" height="310" loading="lazy" alt="Tap the profile picture in the lower right, then Sign in, Add account, Create account and For my personal use"></a>
+      <figcaption>This example shows an iPhone. On Android, start with the profile picture in the lower right too. Button labels may vary slightly by version.</figcaption>
+    </figure>
+  </div>
+  <div class="step-body app-entry">
+    <h3>2. Create a Google Account and return to YouTube</h3>
+    <p>On the Google sign-in screen, tap Create account and choose For my personal use if the account is for you. Enter your name and birthday, choose a Gmail address, set a password and complete any verification Google requests. See the <a class="inline-link" href="#account-details">illustrated account setup steps</a> below. If the app doesn’t offer sign-up, open <a class="inline-link" href="https://accounts.google.com/signup">Google’s sign-up page</a> in your mobile browser, create the account, then return to the app and select it.</p>
+    <p>Once sign-up is complete, return to YouTube and tap the profile picture in the lower right. Check that your new account appears.</p>
+  </div>
+</section>
+
+<section class="section" id="register"><div class="section-label">Part 01</div><h2>Sign up for YouTube in a desktop browser</h2><p class="section-desc">In your browser, open <a class="inline-link" href="https://www.youtube.com/">the YouTube website</a> and select Sign in in the upper right to open Google’s sign-in page. If you already have a Google Account, go straight to <a class="inline-link" href="#youtube">Sign in to YouTube</a>. If this is your first account, follow the screenshots below, complete verification, then return to YouTube and sign in.</p><div class="steps">
+<div class="step"><span class="step-num">01</span><div class="step-body small-heading"><h3>Open Google and select Create account</h3></div><div class="guide-row"><div class="step-body">
+<p>In your phone’s browser or on a computer, open <a class="inline-link" href="https://accounts.google.com/signin?hl=en">Google’s sign-in page</a>. If this is your first account, leave the email field blank and select <strong>Create account</strong>, marked in red in the screenshot.</p>
+<p>If Google asks who the account is for, choose <strong>For my personal use</strong>. If the screen already asks for your name, go to the next step.</p>
+</div><figure class="guide-image"><a href="/assets/youtube-guide/first.png" aria-label="Enlarge the Google sign-in screen showing Create account"><img src="/assets/youtube-guide/first.png" width="430" height="451" loading="lazy" alt="A red box marks Create account in the lower left of the Google sign-in screen."></a><figcaption>Figure 1. A red box marks Create account in the lower left of the Google sign-in screen.</figcaption></figure></div></div>
+<div class="step" id="account-details" style="scroll-margin-top:78px"><span class="step-num">02</span><div class="step-body small-heading"><h3>Enter your name</h3></div><div class="guide-row"><div class="step-body">
+<p>On the Create a Google Account screen, enter your family name in the <strong>Last name</strong> field and your given name in the <strong>First name</strong> field. For example, Lin Xiao’an would enter Lin in the upper field and Xiao’an in the lower one in the screenshot. You can leave fields marked optional blank.</p>
+<p>Select <strong>Next</strong> when you’re done. You’ll choose your email address later.</p>
+</div><figure class="guide-image"><a href="/assets/youtube-guide/name.png" aria-label="Enlarge the name fields"><img src="/assets/youtube-guide/name.png" width="430" height="480" loading="lazy" alt="The example shows Lin Xiao’an entering the family and given names separately."></a><figcaption>Figure 2. The example shows Lin Xiao’an entering the family and given names separately.</figcaption></figure></div></div>
+<div class="step"><span class="step-num">03</span><div class="step-body small-heading"><h3>Enter your birthday and select a gender</h3></div><div class="guide-row"><div class="step-body">
+<p>Enter your four-digit birth year in Year, select your birth month from the Month menu and enter the day in Day. Use your actual date of birth.</p>
+<p>Open the <strong>Gender</strong> menu and choose the option that fits. You can select Rather not say if you prefer. Then select Next.</p>
+</div><figure class="guide-image"><a href="/assets/youtube-guide/birthday.png" aria-label="Enlarge the birthday and gender fields"><img src="/assets/youtube-guide/birthday.png" width="430" height="495" loading="lazy" alt="In the screenshot, the fields run from year to month to day. Choose the month from the menu."></a><figcaption>Figure 3. In the screenshot, the fields run from year to month to day. Choose the month from the menu.</figcaption></figure></div></div>
+<div class="step"><span class="step-num">04</span><div class="step-body small-heading"><h3>Choose your Gmail address</h3></div><div class="guide-row"><div class="step-body">
+<p><strong>To use a suggested address: </strong>Select one of Google’s suggestions. A blue circle on the left marks your selection. Make a note of the entire address, including <code>@gmail.com</code>, then select Next.</p>
+<p><strong>To choose your own address: </strong>Select Create your own Gmail address. If the field already shows <code>@gmail.com</code> on the right, enter only the username, for example <code>lintravelnotes</code>. If the name is taken, try a different one or add a few digits. <a class="inline-link" href="https://support.google.com/mail/answer/9211434?hl=en">See Google’s username guidelines</a>.</p>
+<p>The <strong>Use your existing email</strong> option in the lower left creates a Google Account with an address you already have. To get a new Gmail address, select one of the options above it.</p>
+</div><figure class="guide-image"><a href="/assets/youtube-guide/address.png" aria-label="Enlarge the Gmail address selection screen"><img src="/assets/youtube-guide/address.png" width="430" height="510" loading="lazy" alt="The first suggested address is selected. The red box in the lower right marks Next."></a><figcaption>Figure 4. The first suggested address is selected. The red box in the lower right marks Next.</figcaption></figure></div></div>
+<div class="step"><span class="step-num">05</span><div class="step-body small-heading"><h3>Enter the same password in both fields</h3></div><div class="guide-row"><div class="step-body">
+<p>Enter a new password for this email account in the first field, using a mix of letters, numbers and symbols. Enter the same password again in the Confirm field.</p>
+<p>If the passwords don’t match, select Show password on your own device and check the capitalization and symbols. Select Next when they match. Save the email address and password in your password manager.</p>
+</div><figure class="guide-image"><a href="/assets/youtube-guide/password.png" aria-label="Enlarge the password and confirmation fields"><img src="/assets/youtube-guide/password.png" width="430" height="545" loading="lazy" alt="Fill in Password at the top and Confirm underneath."></a><figcaption>Figure 5. Fill in Password at the top and Confirm underneath.</figcaption></figure></div></div>
+</div></section>
+<section class="section" id="verification"><div class="section-label">Part 02</div><h2>Verification and email</h2><p class="section-desc">Google chooses which verification method to offer. The next two illustrations show how to receive a code and how to check that your new email address can send and receive messages.</p><div class="steps">
+<div class="step"><span class="step-num">06</span><div class="step-body small-heading"><h3>Follow the verification prompts and finish signing up</h3></div><div class="guide-row"><div class="step-body">
+<p>Google may ask you to confirm you’re a real person. <strong>If you see the text verification screen</strong>, follow the illustration. If Google offers a different method, follow the on-screen instructions. If it moves on without asking, continue signing up.</p>
+<p>If no text arrives, check the country code and phone number, then wait a few minutes. If a phone call is offered, you can receive the code that way. <a class="inline-link" href="https://support.google.com/accounts/answer/114129?hl=en">Get help with Google verification</a>.</p>
+<p>Review your account information when prompted. Read the terms and, if you agree, select the appropriate button to finish. If you see Recovery email, you can enter an address where you already receive mail. It can help you recover the account later.</p>
+</div><figure class="guide-image"><a href="/assets/youtube-guide/verify.png" aria-label="Enlarge the verification example"><img src="/assets/youtube-guide/verify.png" width="860" height="1148" loading="lazy" alt="This example shows the process when Google asks for a code sent by text."></a><figcaption>Figure 6. This example shows the process when Google asks for a code sent by text.</figcaption></figure></div></div>
+<div class="step"><span class="step-num">07</span><div class="step-body small-heading"><h3>Optional: Open your inbox and send your first email</h3></div><div class="guide-row"><div class="step-body">
+<p>Open <a class="inline-link" href="https://mail.google.com/">your Gmail inbox</a>. If you see a list of accounts, choose the one you just created. If prompted to sign in, enter the full email address and password you saved.</p>
+<p>On a computer, select <strong>Compose</strong> in the upper left. In the Gmail mobile app, tap the <strong>pencil icon</strong>. Enter another email address you use as the recipient. Type “Test email” as the subject, write a sentence in the message and select Send.</p>
+<p>Open your usual inbox, find the message and reply to it. When the reply appears in Gmail, you’ve confirmed the new address can send and receive mail.</p>
+</div><figure class="guide-image"><a href="/assets/youtube-guide/inbox.png" aria-label="Enlarge the example of sending and replying to a test email"><img src="/assets/youtube-guide/inbox.png" width="860" height="1200" loading="lazy" alt="Send from the new account, then reply from the old one."></a><figcaption>Figure 7. Send from the new account, then reply from the old one.</figcaption></figure></div></div>
+</div></section>
+<section class="section" id="youtube">
+  <div class="section-label">Part 03</div><h2>Sign in to YouTube</h2>
+  <div class="step"><span class="step-num">08</span><div class="step-body small-heading"><h3>Choose the Google Account you just created</h3></div><div class="guide-row"><div class="step-body">
+  <p>Open <a class="inline-link" href="https://www.youtube.com/">the YouTube website</a> and select <strong>Sign in</strong> in the upper right. If you see your new Gmail address in the list, choose it. If only other accounts appear, select Use another account, enter your full Gmail address, select Next and enter your password.</p>
+  <p>Back on YouTube, select your profile picture to see which account is active. Once you’ve checked the email address, you can subscribe to your favorite channels.</p></div><figure class="guide-image"><img src="/assets/youtube-guide/youtube.png" width="420" height="105" alt="The Sign in button circled in red in the upper-right corner of the YouTube website"><figcaption>Figure 8. The red circle marks Sign in.</figcaption></figure></div></div>
+</section></main>
+<footer>
+  <div class="foot-inner">
+    <div class="logo"><span class="logo-dot"></span>Cross-Border Resource Hub</div>
+    <div>© 2026 KJZYZ.COM · ACCOUNT GUIDE</div>
+  </div>
+</footer>
+
+<script src="/assets/js/guide.js"></script>
+
+</body>
+</html>

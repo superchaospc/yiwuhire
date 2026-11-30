@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TikTok 账号注册与登录指南 — 跨境资源站 · kjzyz.com</title>
+<meta name="description" content="用 iPhone 实际界面说明 TikTok 邮箱注册、验证码、登录与找回密码，并提供官方申诉入口。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --accent: #0066cc;
+  --accent-hover: #0077ed;
+  --accent-tint: rgba(0, 102, 204, 0.06);
+  --accent-line: rgba(0, 102, 204, 0.18);
+  --ink: #1d1d1f;
+  --ink-soft: #424245;
+  --ink-mute: #6e6e73;
+  --ink-faint: #86868b;
+  --bg: #ffffff;
+  --bg-soft: #fbfbfd;
+  --bg-panel: #f5f5f7;
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  --font-display: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Inter', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection { background: var(--accent); color: white; }
+a { color: inherit; text-decoration: none; }
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+nav.scrolled { border-bottom-color: var(--line); }
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.logo {
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: inline-block;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-weight: 500;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+.nav-link:hover { color: var(--accent); }
+.nav-link svg { width: 14px; height: 14px; }
+
+.hero {
+  padding: 84px 28px 40px;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hero-logo {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 24px;
+  border-radius: 18px;
+  background: white;
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+}
+.hero-logo img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.2;
+  text-wrap: balance;
+  letter-spacing: -0.035em;
+  margin-bottom: 18px;
+}
+.hero-sub {
+  max-width: 660px;
+  margin: 0 auto;
+  font-size: 17px;
+  color: var(--ink-mute);
+  line-height: 1.65;
+}
+
+.quick-nav {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 44px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.quick-nav a {
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  background: var(--bg-soft);
+  white-space: nowrap;
+}
+.quick-nav a:hover {
+  color: var(--accent);
+  border-color: var(--accent-line);
+  background: var(--accent-tint);
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 96px;
+}
+.section {
+  padding: 56px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 78px;
+}
+.section:first-child { border-top: none; }
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.section h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 42px);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+.section-desc {
+  max-width: 720px;
+  color: var(--ink-mute);
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+.steps {
+  display: grid;
+  gap: 0;
+}
+.step {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 18px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.step:last-child { border-bottom: none; }
+.step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bg-panel);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+}
+.step-body h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+.step-body p,
+.step-body li {
+  font-size: 15px;
+  color: var(--ink-soft);
+  line-height: 1.75;
+}
+.step-body ul {
+  margin-top: 8px;
+  padding-left: 18px;
+}
+.step-body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.inline-link {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.note-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+.note {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+.note h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+.note p {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.callout {
+  background: var(--accent-tint);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-top: 26px;
+}
+.callout-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.callout p {
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.7;
+}
+footer {
+  padding: 48px 28px 40px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+.foot-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.foot-inner .logo {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 760px) {
+  .nav-inner { padding: 0 18px; }
+  .nav-links { gap: 10px; }
+  .nav-link span { display: none; }
+  .hero { padding: 56px 20px 30px; }
+  .quick-nav { padding: 0 20px 30px; justify-content: center; flex-wrap: wrap; }
+  main { padding: 0 20px 72px; }
+  .section { padding: 42px 0; }
+  .step { grid-template-columns: 38px 1fr; gap: 12px; }
+  .note-grid { grid-template-columns: 1fr; }
+}
+
+.section { scroll-margin-top: 58px; }
+.instruction { padding: 22px 0; border-top: 1px solid var(--line); }
+.instruction h3 { display:flex; align-items:baseline; gap:12px; font-size:clamp(19px,3vw,24px); }
+.instruction h3 span { color:var(--accent);font:600 15px var(--font-mono); }
+.instruction p { max-width:76ch;color:var(--ink-soft);font-size:16px;line-height:1.85;margin-top:10px; }
+.screens { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:18px 0 0;align-items:start; }
+.screens figure {margin:0;padding:14px;background:var(--bg-panel);border:1px solid var(--line);border-radius:12px;max-width:465px;}
+.screens .zoom {display:block;cursor:zoom-in;}
+.screens img {display:block;height:auto;width:auto;max-width:100%;max-height:350px;margin:0 auto;}
+.screens figcaption {font-size:14px;line-height:1.65;color:var(--ink-soft);margin-top:12px;}
+.screens figcaption a {color:var(--accent);}
+@media(max-width:600px){.screens{grid-template-columns:1fr}.instruction{padding:18px 0}.instruction p{margin-top:8px}}
+.email-reminder {padding:12px 16px;border-left:3px solid var(--accent);background:var(--bg-panel);border-radius:4px;}
+.vpn-options {max-width:660px;margin:20px auto 0;padding:18px 20px;text-align:left;background:var(--bg-panel);border-left:3px solid var(--accent);border-radius:6px;}
+.vpn-options h2 {font-size:18px;margin-bottom:5px;}
+.vpn-options p {font-size:16px;line-height:1.7;color:var(--ink-soft);}
+.vpn-links {display:flex;gap:4px 20px;flex-wrap:wrap;margin:5px 0;}
+.vpn-links a {padding:6px 0;text-decoration:underline;text-underline-offset:3px;}
+.region-checks {max-width:660px;margin:20px auto 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:left;list-style:none;scroll-margin-top:80px;}
+.region-checks li {padding:16px 18px;border:1px solid var(--accent-line);border-radius:10px;background:var(--accent-tint);}
+.region-checks strong {font-size:18px;}
+.region-checks p {margin-top:6px;color:var(--ink-soft);font-size:15px;line-height:1.7;}
+@media(max-width:620px){.region-checks{grid-template-columns:1fr;}}
+</style>
+<link rel="stylesheet" href="/assets/css/apple-id-notice.css?v=b53d412691">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://kjzyz.com/tiktok-guide">
+<link rel="alternate" hreflang="zh-CN" href="https://yiwuhire.com/tiktok-guide.html">
+<link rel="alternate" hreflang="en" href="https://yiwuhire.com/en/tiktok-guide.html">
+<link rel="stylesheet" href="/assets/css/language.css">
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-dot"></span>跨境资源站</a>
+    <div class="nav-links">
+      <a href="/tiktok-iphone-setup.html" class="nav-link" aria-label="iPhone 环境设置">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span>iPhone 环境设置</span>
+      </a>
+      <a href="/" class="nav-link" aria-label="返回首页">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>返回首页</span>
+      </a>
+    <a class="language-switch" href="/en/tiktok-guide.html" lang="en" hreflang="en">English</a></div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-logo">
+    <img src="assets/logos/tiktok.svg" alt="TikTok">
+  </div>
+  <h1>注册 TikTok 前，先按目标地区设置环境</h1>
+  <p class="hero-sub"><strong>运营设备建议：长期运营 TikTok，建议直接用 iPhone，不推荐用安卓手机作为运营主机。</strong></p>
+  <p class="hero-sub"><strong>准备注册哪个国家或地区的账号，就先按当地设置 iPhone 地区、时区和 VPN 节点。</strong>具体操作见<a class="inline-link" href="/tiktok-iphone-setup.html#market-settings">各地区环境设置图文教程</a>。<strong>注册用的 iPhone 全程不要插 SIM 卡，只连 Wi-Fi。</strong></p>
+  <ol class="region-checks" id="before-registration" aria-label="按目标地区注册前的四项准备">
+    <li><strong>不要插 SIM 卡</strong><p>如果卡槽里有实体 SIM 卡，先取出来。如果启用了 eSIM，在「设置 → 蜂窝网络」里关闭相应号码，再连上 Wi-Fi。</p></li>
+    <li><strong>VPN 已连接目标地区的节点</strong><p>注册美区账号，先连接美国节点，确认出口 IP 显示「美国 / United States」。注册日区账号，连接日本节点；面向迪拜，连接迪拜节点，出口国家应显示阿联酋（UAE）。<a class="inline-link" href="/tiktok-iphone-setup.html#check">看图检查出口</a></p></li>
+    <li><strong>iPhone 地区和时区与目标市场一致</strong><p>在「设置 → 通用 → 语言与地区」选择国家或地区，在「日期与时间」设置时区。用美国洛杉矶节点，地区选美国、时区选洛杉矶。日本选日本、东京；迪拜选阿联酋、迪拜。系统语言可以保留中文。<a class="inline-link" href="/tiktok-iphone-setup.html#region">看图设置地区和时区</a></p></li>
+    <li><strong>关闭手机定位</strong><p>打开「设置 → 隐私与安全性 → 定位服务」，关闭顶部的「定位服务」开关。如果还要用地图导航，可以保留总开关，在下方点「TikTok」并选「永不」。首次打开 TikTok 时若弹出定位请求，点「不允许」。<a class="inline-link" href="https://support.apple.com/zh-cn/102647">查看 Apple 设置图解</a></p></li>
+  </ol>
+  <aside class="vpn-options" aria-labelledby="vpn-title">
+    <h2 id="vpn-title">注册美区账号，还没有美国 VPN 线路？</h2>
+    <p>下面七家机场任选一家就行。购买含美国节点的套餐，在小火箭里导入线路、选中美国节点并连接。已有美国线路的读者可以跳过购买，直接核对上面的四项准备。</p>
+<div class="vpn-links">
+      <a class="inline-link" href="https://red.bnaffred.com/#/register?code=lz4hDF8t" rel="sponsored">Bitz Net</a>
+      <a class="inline-link" href="https://invite.dginv.click/#/register?code=hDsj8QMu" rel="sponsored">狗狗加速</a>
+      <a class="inline-link" href="https://www.sibker.com/register?invite_code=NcJjAMaC" rel="sponsored">白月光</a>
+      <a class="inline-link" href="https://kitty.fo/register?invite=KST8PI05" rel="sponsored">Kitty Network</a>
+      <a class="inline-link" href="https://love3.p6m6.com/#/register?code=GurRQiUN" rel="sponsored">宝可梦</a>
+      <a class="inline-link" href="https://www.ykkk.best/#/register?code=xUcraJZv" rel="sponsored">YKKCLOUD</a>
+      <a class="inline-link" href="https://tagss.pro/#/auth/ZPks0lvc" rel="sponsored">TAG</a>
+    </div>
+<div class="airport-notice" role="note" aria-label="机场服务免责声明"><strong class="notice-title">免责声明</strong>上述机场均由第三方独立运营。本站与上述机场没有任何商业合作关系，仅提供信息与链接，<strong>不参与运营或售后，不保证服务持续可用</strong>。套餐、付款、线路及退款问题，请<strong>直接联系对应机场客服</strong>。请遵守所在地法律法规，仅用于合法用途。</div>
+  </aside>
+</header>
+
+<div class="quick-nav" aria-label="页面导航">
+  <a href="#register">注册 TikTok</a>
+  <a href="#login">登录 TikTok</a>
+  <a href="#risk">遇到问题</a>
+  <a href="#iphone">iPhone 安装</a>
+</div>
+
+<main>
+<section class="section" id="register"><h2>在 iPhone 上用邮箱注册</h2><p class="section-desc">本教程使用<strong>邮箱注册 TikTok</strong>，推荐用自己的 Gmail 或 Outlook 邮箱。已有邮箱的，确认能正常收信、尚未绑定其他 TikTok 账号，就可以直接开始。</p>
+<p class="section-desc"><strong>还没有邮箱？</strong>先任选一篇教程：<a class="inline-link" href="/gmail-guide.html">如何注册 Gmail 邮箱</a> 或 <a class="inline-link" href="/outlook-guide.html">如何注册 Outlook 邮箱</a>。注册好一个邮箱后，回到这里继续。</p>
+<p class="section-desc">下图来自不同版本的 App，个别按钮名称和出现顺序可能不同；点截图可放大。 <a class="inline-link" href="https://support.tiktok.com/en/getting-started/creating-an-account/creating-an-account">TikTok 官方注册说明</a></p><article class="instruction"><h3><span>01</span>打开 TikTok，找到「注册」</h3><p>打开 TikTok 前，先<a class="inline-link" href="#before-registration">核对目标地区的环境</a>：注册美区账号用美国环境，注册日区账号用日本环境，面向迪拜的账号用阿联酋环境。其他国家或地区同理。</p><p>如果先看到视频，点右下角人形图标 <strong>Profile（个人资料）</strong>。看到 <strong>Log in to TikTok（登录）</strong> 时，点页面底部的 <strong>Sign up（注册）</strong>。看到 <strong>Sign up for TikTok</strong> 后，点<strong>最上面的 Use phone or email（使用手机号或邮箱）</strong>。</p>
+<p class="email-reminder"><strong>用邮箱注册的路径是 Use phone or email → Email。</strong> 手动填写 Gmail 或 Outlook 邮箱地址，跳过下方的 Continue with Apple 和 Continue with Google 快捷登录按钮。</p>
+<div class="screens"><figure><a class="zoom" href="assets/tiktok-register/profile-tab-en.webp" aria-label="放大查看：视频页右下角的 Profile"><img src="assets/tiktok-register/profile-tab-en.webp" width="822" height="300" alt="视频页右下角的 Profile" loading="lazy"></a><figcaption>① 在视频页面底部，点最右边的人形图标 Profile（个人资料）。 <a href="https://apps.apple.com/us/app/tiktok/id835599320">TikTok on the App Store</a></figcaption></figure>
+<figure><a class="zoom" href="assets/tiktok-register/signup-en.webp" aria-label="放大查看：Sign up for TikTok 页首的 Use phone or email 按钮"><img src="assets/tiktok-register/signup-en.webp" width="277" height="367" alt="Sign up for TikTok 页首的 Use phone or email 按钮" loading="lazy"></a><figcaption>② 点最上面的 Use phone or email。即使用 Gmail 邮箱，也从这里进入。 <a href="https://www.living50.com/hubfs/E-Book%20-%20Social%20Media%20What%20Is%20it%20All%20About%3F.pdf#page=35">Living50+ · TikTok Guide</a></figcaption></figure></div></article><article class="instruction" id="birthday"><h3><span>02</span>填写生日，切换到 Email</h3><p class="email-reminder"><strong>按本教程操作，填写生日时，请确认你的出生日期对应的年龄一定要大于 18 周岁。</strong></p><p>看到 <strong>When’s your birthday?</strong> 时，点 Birthday，按页面提示选择本人的出生日期，再点 <strong>Next（下一步）</strong>。如果你的版本先问邮箱，就先填邮箱，再按提示补生日。</p>
+<p>看到 <strong>Phone</strong> 和 <strong>Email</strong> 两个标签时，点 <strong>Email（邮箱）</strong>。在 Email address 一栏输入完整地址，检查拼写和后缀，再点下一步。</p>
+<div class="screens"><figure><a class="zoom" href="assets/tiktok-register/birthday-en.webp" aria-label="放大查看：When’s your birthday? 页面上的 Birthday 和 Next"><img src="assets/tiktok-register/birthday-en.webp" width="312" height="299" alt="When’s your birthday? 页面上的 Birthday 和 Next" loading="lazy"></a><figcaption>③ 点 Birthday 选择本人的出生日期，确认年龄<strong>大于 18 周岁</strong>后，再点 Next。 <a href="https://www.living50.com/hubfs/E-Book%20-%20Social%20Media%20What%20Is%20it%20All%20About%3F.pdf#page=35">Living50+ · TikTok Guide</a></figcaption></figure>
+<figure><a class="zoom" href="assets/tiktok-register/email-tab.webp" aria-label="放大查看：Email 标签选中后显示 Email address 输入框"><img src="assets/tiktok-register/email-tab.webp" width="312" height="287" alt="Email 标签选中后显示 Email address 输入框" loading="lazy"></a><figcaption>④ Email 下方出现横线时，就可以输入邮箱了。 <a href="https://www.living50.com/hubfs/E-Book%20-%20Social%20Media%20What%20Is%20it%20All%20About%3F.pdf#page=35">Living50+ · TikTok Guide</a></figcaption></figure></div></article><article class="instruction"><h3><span>03</span>去邮箱收信，再回 TikTok 完成验证</h3><p>如果 App 提示输入邮箱验证码，先保留当前页面。切到邮件 App，打开 TikTok 刚发来的邮件，再回到 TikTok，把最新验证码填进输入格。验证码只在自己的验证页面使用。</p>
+<p>如果邮件显示 <strong>Verify your email address（验证邮箱地址）</strong> 按钮，核对是本次注册发起的验证邮件，点按钮，完成后返回 TikTok 继续。</p>
+<div class="screens"><figure><a class="zoom" href="assets/tiktok-register/code-field-en.webp" aria-label="放大查看：Enter 6-digit code 页面中的邮箱提示和六位验证码输入格"><img src="assets/tiktok-register/code-field-en.webp" width="900" height="672" alt="Enter 6-digit code 页面中的邮箱提示和六位验证码输入格" loading="lazy"></a><figcaption>⑤ 看 Your code was emailed to 后面的邮箱地址。打开这个邮箱收信，再回到红框输入六位验证码。 <a href="https://www.itgeared.com/how-to-change-tiktok-email/">ITGeared · Email Verification</a></figcaption></figure>
+<figure><a class="zoom" href="assets/tiktok-register/verify-email.webp" aria-label="放大查看：TikTok 验证邮件中的 Verify your email address 按钮"><img src="assets/tiktok-register/verify-email.webp" width="292" height="108" alt="TikTok 验证邮件中的 Verify your email address 按钮" loading="lazy"></a><figcaption>⑥ 收到按钮式邮件时，点粉色的 Verify your email address。 <a href="https://www.living50.com/hubfs/E-Book%20-%20Social%20Media%20What%20Is%20it%20All%20About%3F.pdf#page=35">Living50+ · TikTok Guide</a></figcaption></figure></div></article><article class="instruction"><h3><span>04</span>设置密码，确认注册完成</h3><p>出现 <strong>Create password（创建密码）</strong> 时，为 TikTok 单独设置一个符合屏幕要求的密码，保存在自己的密码管理器里。随后如需填写昵称或 @用户名，按提示完成；用户名已被占用时，换一个即可。</p>
+<p>回到右下角 <strong>Profile</strong>，能看到自己的 <strong>@用户名</strong> 和 <strong>Edit profile（编辑资料）</strong>，就已经进入账号。记下这个用户名，方便下次确认登录的是同一个账号。</p>
+<div class="screens"><figure><a class="zoom" href="assets/tiktok-register/new-password.webp" aria-label="放大查看：创建密码页面的密码框和 Next 按钮"><img src="assets/tiktok-register/new-password.webp" width="281" height="262" alt="创建密码页面的密码框和 Next 按钮" loading="lazy"></a><figcaption>⑦ 在 Enter password 填 TikTok 的新密码，达到页面要求后点 Next。 <a href="https://www.living50.com/hubfs/E-Book%20-%20Social%20Media%20What%20Is%20it%20All%20About%3F.pdf#page=35">Living50+ · TikTok Guide</a></figcaption></figure>
+<figure><a class="zoom" href="assets/tiktok-register/profile-done-en.webp" aria-label="放大查看：个人资料页的 @用户名和 Edit profile 按钮"><img src="assets/tiktok-register/profile-done-en.webp" width="352" height="407" alt="个人资料页的 @用户名和 Edit profile 按钮" loading="lazy"></a><figcaption>⑧ 确认头像下方显示你自己的 @用户名，并能看到 Edit profile（编辑资料）。 <a href="https://www.living50.com/hubfs/E-Book%20-%20Social%20Media%20What%20Is%20it%20All%20About%3F.pdf#page=37">Living50+ · TikTok Guide</a></figcaption></figure></div></article></section>
+<section class="section" id="login"><h2>用注册邮箱登录 TikTok</h2><p class="section-desc">按本教程注册的账号，下次打开 TikTok 时选 Log in，再通过注册邮箱登录。</p><article class="instruction"><h3><span>01</span>用邮箱注册过</h3><p>在登录页选 <strong>Use phone / email / username（使用手机号、邮箱或用户名）</strong>，再点 <strong>Email / Username（邮箱 / 用户名）</strong>。输入注册邮箱或 @用户名，以及这个 TikTok 账号的密码。</p>
+<p>如果 App 要求验证，再按它显示的收件地址或验证方式操作。忘记 TikTok 密码时，点 <strong>Forgot password?（忘记密码？）</strong>，按提示用绑定的邮箱或手机号重设。<a class="inline-link" href="https://support.tiktok.com/en/log-in-troubleshoot/log-in/reset-password">TikTok 官方密码重设说明</a></p>
+<div class="screens"><figure><a class="zoom" href="assets/tiktok-register/login-email.webp" aria-label="放大查看：登录页显示 Email / Username、Password 和 Forgot password?"><img src="assets/tiktok-register/login-email.webp" width="420" height="428" alt="登录页显示 Email / Username、Password 和 Forgot password?" loading="lazy"></a><figcaption>这一页的标题是 Log in。输入框下方能找到 Forgot password?。 <a href="https://techcult.com/how-do-you-login-to-your-tiktok-account/">TechCult · TikTok Login</a></figcaption></figure></div></article><article class="instruction"><h3><span>02</span>Gmail 或 Outlook 应该填在哪里？</h3><p>在 <strong>Email / Username</strong> 输入注册时用的完整 Gmail 或 Outlook 地址，密码栏填写 <strong>TikTok 密码</strong>。即使 iPhone 已登录 Apple ID 或 Gmail，也请使用这里的邮箱入口。</p></article></section>
+<section class="section" id="risk"><h2>卡在哪一步，就看哪一条</h2><p class="section-desc">先看屏幕上的原文。验证码、邮箱占用和账号封禁，各有不同的处理入口。</p><article class="instruction"><h3><span>01</span>收不到验证码</h3><p>核对 TikTok 显示的邮箱和你打开的收件箱是否一致；在邮箱里搜索「TikTok」，也看看垃圾邮件、广告或推广分类。倒计时结束后可点 <strong>Resend code（重新发送）</strong>。收到多封时，使用最近一次请求对应的邮件。</p></article><article class="instruction"><h3><span>02</span>提示邮箱已经被使用</h3><p>如果这个邮箱以前注册过 TikTok，回到 <strong>Log in</strong> 登录原账号；忘记密码就走找回流程。创建另一个独立账号需要使用尚未绑定的邮箱。</p></article><article class="instruction"><h3><span>03</span>出现账号封禁通知</h3><p>打开 TikTok 的封禁通知，查看具体原因。如果认为处理有误，点通知中的 <strong>Appeal（申诉）</strong>，按提示提交说明。如果遇到的是年龄验证，按该通知提供的年龄申诉流程处理。<a class="inline-link" href="https://support.tiktok.com/en/safety-hc/account-and-user-safety/content-violations-and-bans">TikTok 官方封禁与申诉说明</a></p></article></section>
+<section class="section" id="iphone"><h2>还没装好 TikTok？</h2><p class="section-desc">已经安装 TikTok 的读者，先确认<a class="inline-link" href="#before-registration">SIM 卡、VPN 节点、iPhone 地区与时区，以及定位权限</a>，再开始邮箱注册。</p><p><a class="inline-link" href="/tiktok-iphone-setup.html">打开「如何设置 iPhone 上的 TikTok 使用环境」</a>，查看 App Store 下载与手机设置的实际操作图。</p></section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <div class="logo"><span class="logo-dot"></span>跨境资源站</div>
+    <div>© 2026 KJZYZ.COM · ACCOUNT GUIDE</div>
+  </div>
+</footer>
+
+<script src="/assets/js/guide.js"></script>
+
+</body>
+</html>

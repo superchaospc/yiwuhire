@@ -1,0 +1,11 @@
+a.language-switch {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  min-height: 30px; padding: 0 7px; font: 600 13px/1.25 system-ui, sans-serif;
+  color: #075cb5; text-decoration: none; white-space: nowrap;
+}
+a.language-switch:hover, a.language-switch:focus-visible { text-decoration: underline; }
+@media (max-width: 680px) {
+  html[lang="en"] nav .nav-inner { gap: 6px; }
+  html[lang="en"] nav .logo { min-width: 0; }
+  html[lang="en"] .nav-links { flex-shrink: 0; }
+}

@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>如何使用专线 VPN — 跨境资源站 · kjzyz.com</title>
+<meta name="description" content="跨境资源站使用教程，覆盖 Windows、Android、iOS / Mac 全平台 VPN 客户端配置指南。">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --accent: #0066cc;
+  --accent-hover: #0077ed;
+  --accent-tint: rgba(0, 102, 204, 0.06);
+  --accent-line: rgba(0, 102, 204, 0.18);
+
+  --ink: #1d1d1f;
+  --ink-soft: #424245;
+  --ink-mute: #6e6e73;
+  --ink-faint: #86868b;
+
+  --bg: #ffffff;
+  --bg-soft: #fbfbfd;
+  --bg-panel: #f5f5f7;
+
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+
+  --shadow: 0 4px 24px rgba(0,0,0,0.06);
+
+  --font-display: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Inter', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection { background: var(--accent); color: white; }
+a { color: inherit; text-decoration: none; }
+
+/* ============ Top Bar (免责声明) ============ */
+.top-bar {
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--line);
+}
+.top-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink-mute);
+}
+.top-bar-icon { display: inline-flex; opacity: 0.7; }
+.top-bar-icon svg { width: 13px; height: 13px; }
+
+/* ============ Nav ============ */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+nav.scrolled { border-bottom-color: var(--line); }
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+}
+.logo-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: inline-block;
+}
+.nav-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-back:hover { color: var(--accent); }
+.nav-back svg { width: 14px; height: 14px; }
+
+/* ============ Hero ============ */
+.hero {
+  padding: 80px 28px 48px;
+  max-width: 880px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hero-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-mute);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(36px, 5.5vw, 56px);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+.hero .airport-notice { text-align: left; }
+.hero-sub {
+  font-size: 16px;
+  color: var(--ink-mute);
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.55;
+}
+
+.hero-sub + .hero-sub { margin-top: 12px; }
+.hero-sub strong { color: var(--ink); }
+.hero-sub a { color: var(--accent); text-decoration: underline; }
+
+/* ============ Tabs ============ */
+.tabs-wrap {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 28px 96px;
+}
+.tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--bg-panel);
+  border-radius: 12px;
+  padding: 4px;
+  margin-bottom: 48px;
+  position: sticky;
+  top: 64px;
+  z-index: 50;
+  backdrop-filter: blur(20px);
+}
+.tab {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 10px 16px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-mute);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+.tab:hover { color: var(--ink); }
+.tab.active {
+  background: white;
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  font-weight: 600;
+}
+
+/* ============ Panel ============ */
+.panel { display: none; animation: fadeIn 0.4s ease; }
+.panel.active { display: block; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+.panel-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  margin-bottom: 12px;
+  line-height: 1.15;
+}
+.panel-desc {
+  font-size: 16px;
+  color: var(--ink-mute);
+  margin-bottom: 48px;
+  max-width: 640px;
+  line-height: 1.6;
+}
+
+.sub-heading {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin: 56px 0 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.sub-heading:first-of-type { margin-top: 0; }
+
+/* ============ Steps ============ */
+.step {
+  display: flex;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.step:last-of-type { border-bottom: none; }
+
+.step-num {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  width: 32px;
+  letter-spacing: 0.02em;
+}
+
+.step-body { flex: 1; min-width: 0; }
+.step-body h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+.step-body p {
+  font-size: 15px;
+  color: var(--ink-soft);
+  line-height: 1.65;
+  margin-bottom: 8px;
+}
+.step-body p:last-child { margin-bottom: 0; }
+.step-body ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--ink-soft);
+  font-size: 15px;
+  line-height: 1.75;
+}
+.step-body ul li { margin-bottom: 4px; }
+.step-body strong { color: var(--ink); font-weight: 600; }
+.step-body .download-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.step-body .download-link:hover { color: var(--accent-hover); }
+
+.apple-purchase-links { margin: 10px 0 14px; padding-left: 22px; }
+.apple-purchase-links li { margin-bottom: 8px; line-height: 1.65; }
+.apple-purchase-notice {
+  padding: 14px 18px;
+  background: var(--bg-panel);
+  border-left: 3px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.75;
+}
+.apple-purchase-notice-title { display: block; margin-bottom: 4px; }
+
+.kbd {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  background: var(--bg-panel);
+  color: var(--ink);
+  padding: 2px 8px;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ============ Callout ============ */
+.callout {
+  background: var(--accent-tint);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin: 20px 0;
+}
+.callout-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.callout p {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.65;
+  margin-bottom: 6px;
+}
+.callout p:last-child { margin-bottom: 0; }
+.callout strong { color: var(--ink); font-weight: 600; }
+
+/* ============ Footer ============ */
+footer {
+  padding: 48px 28px 40px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+.foot-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.foot-inner .logo { font-size: 14px; color: var(--ink); }
+
+@media (max-width: 680px) {
+  .hero { padding: 56px 20px 32px; }
+  .tabs-wrap { padding: 0 20px 64px; }
+  .tabs { top: 56px; }
+  .tab { font-size: 13px; padding: 8px 10px; }
+  .step { gap: 14px; }
+  .step-num { width: 26px; font-size: 12px; }
+}
+</style>
+<link rel="stylesheet" href="/assets/css/apple-id-notice.css?v=b53d412691">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://kjzyz.com/setup">
+<link rel="alternate" hreflang="zh-CN" href="https://yiwuhire.com/setup.html">
+<link rel="alternate" hreflang="en" href="https://yiwuhire.com/en/setup.html">
+<link rel="stylesheet" href="/assets/css/language.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <span class="top-bar-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    </span>
+    <span>本站工具仅供学习研究、跨境电商与海外业务等合法用途，请遵守所在地法律法规</span>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="logo-dot"></span>跨境资源站</a>
+    <a href="index.html" class="nav-back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      返回首页
+    </a>
+  <a class="language-switch" href="/en/setup.html" lang="en" hreflang="en">English</a></div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-eyebrow">SETUP GUIDE</div>
+  <h1>如何使用专线 VPN</h1>
+  <div class="airport-notice" role="note" aria-labelledby="lawful-use-title">
+    <strong class="notice-title" id="lawful-use-title">合法使用与责任声明</strong>
+    请遵守所在地适用的法律法规，仅将相关服务用于合法且已获授权的活动。配置或连接专线 VPN 前，请确认你有权使用该线路和目标网络。
+    本文仅供技术参考。请勿利用相关服务实施网络诈骗、未经授权访问他人系统或侵犯他人权益。使用者因违法使用相关服务造成的后果，由其依法承担。
+  </div>
+  <p class="hero-sub"><strong>使用本教程的前提是你已经自己搭好了专线，或者已经购买了专线服务。</strong></p>
+  <p class="hero-sub">如果你还没有线路，也不会自己搭建，可以先看<a href="/airport-guide.html">《如何购买和使用 VPN 机场》</a>。“机场”就是提供线路的服务商，买好套餐后就能拿到订阅链接。</p>
+  <p class="hero-sub">已经有线路的读者，请准备好自建时生成或服务商提供的链接或二维码，再选择下方对应的设备，把线路导入客户端。</p>
+</header>
+
+<!-- ============ TABS & PANELS ============ -->
+<div class="tabs-wrap">
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="windows" role="tab">Windows</button>
+    <button class="tab" data-tab="android" role="tab">Android</button>
+    <button class="tab" data-tab="apple" role="tab">iOS / Mac</button>
+  </div>
+
+  <!-- ========== Windows ========== -->
+  <div class="panel active" id="windows">
+    <div class="section-label">Platform 01</div>
+    <h2 class="panel-title">Windows 电脑</h2>
+    <p class="panel-desc">适用于 Windows 10 与 Windows 11。Windows 7 用户请联系客服获取旧版客户端。</p>
+
+    <h3 class="sub-heading">安装与配置</h3>
+
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-body">
+        <h4>下载并解压 v2rayN</h4>
+        <p>点击 <a class="download-link" href="https://github.com/2dust/v2rayN/releases" target="_blank" rel="noopener noreferrer">v2rayN Windows 下载</a>，在发布页的 <strong>Assets（下载文件）</strong> 中选择 Windows 压缩包，下载后解压到任意文件夹（建议新建一个固定目录长期使用）。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-body">
+        <h4>启动程序</h4>
+        <p>打开解压后的文件夹，找到名为 <span class="kbd">v2rayN.exe</span> 的文件（图标为字母 <strong>V</strong>），双击运行。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-body">
+        <h4>导入订阅链接</h4>
+        <p>复制客服提供的订阅链接到剪贴板，然后：</p>
+        <ul>
+          <li>在 v2rayN 程序左上角点击 <strong>"配置"</strong></li>
+          <li>选择菜单第一项 <strong>"从剪贴板导入链接"</strong></li>
+          <li>订阅链接会自动导入并解析所有节点</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">04</div>
+      <div class="step-body">
+        <h4>设置系统代理</h4>
+        <p>在程序最下方找到 <strong>"清除系统代理"</strong>，点击展开后选择 <strong>"自动配置系统代理"</strong>。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">05</div>
+      <div class="step-body">
+        <h4>重启程序使配置生效</h4>
+        <ul>
+          <li>在屏幕最右下角找到红色的 <strong>V</strong> 图标</li>
+          <li>右键点击，选择 <strong>"退出"</strong></li>
+          <li>重新双击 v2rayN.exe 启动程序</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">常见问题</h3>
+
+    <div class="callout">
+      <div class="callout-label">延迟显示 −1</div>
+      <p>正常运行时，软件右下角延迟应为正数。如显示 <span class="kbd">−1</span>，通常是系统时间不准确导致。</p>
+      <p>解决方法：进入 Windows 系统设置 → <strong>日期和时间</strong> → <strong>同步时钟</strong>，然后重启 v2rayN 即可。</p>
+    </div>
+
+    <div class="callout">
+      <div class="callout-label">使用 WhatsApp 桌面版</div>
+      <p>如需在 Windows 上使用 WhatsApp 客户端版本，请在软件最底部勾选 <strong>"启用 TUN"</strong> 选项，部分非浏览器应用才能走代理。</p>
+    </div>
+  </div>
+
+  <!-- ========== Android ========== -->
+  <div class="panel" id="android">
+    <div class="section-label">Platform 02</div>
+    <h2 class="panel-title">Android 手机</h2>
+    <p class="panel-desc">适用于所有 Android 系统手机与平板。推荐使用 v2rayNG 或 NekoBox。</p>
+
+    <h3 class="sub-heading">安装与配置</h3>
+
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-body">
+        <h4>安装 App</h4>
+        <p>点击以下链接，下载并安装任意一个 Android 客户端：</p>
+        <ul>
+          <li><a class="download-link" href="https://github.com/2dust/v2rayNG/releases" target="_blank" rel="noopener noreferrer">v2rayNG APK 下载</a> — 经典款，功能完整</li>
+          <li><a class="download-link" href="https://github.com/MatsuriDayo/NekoBoxForAndroid/releases" target="_blank" rel="noopener noreferrer">NekoBox APK 下载</a> — 界面更现代，支持协议更多</li>
+        </ul>
+        <p style="margin-top: 10px;">打开发布页后，展开 <strong>Assets（下载文件）</strong>，选择适合手机的 <strong>.apk</strong> 安装包下载。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-body">
+        <h4>导入订阅链接</h4>
+        <p>复制客服提供的订阅链接到剪贴板，然后：</p>
+        <ul>
+          <li>打开安装好的 App</li>
+          <li>点击右上角的 <strong>"+"</strong> 图标</li>
+          <li>选择菜单中的 <strong>"从剪贴板导入链接"</strong></li>
+        </ul>
+        <p style="margin-top: 10px;">如果客服提供的是二维码，也可以在 App 内选择 <strong>"扫描二维码"</strong> 直接导入。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-body">
+        <h4>启动 VPN</h4>
+        <ul>
+          <li>在 App 内选中导入的线路（点选高亮）</li>
+          <li>点击 App 最底部的 <strong>三角形开关</strong> 启动连接</li>
+          <li>系统弹出 VPN 权限请求时选择"允许"</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== Apple ========== -->
+  <div class="panel" id="apple">
+    <div class="section-label">Platform 03</div>
+    <h2 class="panel-title">iPhone · iPad · Mac</h2>
+    <p class="panel-desc">适用于所有苹果生态设备，推荐统一使用 Shadowrocket（小火箭）。</p>
+
+    <h3 class="sub-heading">安装与配置</h3>
+
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-body">
+        <h4>下载 Shadowrocket</h4>
+        <p>使用 <strong>美区 Apple ID</strong> 登录 App Store，搜索并下载 <strong>Shadowrocket</strong>。该应用国区下架，必须使用海外区账号。</p>
+        <p style="margin-top: 8px;">没有美区 Apple ID？可从以下商城首页选择「已购 Shadowrocket」的美区独享账号。价格、库存及售后条款以商家页面为准。</p>
+        <ol class="apple-purchase-links">
+          <li><a class="download-link" href="https://www.reegifts.com/" target="_blank" rel="noopener noreferrer">购买网站一</a></li>
+          <li><a class="download-link" href="https://waiquid.com/" target="_blank" rel="noopener noreferrer">购买网站二</a></li>
+          <li><a class="download-link" href="https://www.guowaiid.com/" target="_blank" rel="noopener noreferrer">购买网站三</a></li>
+        </ol>
+        <aside class="apple-purchase-notice" aria-label="购买免责声明"><strong class="apple-purchase-notice-title">免责声明</strong>本站（kjzyz.com）与所列 Apple ID 销售网站<strong>没有任何合作关系</strong>，仅提供商城首页链接，不代表对后续交易或账号可用性的保证。购买、付款、发货、账号使用及退款等问题，请<strong>直接联系购买网站客服</strong>，本站不提供销售或售后服务。</aside>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-body">
+        <h4>导入配置</h4>
+        <ul>
+          <li>打开 Shadowrocket，点击左上角的 <strong>扫码按钮</strong></li>
+          <li>扫描客服提供的订阅二维码</li>
+          <li>弹出任何权限请求，<strong>全部选择"允许"</strong></li>
+        </ul>
+        <p style="margin-top: 10px;">如果只有订阅链接没有二维码，也可以点击右上角 <strong>"+"</strong> → 选择 <strong>"Subscribe"</strong> 粘贴链接导入。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-body">
+        <h4>启动 VPN</h4>
+        <ul>
+          <li>导入成功后，在 App 内选中线路</li>
+          <li>打开右上角的 <strong>VPN 开关</strong> 即可连接</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-label">首次连接提示</div>
+      <p>首次连接时，系统会弹出 <strong>"是否允许添加 VPN 配置"</strong> 的提示，请选择 <strong>允许</strong>。此后再次启动 VPN 不会重复弹出此提示。</p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-inner">
+    <div class="logo"><span class="logo-dot"></span>跨境资源站</div>
+    <div>© 2026 KJZYZ.COM · ALL RIGHTS RESERVED</div>
+  </div>
+</footer>
+
+<script src="/assets/js/setup.js"></script>
+
+</body>
+</html>

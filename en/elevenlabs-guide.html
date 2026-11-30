@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foreign-Language Dubbing with ElevenLabs · Cross-Border Resource Hub</title>
+<meta name="description" content="Follow illustrated steps for instant and professional voice cloning, choosing a library voice, generating narration from a script and downloading audio. Includes plans and payment options.">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; color: #1d1d1f; background: #fff; font: 17px/1.8 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  a { color: #0066bc; text-underline-offset: 4px; }
+  a:focus-visible { outline: 2px solid #0066bc; outline-offset: 4px; }
+  .site-nav { border-bottom: 1px solid #dce2e8; }
+  .nav-inner { max-width: 1140px; margin: auto; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .site-nav a { text-decoration: none; font-size: 14px; }
+  .site-nav .brand { color: #1d1d1f; font-size: 17px; font-weight: 650; }
+  .brand::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; background: #0066cc; border-radius: 50%; }
+  main { max-width: 830px; margin: auto; padding: clamp(36px, 6vw, 68px) 22px 64px; }
+  .eyebrow, .meta { color: #656b73; font-size: 14px; }
+  .eyebrow { display: flex; align-items: center; gap: 9px; margin-bottom: 14px; }
+  .eyebrow img { width: 25px; height: 25px; object-fit: contain; }
+  .intro-cta { margin: 24px 0; }
+  .affiliate-button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 10px; padding: 11px 24px; border: 1px solid #0066bc; border-radius: 10px; background: #0066bc; color: #fff; text-decoration: none; font-size: 17px; font-weight: 650; }
+  .affiliate-button:hover { background: #00549b; border-color: #00549b; }
+  h1, h2 { line-height: 1.35; margin: 0; }
+  h1 { font-size: clamp(31px, 5vw, 48px); letter-spacing: -.035em; }
+  h2 { font-size: clamp(23px, 3vw, 28px); }
+  h3 { font-size: 20px; line-height: 1.5; margin: 22px 0 7px; }
+  p { margin: 12px 0; }
+  section { margin-top: 40px; padding-top: 30px; border-top: 1px solid #e4e7eb; scroll-margin-top: 20px; }
+  ol, ul { padding-left: 1.5em; }
+  li { padding-left: .25em; margin-block: .6em; }
+  .steps > li { margin: 22px 0; }
+  .steps h3 { margin: 0; }
+  .steps p { margin: 6px 0; }
+  .contents { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 22px; font-size: 15px; }
+  aside { border-left: 3px solid #476782; padding: 12px 16px; background: #f2f6f9; margin: 20px 0; }
+  aside p { margin: 0; }
+  .table-wrap { overflow-x: auto; margin: 20px 0 12px; }
+  table { width: 100%; min-width: 570px; border-collapse: collapse; font-size: 15px; text-align: left; }
+  caption { text-align: left; font-weight: 600; margin-bottom: 10px; }
+  th, td { padding: 13px 12px; border-bottom: 1px solid #dce2e8; vertical-align: top; }
+  th { background: #f2f6f9; font-weight: 600; }
+  .source { font-size: 14px; color: #656b73; }
+  .screenshot { margin: 22px 0; }
+  .screenshot > a { display: block; cursor: zoom-in; }
+  .screenshot img { display: block; width: 100%; height: auto; border: 1px solid #dce2e8; border-radius: 12px; }
+  .screenshot figcaption { margin-top: 9px; font-size: 14px; line-height: 1.7; color: #50545a; }
+  .screenshot.compact { max-width: 586px; }
+  .flow { font-weight: 600; line-height: 2; }
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #e4e7eb; color: #656b73; font-size: 14px; }
+  @media (max-width: 600px) { .nav-inner { padding-inline: 20px; } main { padding-inline: 20px; } th, td { padding: 10px; } .affiliate-button { width: 100%; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://yiwuhire.com/en/elevenlabs-guide.html">
+<link rel="alternate" hreflang="zh-CN" href="https://yiwuhire.com/elevenlabs-guide.html">
+<link rel="alternate" hreflang="en" href="https://yiwuhire.com/en/elevenlabs-guide.html">
+<link rel="stylesheet" href="/assets/css/language.css">
+</head>
+<body>
+<nav class="site-nav" aria-label="Site navigation"><div class="nav-inner"><a class="brand" href="/en/">Cross-Border Resource Hub</a><a href="/en/">Home</a><a class="language-switch" href="/elevenlabs-guide.html" lang="zh-CN" hreflang="zh-CN">中文</a></div></nav>
+<main><article>
+  <header>
+    <div class="eyebrow"><img src="/assets/logos/elevenlabs.png" alt="">Getting started with AI voice-overs</div>
+    <h1>How to Dub in Another Language with ElevenLabs</h1>
+    <p>ElevenLabs can read a script in your own voice or narrate a video with a library voice. Choose a voice, then paste your script into  <strong>Text to Speech</strong> to generate the audio and download it to your computer.</p>
+    <p>There are three ways to get a voice ready: <strong>make an instant clone of your own voice, train a professional clone, or choose a voice from the library.</strong> This guide takes you from choosing a plan to exporting your first voice-over.</p>
+    <div class="intro-cta"><a class="affiliate-button" href="https://try.elevenlabs.io/x4mk50twfpyl" target="_blank" rel="sponsored noopener">Visit ElevenLabs  <span aria-hidden="true">↗</span></a></div>
+    <p class="meta">Updated  <time datetime="2026-11-15">November 15, 2026</time>  · Web app walkthrough</p>
+    <p class="source">The screenshots come from ElevenLabs’ own tutorials. Select an image to enlarge it. The layout may change, so look for the feature names shown in the captions.</p>
+    <nav class="contents" aria-label="On this page"><a href="#plans">Plans and prices</a><a href="#instant">Instant cloning</a><a href="#professional">Professional cloning</a><a href="#library">Voice Library</a><a href="#generate">Generate and download audio</a><a href="#payment">Payment options</a></nav>
+  </header>
+
+  <section id="plans" aria-labelledby="plans-title">
+    <h2 id="plans-title">Create an account and choose a plan</h2>
+    <p>Visit the  <a href="https://try.elevenlabs.io/x4mk50twfpyl" rel="sponsored">ElevenLabs website</a> and click  <strong>Sign up</strong> to create an account. Before subscribing, decide whether you want to clone your voice or use a library voice.</p>
+    <div class="table-wrap" role="region" aria-label="Plan comparison. Scroll horizontally on smaller screens." tabindex="0">
+      <table>
+        <caption>Published monthly prices in US dollars, before tax</caption>
+        <thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">Monthly credits</th><th scope="col">What you can do</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Free</th><td>$0</td><td>10,000</td><td>Try selected library voices for noncommercial projects</td></tr>
+          <tr><th scope="row">Starter</th><td>$6/month</td><td>30,000</td><td>Use instant cloning and library voices for commercial narration</td></tr>
+          <tr><th scope="row">Creator</th><td>$11 for the first month<br>Then $22/month</td><td>121,000</td><td>Use professional and instant cloning</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>These <strong>monthly plans include a credit allowance</strong>. Generating audio uses credits. The amount depends on the text, model and voice, so there is no fixed conversion to minutes. If you need more, choose a plan based on your actual usage.</p>
+    <p>The Starter page has shown a $1 first-month offer, but the dates did not match when this guide was checked. The table uses the regular monthly price. Your checkout page shows the applicable discount, taxes and final charge.</p>
+    <p class="source">Prices checked November 15, 2026 ·  <a href="https://elevenlabs.io/pricing">Official plans and credit allowances</a></p>
+    <aside><p><strong>For monetized videos, ads or other commercial work, </strong>use at least Starter. Audio generated on the free plan is for noncommercial use. Generate the audio you intend to publish commercially while your paid subscription is active. <a href="https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform">Commercial licensing details</a></p></aside>
+  </section>
+
+  <section id="instant" aria-labelledby="instant-title">
+    <h2 id="instant-title">Option 1. Make an instant clone of your voice</h2>
+    <p><strong>Minimum plan: Starter, $6/month. </strong>Use this to hear how well a short recording captures your voice before committing to a longer recording session.</p>
+    <p>Prepare  <strong>1–2 minutes</strong> of yourself speaking. Record in a quiet room at a natural pace. Keep the microphone distance and volume steady, and avoid music, echo and other voices. ElevenLabs advises against uploading more than three minutes just to improve an instant clone.</p>
+    <ol>
+      <li>In the left sidebar, click  <strong>Voices</strong>, then select  <strong>＋</strong>.</li>
+      <li>Choose  <strong>Instant Voice Clone</strong>.</li>
+      <li>Upload the recording or follow the prompts to record directly.</li>
+      <li>Name the voice, confirm your rights to use it and click  <strong>Save voice</strong>.</li>
+      <li>Go to  <strong>My Voices</strong>, find the voice you saved and click  <strong>Use voice</strong>.</li>
+    </ol>
+    <p>Now give your voice something to read. Continue to <a href="#generate">Generate and download audio</a>.</p>
+    <figure class="screenshot">
+      <a href="/assets/guides/elevenlabs/instant-clone.webp" target="_blank" rel="noopener" aria-label="Enlarge the instant cloning setup and save screen"><img src="/assets/guides/elevenlabs/instant-clone.webp" width="1600" height="900" loading="lazy" alt="Instant Voice Clone form with a Name field, a rights confirmation checkbox and Save voice at the lower right."></a>
+      <figcaption>Figure 1. After uploading, enter a voice name under  <strong>Name</strong>, confirm your rights and click  <strong>Save voice</strong>. <a href="https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning">Source: ElevenLabs’ instant cloning tutorial</a></figcaption>
+    </figure>
+    <p class="source"><a href="https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning">Official instant cloning tutorial</a></p>
+  </section>
+
+  <section id="professional" aria-labelledby="professional-title">
+    <h2 id="professional-title">Option 2. Train a professional clone of your voice</h2>
+    <p><strong>Minimum plan: Creator, $11 for the first month and $22/month thereafter. </strong>Consider this option for an ongoing video series, course or audiobook where a closer match to your own voice matters.</p>
+    <p>Prepare at least  <strong>30 minutes</strong> of your own speech. For better results, aim for  <strong>2–3 hours</strong>. Use the same equipment and keep the room, microphone distance and delivery consistent. Record only your voice, without music, noticeable noise or echo.</p>
+    <figure class="screenshot">
+      <a href="/assets/guides/elevenlabs/professional-upload.webp" target="_blank" rel="noopener" aria-label="Enlarge the professional cloning upload screen"><img src="/assets/guides/elevenlabs/professional-upload.webp" width="1600" height="900" loading="lazy" alt="Professional Voice Clone screen with the name and recording language on the left, and Upload samples and Record yourself on the right."></a>
+      <figcaption>Figure 2. Enter a voice name and recording language on the left. On the right, choose  <strong>Upload samples</strong>  to add recordings or  <strong>Record yourself</strong>  to record directly. <a href="https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/professional-voice-cloning">Source: ElevenLabs’ professional cloning tutorial</a></figcaption>
+    </figure>
+    <ol>
+      <li>Go to  <strong>Voices → + → Professional Voice Clone</strong>.</li>
+      <li>Create the voice, upload your recordings and review the feedback on length and audio quality.</li>
+      <li>Follow the prompts to complete <strong>voice verification</strong>. Use a setup and speaking style similar to those in your samples.</li>
+      <li>Submit the voice for training. Check  <strong>My Voices</strong>  for progress and wait for the completion notice.</li>
+      <li>When training finishes, find your voice and click  <strong>Use</strong> to <a href="#generate">generate narration</a>.</li>
+    </ol>
+    <p>Training takes time after the upload. The quality and consistency of the recordings affect the result more than a large collection of noisy or mismatched samples.</p>
+    <figure class="screenshot">
+      <a href="/assets/guides/elevenlabs/professional-samples.webp" target="_blank" rel="noopener" aria-label="Enlarge the sample list and total recording length"><img src="/assets/guides/elevenlabs/professional-samples.webp" width="1600" height="900" loading="lazy" alt="Uploaded professional cloning samples with total duration and quality guidance at the top right and Next at the bottom right."></a>
+      <figcaption>Figure 3. Check the samples and total duration on the right, then click  <strong>Next</strong>. The 13 minutes shown are an intermediate point in the demo. Prepare at least 30 minutes, ideally two to three hours. <a href="https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/professional-voice-cloning">Source: ElevenLabs’ professional cloning tutorial</a></figcaption>
+    </figure>
+    <p class="source"><a href="https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/professional-voice-cloning">Official professional cloning tutorial</a></p>
+  </section>
+
+  <section id="library" aria-labelledby="library-title">
+    <h2 id="library-title">Option 3. Use a voice from the library</h2>
+    <p>Choose a library voice if you would rather skip recording or need another language, accent or character. <strong>The free plan offers selected voices. For commercial work, use Starter ($6/month) or higher.</strong></p>
+    <ol>
+      <li>In the left sidebar, click  <strong>Voices → Explore</strong> to open the voice library.</li>
+      <li>Filter by language, accent, gender or use. For example, for English narration, pick English, a US or UK accent, and Narration.</li>
+      <li>Play a sample to hear whether the voice suits your material.</li>
+      <li>Use the voice immediately or save it to  <strong>My Voices</strong> for the next project.</li>
+    </ol>
+    <p>Some voices require a paid account. A multiplier such as  <strong>2×</strong>  indicates that the voice uses more credits. Check the figure before generating audio.</p>
+    <figure class="screenshot">
+      <a href="/assets/guides/elevenlabs/voice-library.webp" target="_blank" rel="noopener" aria-label="Enlarge the Voice Library search and filters"><img src="/assets/guides/elevenlabs/voice-library.webp" width="1600" height="900" loading="lazy" alt="The Explore page showing the search box, Language filter, Narration category and voice list."></a>
+      <figcaption>Figure 4. Open  <strong>Explore</strong>  to browse. Select  <strong>Language</strong>  to filter by language or  <strong>Narration</strong>  for narration. You can also search by voice name. <a href="https://elevenlabs.io/docs/eleven-creative/voices/voice-library">Source: ElevenLabs’ Voice Library tutorial</a></figcaption>
+    </figure>
+    <p class="source"><a href="https://elevenlabs.io/docs/eleven-creative/voices/voice-library">Official Voice Library guide</a></p>
+  </section>
+
+  <section id="generate" aria-labelledby="generate-title">
+    <h2 id="generate-title">Generate your voice-over with Text to Speech</h2>
+    <p><strong>Once you’ve chosen who will read the script, use Text to Speech to turn the words into audio. </strong>The steps below work for instant clones, professional clones and library voices.</p>
+    <aside><p class="flow">Text to Speech → Paste script → Choose voice → Choose model → Generate speech → Listen → Download</p></aside>
+    <ol class="steps">
+      <li>
+        <h3>Open Text to Speech</h3>
+        <p>In the left menu, select  <strong>Text to Speech</strong>. If your workspace groups features by product, look under the speech workspace or Playground.</p>
+      </li>
+      <li>
+        <h3>Paste the script</h3>
+        <p>Paste the narration into the text box. For Chinese narration, enter a Chinese script. For English narration, prepare the English script first. <strong>Text to Speech reads the words you provide. Translate the script separately before generating speech in another language.</strong></p>
+        <p>Test with two or three sentences first. For example, “Hi everyone, welcome to my channel. Today I’ll show you how I use AI to record a voice-over for a video.”</p>
+        <figure class="screenshot">
+          <a href="/assets/guides/elevenlabs/text-to-speech.webp" target="_blank" rel="noopener" aria-label="Enlarge the Text to Speech script and generation screen"><img src="/assets/guides/elevenlabs/text-to-speech.webp" width="1600" height="900" loading="lazy" alt="Text to Speech with the script on the left, Voice and Model controls on the right, Generate speech below and History at the top right."></a>
+          <figcaption>Figure 5. Enter your script on the left and choose  <strong>Voice</strong>  and  <strong>Model</strong> on the right. The black button is  <strong>Generate speech</strong>. Open  <strong>History</strong>  at the top right to find past generations. <a href="https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech">Source: ElevenLabs’ Text to Speech tutorial</a></figcaption>
+        </figure>
+      </li>
+      <li>
+        <h3>Choose your narrator</h3>
+        <p>Click the current voice name or the voice picker. Under  <strong>My Voices</strong>, choose your clone or the voice you saved from the library. Check the selected name.</p>
+        <figure class="screenshot">
+          <a href="/assets/guides/elevenlabs/voice-selection.webp" target="_blank" rel="noopener" aria-label="Enlarge the voice selection panel"><img src="/assets/guides/elevenlabs/voice-selection.webp" width="1600" height="900" loading="lazy" alt="Select a voice panel with search, recent voices, library voices and the Professional and Default categories."></a>
+          <figcaption>Figure 6. Click the current voice to open  <strong>Select a voice</strong>. Search by name or browse the categories. <a href="https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech">Source: ElevenLabs’ Text to Speech tutorial</a></figcaption>
+        </figure>
+      </li>
+      <li>
+        <h3>Select a model and try the defaults</h3>
+        <p>Under  <strong>Model</strong>, pick a model available for your voice that supports the target language. Start with the defaults. After listening, change one setting at a time, such as speed or stability. The available controls vary by model.</p>
+        <figure class="screenshot">
+          <a href="/assets/guides/elevenlabs/model-selection.webp" target="_blank" rel="noopener" aria-label="Enlarge the model picker"><img src="/assets/guides/elevenlabs/model-selection.webp" width="1600" height="900" loading="lazy" alt="Model picker showing Eleven Multilingual v2, Eleven Flash v2.5 and the languages each supports."></a>
+          <figcaption>Figure 7. Open  <strong>Select a model</strong>  to see the models and languages. The screenshot shows v2 and v2.5 from the official example. Check your account for the available choices. <a href="https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech">Source: ElevenLabs’ Text to Speech tutorial</a></figcaption>
+        </figure>
+      </li>
+      <li>
+        <h3>Generate the speech</h3>
+        <p>Click  <strong>Generate speech</strong> and wait for the audio. Check the displayed credit cost and your remaining allowance before submitting a longer script.</p>
+        <figure class="screenshot compact">
+          <a href="/assets/guides/elevenlabs/generate-button.webp" target="_blank" rel="noopener" aria-label="Enlarge the Generate speech button and character count"><img src="/assets/guides/elevenlabs/generate-button.webp" width="586" height="110" loading="lazy" alt="My Voice - PVC selected on the left, with the 116 / 5000 character count and Generate speech button on the right."></a>
+          <figcaption>Figure 8. The selected voice is on the left and the black button on the right is  <strong>Generate speech</strong>. The adjacent  <strong>116 / 5000</strong>  gives the example script’s character count and limit. Your credit balance is shown separately. <a href="https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech">Source: ElevenLabs’ Text to Speech tutorial</a></figcaption>
+        </figure>
+      </li>
+      <li>
+        <h3>Listen and adjust</h3>
+        <p>Play the audio. Check how it reads names and numbers, where it pauses and how the tone sounds. If needed, adjust punctuation, sentence length or voice settings and regenerate. Regenerating usually uses credits, so refine a short passage first.</p>
+      </li>
+      <li>
+        <h3>Download the voice-over and import it into your editor</h3>
+        <p>Once you’re happy with the audio, click the <strong>download icon</strong> beside it to save an MP3. For WAV, open  <strong>History</strong> at the top right of Figure 5, find the generation, click its download icon and choose  <strong>WAV</strong>. On a narrow screen, History may appear as a clock icon.</p>
+        <p>MP3 makes a smaller file for sharing. WAV is convenient for editing in CapCut or Final Cut Pro. Saving as WAV does not improve the underlying recording. Use History to retrieve audio you did not download earlier.</p>
+      </li>
+    </ol>
+    <p class="source">Button labels can change between versions. <a href="https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech">Official Text to Speech and download guide</a></p>
+  </section>
+
+  <section id="payment" aria-labelledby="payment-title">
+    <h2 id="payment-title">What if I can’t pay on the website?</h2>
+    <p>If you’re unable to pay directly, another option is to <strong>search the Xianyu app for a ready-made ElevenLabs account</strong>. Before buying, check the plan, remaining credits, expiry date and whether you’ll have exclusive access. For professional cloning, confirm the account has Creator or higher and an available professional cloning slot.</p>
+    <p>A ready-made account is separate from your existing account. Check the actual plan and allowance on its subscription page when you receive it. Professional cloning still requires you to verify your own voice.</p>
+  </section>
+  <footer><a href="/en/">Back to the Cross-Border Resource Hub</a> · kjzyz.com</footer>
+</article></main>
+</body>
+</html>

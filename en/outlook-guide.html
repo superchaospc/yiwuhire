@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to create an Outlook email account — Cross-Border Resource Hub · kjzyz.com</title>
+<meta name="description" content="Follow screenshots of Microsoft’s Chinese sign-up screens to create an @outlook.com address, set a password and open your inbox.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --accent: #0066cc;
+  --accent-hover: #0077ed;
+  --accent-tint: rgba(0, 102, 204, 0.06);
+  --accent-line: rgba(0, 102, 204, 0.18);
+  --ink: #1d1d1f;
+  --ink-soft: #424245;
+  --ink-mute: #6e6e73;
+  --ink-faint: #86868b;
+  --bg: #ffffff;
+  --bg-soft: #fbfbfd;
+  --bg-panel: #f5f5f7;
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  --font-display: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Inter', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection { background: var(--accent); color: white; }
+a { color: inherit; text-decoration: none; }
+
+.top-bar {
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--line);
+}
+.top-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink-mute);
+}
+.top-bar-icon { display: inline-flex; opacity: 0.7; }
+.top-bar-icon svg { width: 13px; height: 13px; }
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+nav.scrolled { border-bottom-color: var(--line); }
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.logo {
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: inline-block;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-weight: 500;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+.nav-link:hover { color: var(--accent); }
+.nav-link svg { width: 14px; height: 14px; }
+
+.hero {
+  padding: 84px 28px 40px;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hero-logo {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 24px;
+  border-radius: 18px;
+  background: white;
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+}
+.hero-logo img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.hero-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-mute);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  margin-bottom: 18px;
+}
+.hero-sub {
+  max-width: 660px;
+  margin: 0 auto;
+  font-size: 17px;
+  color: var(--ink-mute);
+  line-height: 1.65;
+}
+
+.quick-nav {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 44px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.quick-nav a {
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  background: var(--bg-soft);
+  white-space: nowrap;
+}
+.quick-nav a:hover {
+  color: var(--accent);
+  border-color: var(--accent-line);
+  background: var(--accent-tint);
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 96px;
+}
+.section {
+  padding: 56px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 78px;
+}
+.section:first-child { border-top: none; }
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.section h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 42px);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+.section-desc {
+  max-width: 720px;
+  color: var(--ink-mute);
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+.steps {
+  display: grid;
+  gap: 0;
+}
+.step {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 18px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.step:last-child { border-bottom: none; }
+.step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bg-panel);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+}
+.step-body h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+.step-body p,
+.step-body li {
+  font-size: 15px;
+  color: var(--ink-soft);
+  line-height: 1.75;
+}
+.step-body ul {
+  margin-top: 8px;
+  padding-left: 18px;
+}
+.step-body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.inline-link {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.note-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+.note {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+.note h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+.note p {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.callout {
+  background: var(--accent-tint);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-top: 26px;
+}
+.callout-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.callout p {
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.7;
+}
+footer {
+  padding: 48px 28px 40px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+.foot-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.foot-inner .logo {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 760px) {
+  .top-bar-inner { padding: 8px 18px; font-size: 11px; justify-content: flex-start; }
+  .nav-inner { padding: 0 18px; }
+  .nav-links { gap: 10px; }
+  .nav-link span { display: none; }
+  .hero { padding: 56px 20px 30px; }
+  .quick-nav { padding: 0 20px 30px; justify-content: center; flex-wrap: wrap; }
+  main { padding: 0 20px 72px; }
+  .section { padding: 42px 0; }
+  .step { grid-template-columns: 38px 1fr; gap: 12px; }
+  .note-grid { grid-template-columns: 1fr; }
+}
+
+.guide-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 350px); align-items: start; gap: 28px; margin-top: 12px; }
+.guide-row p + p { margin-top: 12px; }
+.guide-image img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 12px; }
+.guide-image figcaption { color: var(--ink-mute); font-size: 13px; line-height: 1.6; margin-top: 8px; }
+.guide-image a { display: block; padding: 10px; border: 1px solid var(--line-strong); border-radius: 14px; }
+.guide-image a img { border: 0; border-radius: 0; }
+.step-body { min-width: 0; }
+@media (max-width: 760px) {
+  .guide-row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .guide-image { width: min(100%, 430px); margin: 0 auto; }
+  .step { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; }
+  .step .guide-row { grid-column: 1 / -1; }
+  .step .small-heading { align-self: center; }
+  .step .small-heading h3 { margin-bottom: 0; }
+}
+@media (min-width: 761px) {
+  .step .guide-row { grid-column: 2; margin-top: -8px; }
+}
+.guide-image img.store-account-shot { width: auto; max-width: 100%; height: 290px; margin-inline: auto; }
+.app-entry { margin-top: 28px; }
+</style>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://yiwuhire.com/en/outlook-guide.html">
+<link rel="alternate" hreflang="zh-CN" href="https://yiwuhire.com/outlook-guide.html">
+<link rel="alternate" hreflang="en" href="https://yiwuhire.com/en/outlook-guide.html">
+<link rel="stylesheet" href="/assets/css/language.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <span class="top-bar-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    </span>
+    <span>This guide covers common account registration and sign-in steps. Follow the platform’s rules and applicable local laws.</span>
+  </div>
+</div>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="/en/" class="logo"><span class="logo-dot"></span>Cross-Border Resource Hub</a>
+    <div class="nav-links">
+      <a href="/en/setup.html" aria-label="Setup guides" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span>Setup guides</span>
+      </a>
+      <a href="/en/" aria-label="Back to home" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>Back to home</span>
+      </a>
+    <a class="language-switch" href="/outlook-guide.html" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-logo">
+    <img src="/assets/logos/outlook.png" alt="Outlook">
+  </div>
+  <div class="hero-eyebrow">ACCOUNT GUIDE</div>
+  <h1>How to create an Outlook email account</h1>
+  <p class="hero-sub">You can create an Outlook account in three places: <strong>a desktop browser, a mobile browser or the mobile app</strong>. In a browser, go straight to the <a class="inline-link" href="#register">web sign-up instructions</a>. To use the app, download it as described below, then create the account on your phone. Outlook sign-up usually works over your regular Wi-Fi or mobile data connection without a VPN.</p>
+</header>
+
+<nav class="quick-nav" style="position:static" aria-label="Guide contents">
+  <a href="#download">Download the app</a><a href="#iphone">Sign up in the app</a><a href="#register">Sign up in a browser</a><a href="#profile">Enter your personal details</a><a href="#inbox">Open your inbox</a>
+</nav>
+<main>
+<section class="section" id="download">
+  <h2>Download the app</h2>
+  <div class="guide-row">
+    <div class="step-body">
+      <h3>Download Microsoft Outlook from the App Store on iPhone</h3>
+      <p>Open the App Store on your iPhone, tap the profile picture in the upper right and sign in with your own <strong>US Apple ID</strong>. To switch accounts, use the account page in the App Store and keep your current iCloud account signed in.</p>
+      <p>If you need to buy a US Apple ID, you can browse these stores: <a class="inline-link" href="https://www.reegifts.com/">Store 1</a>, <a class="inline-link" href="https://waiquid.com/">Store 2</a>, <a class="inline-link" href="https://www.guowaiid.com/">Store 3</a>. For instructions on switching accounts, see <a class="inline-link" href="/en/shadowrocket-apple-id.html">How to buy a US Apple ID and Shadowrocket</a>.</p>
+      <p>Once you’re signed in, open <a class="inline-link" href="https://apps.apple.com/us/app/microsoft-outlook/id951937596">Microsoft Outlook in the US App Store</a>, tap Get or the cloud icon, and confirm the download when prompted. When the button changes to Open, tap it to launch the app.</p>
+    </div>
+    <figure class="guide-image">
+      <a href="/assets/tiktok-iphone-setup/store-account.webp"><img class="store-account-shot" src="/assets/tiktok-iphone-setup/store-account.webp" width="595" height="1280" loading="lazy" alt="App Store home screen with an arrow pointing to the profile picture in the upper right"></a>
+      <figcaption>Tap the profile picture in the upper right to open your App Store account. Tap the image to enlarge it.</figcaption>
+    </figure>
+  </div>
+  <div class="app-entry" id="android" style="scroll-margin-top:78px">
+    <h3>Download Microsoft Outlook through APKPure on Android</h3>
+    <div class="guide-row">
+      <div class="step-body">
+        <h3>1. Download and install APKPure in your mobile browser</h3>
+        <p>If your phone doesn’t have Google Play, you can use the APKPure store. In your Android browser, open the <a class="inline-link" href="https://apkpuredownload.com/">APKPure app download page</a> and tap the green button labeled <strong>Download APKPure App</strong>. You can also find APKPure in the <a class="inline-link" href="/en/#android-app-store">Android app stores</a> section on our homepage.</p>
+        <p>When the download finishes, open the installer from your browser’s Downloads list and tap Install. If Android asks whether to allow apps from this source, check the source, grant permission and return to the installer. Tap Open to launch the APKPure store.</p>
+      </div>
+      <figure class="guide-image">
+        <a href="/assets/guides/apkpure-download.webp"><img src="/assets/guides/apkpure-download.webp" width="780" height="887" loading="lazy" alt="APKPure download page with a green Download APKPure App button"></a>
+        <figcaption>The green button on the APKPure download page downloads the store itself.</figcaption>
+      </figure>
+    </div>
+    <div class="guide-row app-entry">
+      <div class="step-body">
+        <h3>2. Find and install Microsoft Outlook in APKPure</h3>
+        <p>In the APKPure search box, enter <strong>Microsoft Outlook</strong>. Open the matching app and check that the developer is <strong>Microsoft Corporation</strong>. If the listing shows a package name, it should be <code>com.microsoft.office.outlook</code>. Tap Download or Install and follow the prompts. The first time APKPure installs an app, Android may ask for permission. Check the app name in the prompt before continuing.</p>
+        <p>After installation, open Microsoft Outlook and follow the <a class="inline-link" href="#iphone">in-app sign-up steps</a>. If your device doesn’t support the app, you can <a class="inline-link" href="#register">sign up for Outlook in your mobile browser</a>.</p>
+        <p>If you already have Google Play, you can install the app directly from <a class="inline-link" href="https://play.google.com/store/apps/details?id=com.microsoft.office.outlook">Microsoft Outlook on Google Play</a>.</p>
+      </div>
+      <figure class="guide-image">
+        <a href="/en/assets/guides/apkpure-outlook-search.svg"><img src="/en/assets/guides/apkpure-outlook-search.svg" width="432" height="244" loading="lazy" alt="Microsoft Outlook search in APKPure showing the developer, Microsoft Corporation, and the package name"></a>
+        <figcaption>Example search in the store. Check the app name and developer before downloading.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="section" id="iphone">
+  <h2>Create an Outlook account in the mobile app</h2>
+  <div class="guide-row app-entry">
+    <div class="step-body">
+      <h3>1. Find the sign-up option in Microsoft Outlook</h3>
+      <p>The first time you open Outlook, tap Create New Account on the welcome screen. If you see another account’s inbox, open the sidebar and go to Settings, Accounts, then Create New Account.</p>
+    </div>
+    <figure class="guide-image">
+      <a href="/en/assets/guides/outlook-iphone-entry.svg"><img src="/en/assets/guides/outlook-iphone-entry.svg" width="380" height="310" loading="lazy" alt="Outlook’s first-launch screen, the Create New Account option and a new @outlook.com address"></a>
+      <figcaption>This example shows Outlook on iPhone. Button labels may vary slightly by version.</figcaption>
+    </figure>
+  </div>
+  <div class="step-body app-entry">
+    <h3>2. Fill in your details and check your account in the app</h3>
+    <p>Choose an available @outlook.com address and set a password. Enter your region, date of birth and name, then complete any verification requested. If your version only shows Add Account, open <a class="inline-link" href="https://outlook.live.com/mail/?prompt=create_account">Microsoft’s free sign-up page</a> in your mobile browser. Return to the app and sign in when you’re done.</p>
+    <p>Once you’ve created your account, return to Outlook and open your inbox. If the app asks you to add an account, enter your full new @outlook.com address and follow the sign-in prompts. Send yourself a test email.</p>
+  </div>
+</section>
+
+<section class="section" id="register">
+  <h2>Create an Outlook account in a desktop or mobile browser</h2>
+  <div class="steps">
+    <div class="step">
+      <span class="step-num">01</span>
+      <div class="step-body small-heading"><h3>Open the Outlook website and select Create free account</h3></div>
+      <div class="guide-row">
+        <div class="step-body">
+          <p>Open <a class="inline-link" href="https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook">Microsoft’s Outlook website</a>. Below the Sign in and Download buttons, select the small link labeled <strong>Create free account</strong>. On a phone, you may have to scroll down a little to see it.</p>
+          <p>You can also <a class="inline-link" href="https://outlook.live.com/mail/?prompt=create_account">go directly to the free sign-up page</a>. On an English-language screen, select <strong>Create free account</strong> to start and <strong>Next</strong> to continue.</p>
+        </div>
+        <figure class="guide-image">
+          <a href="/assets/outlook-guide/entry.png" aria-label="Enlarge the Outlook screenshot showing Create free account"><img src="/assets/outlook-guide/entry.png" width="568" height="399" loading="lazy" alt="Create free account appears in the lower left beside a right arrow."></a>
+          <figcaption>Figure 1. Create free account appears in the lower left beside a right arrow.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="step">
+      <span class="step-num">02</span>
+      <div class="step-body small-heading"><h3>Read the personal data export notice if it appears</h3></div>
+      <div class="guide-row">
+        <div class="step-body">
+          <p>Some people see the screen below first. Read the notice and, if you accept, select <strong>Agree and continue</strong>. If you already see the New email field, go straight to step 3.</p>
+        </div>
+        <figure class="guide-image">
+          <a href="/assets/outlook-guide/consent.png" aria-label="Enlarge the personal data export notice"><img src="/assets/outlook-guide/consent.png" width="360" height="604" loading="lazy" alt="The blue Agree and continue button is below the notice."></a>
+          <figcaption>Figure 2. The blue Agree and continue button is below the notice.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="step">
+      <span class="step-num">03</span>
+      <div class="step-body small-heading"><h3>Choose the part of your address before the @ sign</h3></div>
+      <div class="guide-row">
+        <div class="step-body">
+          <p>Select the <strong>New email</strong> field on the left. Choose a name using letters from the English alphabet. You can include numbers too. On the right, choose <strong>@outlook.com</strong>. The domain is already filled in, so enter only the name on the left.</p>
+          <p>For example, if you enter <code>linxiaonan.notes26</code> on the left, the full address is <code>linxiaonan.notes26@outlook.com</code>. Choose your own name, then select Next. If that address is taken, try another spelling or add a few digits.</p>
+        </div>
+        <figure class="guide-image">
+          <a href="/assets/outlook-guide/address.png" aria-label="Enlarge the email address fields"><img src="/assets/outlook-guide/address.png" width="360" height="316" loading="lazy" alt="Your chosen name goes on the left and the domain on the right."></a>
+          <figcaption>Figure 3. Your chosen name goes on the left and the domain on the right.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="step">
+      <span class="step-num">04</span>
+      <div class="step-body small-heading"><h3>Set a password and save your full email address</h3></div>
+      <div class="guide-row">
+        <div class="step-body">
+          <p>In the Password field, enter a password that you’ll use only for this account. The screenshot asks for at least eight characters, including uppercase and lowercase letters, numbers and symbols. Your device’s password manager can generate and save one for you.</p>
+          <p>The eye icon on the right temporarily reveals what you’ve typed. Once you’ve checked the password, save the <strong>full email address</strong> shown at the top, then select Next.</p>
+        </div>
+        <figure class="guide-image">
+          <a href="/assets/outlook-guide/password.png" aria-label="Enlarge the password screen"><img src="/assets/outlook-guide/password.png" width="360" height="360" loading="lazy" alt="The full email address is at the top. A message below the password field tells you whether it meets the requirements."></a>
+          <figcaption>Figure 4. The full email address is at the top. A message below the password field tells you whether it meets the requirements.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="profile">
+  <h2>Enter your region, date of birth and name</h2>
+  <p class="section-desc">The details in these screenshots are examples. Use your own information when you sign up.</p>
+  <div class="steps">
+    <div class="step">
+      <span class="step-num">05</span>
+      <div class="step-body small-heading"><h3>Choose your region and enter your birth year, month and day</h3></div>
+      <div class="guide-row">
+        <div class="step-body">
+          <p>Open the Country/region menu using the arrow on the right and choose where you live. In the screenshot, the first field below is your four-digit birth year. Choose the month and day from the next two menus, then select Next.</p>
+          <p>If you’re creating an account for a child, enter the child’s date of birth. If a parental consent screen appears, ask a parent or guardian to sign in and confirm.</p>
+        </div>
+        <figure class="guide-image">
+          <a href="/assets/outlook-guide/birthday.png" aria-label="Enlarge the region and birth date fields"><img src="/assets/outlook-guide/birthday.png" width="360" height="480" loading="lazy" alt="In this screenshot, the fields run from birth year to month to day."></a>
+          <figcaption>Figure 5. In this screenshot, the fields run from birth year to month to day.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="step">
+      <span class="step-num">06</span>
+      <div class="step-body small-heading"><h3>Enter your family and given names, then finish signing up</h3></div>
+      <div class="guide-row">
+        <div class="step-body">
+          <p>For example, for someone named Lin Xiaonan, the <strong>Last name</strong> field would contain Lin and the <strong>First name</strong> field would contain Xiaonan. Tick the box below only if you want product tips and promotional offers.</p>
+          <p>Read the service agreement and privacy information above the button. Select Next if you agree. If Microsoft asks you to verify that you’re a real person, follow the on-screen prompts. If Outlook opens directly, go to your inbox.</p>
+        </div>
+        <figure class="guide-image">
+          <a href="/assets/outlook-guide/name.png" aria-label="Enlarge the name fields and final sign-up button"><img src="/assets/outlook-guide/name.png" width="360" height="486" loading="lazy" alt="Enter the family name in the upper field and the given name in the lower field. The blue button at the bottom is Next."></a>
+          <figcaption>Figure 6. Enter the family name in the upper field and the given name in the lower field. The blue button at the bottom is Next.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="inbox">
+  <h2>Open your inbox and receive your first email</h2>
+  <div class="step-body">
+    <p>Open <a class="inline-link" href="https://outlook.live.com/mail/">Outlook on the web</a>. If prompted, sign in with the full email address you saved, including <code>@outlook.com</code>, and enter your password. When Inbox appears on the left, you’re in.</p>
+    <p>From the email account you normally use, send a message with the subject “Test” to your new address. Return to Outlook and open the message in your inbox. Select Reply, write a sentence and send it. When the reply arrives in your usual inbox, you’ve confirmed the new address can send and receive mail.</p>
+  </div>
+  <aside class="callout">
+    <h3>Where do I sign in next time?</h3>
+    <p>Bookmark <a class="inline-link" href="https://outlook.live.com/mail/">your Outlook inbox</a> in your browser. Next time, open the bookmark and sign in with the same address. If you run into problems during sign-up, see <a class="inline-link" href="https://support.microsoft.com/en-us/accounts-billing/manage/how-to-create-a-new-microsoft-account">Microsoft’s account creation help</a>.</p>
+  </aside>
+</section>
+</main>
+<footer>
+  <div class="foot-inner">
+    <div class="logo"><span class="logo-dot"></span>Cross-Border Resource Hub</div>
+    <div>© 2026 KJZYZ.COM · ACCOUNT GUIDE</div>
+  </div>
+</footer>
+
+<script src="/assets/js/guide.js"></script>
+
+</body>
+</html>

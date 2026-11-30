@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="674" viewBox="0 0 580 337">
+  <title>Reviewing the Apple subscription confirmation before paying</title>
+  <rect x="0" y="0" width="580" height="337" rx="0" fill="#e9f3ff"/>
+  <g font-family="system-ui, sans-serif">
+  <text x="38" y="41" font-size="17" font-weight="650" fill="#1c222d" text-anchor="start">App Store in-app purchase</text>
+  <text x="542" y="41" font-size="14" font-weight="400" fill="#4a515c" text-anchor="end">Illustrated example</text>
+  <text x="38" y="96" font-size="25" font-weight="650" fill="#1c222d" text-anchor="start">Review the Apple subscription details</text>
+  <rect x="38" y="121" width="504" height="117" rx="15" fill="white"/>
+  <path d="M60 180H520" stroke="#dce1e7"/>
+  <text x="60" y="157" font-size="18" font-weight="400" fill="#4a515c" text-anchor="start">Subscription</text>
+  <text x="520" y="157" font-size="19" font-weight="650" fill="#1c222d" text-anchor="end">ChatGPT Plus</text>
+  <text x="60" y="216" font-size="17" font-weight="400" fill="#4a515c" text-anchor="start">Price and billing period</text>
+  <text x="520" y="216" font-size="17" font-weight="650" fill="#1c222d" text-anchor="end">See Apple’s confirmation</text>
+  <rect x="38" y="256" width="504" height="56" rx="15" fill="#1553a2"/>
+  <text x="290" y="291" font-size="18" font-weight="650" fill="white" text-anchor="middle">Follow the iPhone prompt to subscribe</text>
+  </g>
+</svg>

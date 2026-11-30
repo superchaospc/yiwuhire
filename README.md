@@ -1,8 +1,10 @@
-# foodiechina888 kitchen store · 公开测试站
+# 跨境资源站 · 中英文公开测试站
 
-[测试站](https://yiwuhire.com/) · [正式站](https://foodiechina888.com/) · [当前 Release](https://github.com/superchaospc/yiwuhire/releases/tag/v2.3.1)
+[中文首页](https://yiwuhire.com/) · [English](https://yiwuhire.com/en/) · [跨境资源站正式站](https://kjzyz.com/)
 
-这个仓库发布到 yiwuhire.com。正式站使用独立仓库，只有站主明确要求同步某项改动时，才将该改动应用到 foodiechina888.com。
+根目录是跨境资源站的中文测试版本，`en/` 下是对应的英文页面。页面由 GitHub Pages 从本仓库的 main 分支发布。测试页带有 noindex 标记。中文测试页使用正式中文页作为 canonical。
+
+以下为此前在本域名测试的厨具站记录。
 
 ## SEO 测试与同步
 

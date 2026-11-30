@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Connect to a Dedicated VPN | Cross-Border Resource Hub</title>
+<meta name="description" content="Set up a VPN client on Windows, Android, iOS, or Mac with the Cross-Border Resource Hub’s step-by-step guide.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --accent: #0066cc;
+  --accent-hover: #0077ed;
+  --accent-tint: rgba(0, 102, 204, 0.06);
+  --accent-line: rgba(0, 102, 204, 0.18);
+
+  --ink: #1d1d1f;
+  --ink-soft: #424245;
+  --ink-mute: #6e6e73;
+  --ink-faint: #86868b;
+
+  --bg: #ffffff;
+  --bg-soft: #fbfbfd;
+  --bg-panel: #f5f5f7;
+
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+
+  --shadow: 0 4px 24px rgba(0,0,0,0.06);
+
+  --font-display: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Inter', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection { background: var(--accent); color: white; }
+a { color: inherit; text-decoration: none; }
+
+/* ============ Top Bar (disclaimer) ============ */
+.top-bar {
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--line);
+}
+.top-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink-mute);
+}
+.top-bar-icon { display: inline-flex; opacity: 0.7; }
+.top-bar-icon svg { width: 13px; height: 13px; }
+
+/* ============ Nav ============ */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+nav.scrolled { border-bottom-color: var(--line); }
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+}
+.logo-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: inline-block;
+}
+.nav-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-back:hover { color: var(--accent); }
+.nav-back svg { width: 14px; height: 14px; }
+
+/* ============ Hero ============ */
+.hero {
+  padding: 80px 28px 48px;
+  max-width: 880px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hero-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-mute);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(36px, 5.5vw, 56px);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+.hero .airport-notice { text-align: left; }
+.hero-sub {
+  font-size: 16px;
+  color: var(--ink-mute);
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.55;
+}
+
+.hero-sub + .hero-sub { margin-top: 12px; }
+.hero-sub strong { color: var(--ink); }
+.hero-sub a { color: var(--accent); text-decoration: underline; }
+
+/* ============ Tabs ============ */
+.tabs-wrap {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 28px 96px;
+}
+.tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--bg-panel);
+  border-radius: 12px;
+  padding: 4px;
+  margin-bottom: 48px;
+  position: sticky;
+  top: 64px;
+  z-index: 50;
+  backdrop-filter: blur(20px);
+}
+.tab {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 10px 16px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-mute);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+.tab:hover { color: var(--ink); }
+.tab.active {
+  background: white;
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  font-weight: 600;
+}
+
+/* ============ Panel ============ */
+.panel { display: none; animation: fadeIn 0.4s ease; }
+.panel.active { display: block; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+.panel-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  margin-bottom: 12px;
+  line-height: 1.15;
+}
+.panel-desc {
+  font-size: 16px;
+  color: var(--ink-mute);
+  margin-bottom: 48px;
+  max-width: 640px;
+  line-height: 1.6;
+}
+
+.sub-heading {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin: 56px 0 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.sub-heading:first-of-type { margin-top: 0; }
+
+/* ============ Steps ============ */
+.step {
+  display: flex;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.step:last-of-type { border-bottom: none; }
+
+.step-num {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  width: 32px;
+  letter-spacing: 0.02em;
+}
+
+.step-body { flex: 1; min-width: 0; }
+.step-body h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+.step-body p {
+  font-size: 15px;
+  color: var(--ink-soft);
+  line-height: 1.65;
+  margin-bottom: 8px;
+}
+.step-body p:last-child { margin-bottom: 0; }
+.step-body ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--ink-soft);
+  font-size: 15px;
+  line-height: 1.75;
+}
+.step-body ul li { margin-bottom: 4px; }
+.step-body strong { color: var(--ink); font-weight: 600; }
+.step-body .download-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.step-body .download-link:hover { color: var(--accent-hover); }
+
+.apple-purchase-links { margin: 10px 0 14px; padding-left: 22px; }
+.apple-purchase-links li { margin-bottom: 8px; line-height: 1.65; }
+.apple-purchase-notice {
+  padding: 14px 18px;
+  background: var(--bg-panel);
+  border-left: 3px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.75;
+}
+.apple-purchase-notice-title { display: block; margin-bottom: 4px; }
+
+.kbd {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  background: var(--bg-panel);
+  color: var(--ink);
+  padding: 2px 8px;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ============ Callout ============ */
+.callout {
+  background: var(--accent-tint);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin: 20px 0;
+}
+.callout-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.callout p {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.65;
+  margin-bottom: 6px;
+}
+.callout p:last-child { margin-bottom: 0; }
+.callout strong { color: var(--ink); font-weight: 600; }
+
+/* ============ Footer ============ */
+footer {
+  padding: 48px 28px 40px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+.foot-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.foot-inner .logo { font-size: 14px; color: var(--ink); }
+
+@media (max-width: 680px) {
+  .hero { padding: 56px 20px 32px; }
+  .tabs-wrap { padding: 0 20px 64px; }
+  .tabs { top: 56px; }
+  .tab { font-size: 13px; padding: 8px 10px; }
+  .step { gap: 14px; }
+  .step-num { width: 26px; font-size: 12px; }
+}
+</style>
+<link rel="stylesheet" href="/assets/css/apple-id-notice.css?v=b53d412691">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://yiwuhire.com/en/setup.html">
+<link rel="alternate" hreflang="zh-CN" href="https://yiwuhire.com/setup.html">
+<link rel="alternate" hreflang="en" href="https://yiwuhire.com/en/setup.html">
+<link rel="stylesheet" href="/assets/css/language.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <span class="top-bar-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    </span>
+    <span>Use these tools for lawful purposes such as study, research, cross-border commerce, or international business. Follow the laws that apply where you live.</span>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="/en/" class="logo"><span class="logo-dot"></span>Cross-Border Resource Hub</a>
+    <a href="/en/" class="nav-back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Back to home
+    </a>
+  <a class="language-switch" href="/setup.html" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-eyebrow">SETUP GUIDE</div>
+  <h1>How to connect to a dedicated VPN</h1>
+  <div class="airport-notice" role="note" aria-labelledby="lawful-use-title">
+    <strong class="notice-title" id="lawful-use-title">Lawful use and responsibility</strong>
+    Follow the laws that apply where you are. Use these services only for lawful activities you are authorized to carry out. Before setting up or connecting to a dedicated VPN, confirm that you have permission to use the connection and the destination network. This guide is for technical reference. Do not use these services for online fraud, unauthorized access to other people’s systems, or activities that infringe on others’ rights. You are legally responsible for the consequences of unlawful use.
+  </div>
+  <p class="hero-sub"><strong>You’ll need a dedicated connection you’ve already set up yourself or purchased from a provider.</strong></p>
+  <p class="hero-sub">If you don’t have a connection yet and need a provider, start with <a href="/en/airport-guide.html">How to buy and use a proxy subscription</a>. Chinese guides often call these providers “airports.” Once you buy a plan, the provider gives you a subscription link.</p>
+  <p class="hero-sub">If you already have a connection, find the link or QR code from your provider or setup tool. Choose your device below to import it into your client.</p>
+</header>
+
+<!-- ============ TABS & PANELS ============ -->
+<div class="tabs-wrap">
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="windows" role="tab">Windows</button>
+    <button class="tab" data-tab="android" role="tab">Android</button>
+    <button class="tab" data-tab="apple" role="tab">iOS / Mac</button>
+  </div>
+
+  <!-- ========== Windows ========== -->
+  <div class="panel active" id="windows">
+    <div class="section-label">Platform 01</div>
+    <h2 class="panel-title">Windows PCs</h2>
+    <p class="panel-desc">For Windows 10 and 11. If you use Windows 7, contact your provider’s support team for an older client.</p>
+
+    <h3 class="sub-heading">Installation and setup</h3>
+
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-body">
+        <h4>Download and extract v2rayN</h4>
+        <p>Open the <a class="download-link" href="https://github.com/2dust/v2rayN/releases" target="_blank" rel="noopener noreferrer">v2rayN releases for Windows</a>. Under <strong>Assets</strong>, download the Windows archive. Extract it into a folder you can keep in the same place.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-body">
+        <h4>Launch v2rayN</h4>
+        <p>Open the extracted folder and find <span class="kbd">v2rayN.exe</span> (look for the letter <strong>V</strong> on the icon). Double-click the file to run it.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-body">
+        <h4>Import the subscription link</h4>
+        <p>Copy the subscription link from your provider to the clipboard, then follow these steps.</p>
+        <ul>
+          <li>In the upper-left corner of v2rayN, click <strong>Configuration</strong></li>
+          <li>Choose the first menu item, <strong>Import links from clipboard</strong></li>
+          <li>The client imports the link and loads the server list.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">04</div>
+      <div class="step-body">
+        <h4>Set the system proxy</h4>
+        <p>At the bottom of the window, open the menu labeled <strong>Clear system proxy</strong> and choose <strong>Set system proxy automatically</strong>.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">05</div>
+      <div class="step-body">
+        <h4>Restart v2rayN to apply the settings</h4>
+        <ul>
+          <li>In the bottom-right corner of the screen, find the red <strong>V</strong> icon.</li>
+          <li>Right-click it and choose <strong>Exit</strong></li>
+          <li>Double-click v2rayN.exe again to restart the client.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">Troubleshooting</h3>
+
+    <div class="callout">
+      <div class="callout-label">The latency reading shows −1</div>
+      <p>Normally the latency reading in the lower-right corner is a positive number. If you see <span class="kbd">−1</span>, an inaccurate system clock is a common cause.</p>
+      <p>In Windows Settings, open <strong>Date &amp; time</strong> → <strong>Sync now</strong>, then restart v2rayN.</p>
+    </div>
+
+    <div class="callout">
+      <div class="callout-label">Using WhatsApp Desktop</div>
+      <p>To use WhatsApp Desktop on Windows, select <strong>Enable TUN</strong> at the bottom of the client. Some apps need this mode to use the proxy.</p>
+    </div>
+  </div>
+
+  <!-- ========== Android ========== -->
+  <div class="panel" id="android">
+    <div class="section-label">Platform 02</div>
+    <h2 class="panel-title">Android phones</h2>
+    <p class="panel-desc">For Android phones and tablets. This guide recommends v2rayNG or NekoBox.</p>
+
+    <h3 class="sub-heading">Installation and setup</h3>
+
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-body">
+        <h4>Install a client</h4>
+        <p>Download and install either Android client.</p>
+        <ul>
+          <li><a class="download-link" href="https://github.com/2dust/v2rayNG/releases" target="_blank" rel="noopener noreferrer">Download the v2rayNG APK</a> — a long-established client with a full set of features</li>
+          <li><a class="download-link" href="https://github.com/MatsuriDayo/NekoBoxForAndroid/releases" target="_blank" rel="noopener noreferrer">Download the NekoBox APK</a> — a newer interface with support for more protocols</li>
+        </ul>
+        <p style="margin-top: 10px;">On the release page, expand <strong>Assets</strong> and download the <strong>.apk</strong> package for your phone.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-body">
+        <h4>Import the subscription link</h4>
+        <p>Copy the subscription link from your provider to the clipboard, then follow these steps.</p>
+        <ul>
+          <li>Open the app you installed.</li>
+          <li>At the top right, tap the <strong>"+"</strong> icon.</li>
+          <li>From the menu, choose <strong>Import links from clipboard</strong></li>
+        </ul>
+        <p style="margin-top: 10px;">If your provider sent a QR code, choose <strong>Scan QR code</strong> in the app to import it.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-body">
+        <h4>Connect to the VPN</h4>
+        <ul>
+          <li>Tap the connection you imported to highlight it.</li>
+          <li>At the bottom of the app, tap the <strong>triangular button</strong> to connect.</li>
+          <li>When Android requests permission to set up a VPN connection, tap Allow.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== Apple ========== -->
+  <div class="panel" id="apple">
+    <div class="section-label">Platform 03</div>
+    <h2 class="panel-title">iPhone · iPad · Mac</h2>
+    <p class="panel-desc">For Apple devices. This guide uses Shadowrocket, known in Chinese as “Little Rocket.”</p>
+
+    <h3 class="sub-heading">Installation and setup</h3>
+
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-body">
+        <h4>Download Shadowrocket</h4>
+        <p>Use a <strong>US Apple ID</strong> to sign in to the App Store. Search for and download <strong>Shadowrocket</strong>. The app is unavailable in the mainland China store. You’ll need an account for another storefront.</p>
+        <p style="margin-top: 8px;">Need a US Apple ID? These stores list US accounts for individual use that already include Shadowrocket. Check each seller’s current price, stock, and support terms.</p>
+        <ol class="apple-purchase-links">
+          <li><a class="download-link" href="https://www.reegifts.com/" target="_blank" rel="noopener noreferrer">ReeGifts</a></li>
+          <li><a class="download-link" href="https://waiquid.com/" target="_blank" rel="noopener noreferrer">Waiqu ID</a></li>
+          <li><a class="download-link" href="https://www.guowaiid.com/" target="_blank" rel="noopener noreferrer">Guowai ID</a></li>
+        </ol>
+        <aside class="apple-purchase-notice" aria-label="Third-party purchase disclaimer"><strong class="apple-purchase-notice-title">Disclaimer</strong> Cross-Border Resource Hub (kjzyz.com) has <strong>no affiliation with the Apple ID sellers listed here</strong>. We link to their storefronts and cannot guarantee a transaction or continued access to an account. For purchases, payments, delivery, account access, or refunds, <strong>contact the seller’s support team directly</strong>. We do not sell accounts or provide after-sales support.</aside>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-body">
+        <h4>Import the configuration</h4>
+        <ul>
+          <li>Open Shadowrocket and tap the <strong>QR scanner at the top left</strong></li>
+          <li>Scan the subscription QR code from your provider.</li>
+          <li>When the app asks for the permissions needed to import and connect, <strong>tap Allow for each prompt</strong></li>
+        </ul>
+        <p style="margin-top: 10px;">If you only have a subscription link, tap <strong>"+"</strong> at the top right, choose <strong>"Subscribe"</strong>, and paste the link to import it.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-body">
+        <h4>Connect to the VPN</h4>
+        <ul>
+          <li>After importing, select the connection in the app.</li>
+          <li>At the top right, turn on the <strong>VPN switch</strong> to connect.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-label">First connection</div>
+      <p>On your first connection, the system asks if you want to <strong>add VPN configurations</strong>. Tap <strong>Allow</strong>. You won’t see this prompt on subsequent connections.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-inner">
+    <div class="logo"><span class="logo-dot"></span>Cross-Border Resource Hub</div>
+    <div>© 2026 KJZYZ.COM · ALL RIGHTS RESERVED</div>
+  </div>
+</footer>
+
+<script src="/assets/js/setup.js"></script>
+
+</body>
+</html>
