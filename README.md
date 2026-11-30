@@ -1,6 +1,6 @@
 # Cross-Border Resource Hub · English preview
 
-[English homepage](https://yiwuhire.com/) · [Original Chinese site](https://kjzyz.com/)
+[English homepage](https://yiwuhire.com/)
 
 GitHub Pages serves the English preview from the root of the main branch. Old /en/ links redirect to their matching root pages. The preview uses noindex.
 

@@ -1023,7 +1023,7 @@ console.log(
   englishHome ? '%cCross-Border Resource Hub' : '%c跨境资源站',
   'font: 800 38px -apple-system, PingFang SC, sans-serif; color:#0071e3; letter-spacing:-2px;'
 );
-console.log(englishHome ? '%c// kjzyz.com · Tools for cross-border work' : '%c// kjzyz.com · 跨境工作一站备齐', 'font:14px JetBrains Mono, monospace; color:#6e6e73;');
+console.log(englishHome ? '%c// yiwuhire.com · Tools for cross-border work' : '%c// yiwuhire.com · 跨境工作一站备齐', 'font:14px JetBrains Mono, monospace; color:#6e6e73;');
 
 /* ========== Init ========== */
 renderGroups();
