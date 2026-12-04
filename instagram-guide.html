@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to create an Instagram account — Cross-Border Resource Hub · yiwuhire.com</title>
+<meta name="description" content="Use Gmail or Outlook to sign up for Instagram on iPhone or Android, add a phone number and troubleshoot verification codes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --accent: #0066cc;
+  --accent-hover: #0077ed;
+  --accent-tint: rgba(0, 102, 204, 0.06);
+  --accent-line: rgba(0, 102, 204, 0.18);
+  --ink: #1d1d1f;
+  --ink-soft: #424245;
+  --ink-mute: #6e6e73;
+  --ink-faint: #86868b;
+  --bg: #ffffff;
+  --bg-soft: #fbfbfd;
+  --bg-panel: #f5f5f7;
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  --font-display: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Inter', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+::selection { background: var(--accent); color: white; }
+a { color: inherit; text-decoration: none; }
+
+.top-bar {
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--line);
+}
+.top-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink-mute);
+}
+.top-bar-icon { display: inline-flex; opacity: 0.7; }
+.top-bar-icon svg { width: 13px; height: 13px; }
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+nav.scrolled { border-bottom-color: var(--line); }
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.logo {
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: inline-block;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-weight: 500;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+.nav-link:hover { color: var(--accent); }
+.nav-link svg { width: 14px; height: 14px; }
+
+.hero {
+  padding: 84px 28px 40px;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hero-logo {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 24px;
+  border-radius: 18px;
+  background: white;
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+}
+.hero-logo img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.hero-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-mute);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  margin-bottom: 18px;
+}
+.hero-sub {
+  max-width: 660px;
+  margin: 0 auto;
+  font-size: 17px;
+  color: var(--ink-mute);
+  line-height: 1.65;
+}
+
+.quick-nav {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 44px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.quick-nav a {
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  background: var(--bg-soft);
+  white-space: nowrap;
+}
+.quick-nav a:hover {
+  color: var(--accent);
+  border-color: var(--accent-line);
+  background: var(--accent-tint);
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 28px 96px;
+}
+.section {
+  padding: 56px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 78px;
+}
+.section:first-child { border-top: none; }
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.section h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 42px);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+.section-desc {
+  max-width: 720px;
+  color: var(--ink-mute);
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+.steps {
+  display: grid;
+  gap: 0;
+}
+.step {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 18px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.step:last-child { border-bottom: none; }
+.step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bg-panel);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+}
+.step-body h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+.step-body p,
+.step-body li {
+  font-size: 15px;
+  color: var(--ink-soft);
+  line-height: 1.75;
+}
+.step-body ul {
+  margin-top: 8px;
+  padding-left: 18px;
+}
+.step-body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.inline-link {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.note-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+.note {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+.note h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+.note p {
+  font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.callout {
+  background: var(--accent-tint);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-top: 26px;
+}
+.vpn-prep { max-width: 660px; margin-inline: auto; text-align: left; }
+.callout-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.callout p {
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.7;
+}
+footer {
+  padding: 48px 28px 40px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+.foot-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.foot-inner .logo {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 760px) {
+  .top-bar-inner { padding: 8px 18px; font-size: 11px; justify-content: flex-start; }
+  .nav-inner { padding: 0 18px; }
+  .nav-links { gap: 10px; }
+  .nav-link span { display: none; }
+  .hero { padding: 56px 20px 30px; }
+  .quick-nav { padding: 0 20px 30px; justify-content: center; flex-wrap: wrap; }
+  main { padding: 0 20px 72px; }
+  .section { padding: 42px 0; }
+  .step { grid-template-columns: 38px 1fr; gap: 12px; }
+  .note-grid { grid-template-columns: 1fr; }
+}
+
+.guide-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 350px); align-items: start; gap: 28px; margin-top: 12px; }
+.guide-row p + p { margin-top: 12px; }
+.guide-image img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 12px; }
+.guide-image figcaption { color: var(--ink-mute); font-size: 13px; line-height: 1.6; margin-top: 8px; }
+.guide-image a { display: block; }
+.step-body { min-width: 0; }
+@media (max-width: 760px) {
+  .guide-row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .guide-image { width: min(100%, 430px); margin: 0 auto; }
+  .step { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; }
+  .step .guide-row { grid-column: 1 / -1; }
+  .step .small-heading { align-self: center; }
+  .step .small-heading h3 { margin-bottom: 0; }
+}
+@media (min-width: 761px) {
+  .step .guide-row { grid-column: 2; margin-top: -8px; }
+}
+.guide-image img.store-account-shot { width: auto; max-width: 100%; height: 290px; margin-inline: auto; }
+.app-entry { margin-top: 28px; }
+.guide-row{grid-template-columns:minmax(0,1fr) minmax(0,420px);align-items:center}.guide-image a{padding:4px;cursor:zoom-in}.guide-image img{border-radius:8px}.hero-sub{max-width:650px}.inline-link{text-decoration:underline;text-underline-offset:3px}.quick-nav a:focus-visible,a:focus-visible{outline:3px solid #1974c4;outline-offset:3px}q{quotes:"“" "”"}.viewer{margin:auto;border:0;border-radius:12px;padding:12px;max-width:95vw;max-height:93vh}.viewer::backdrop{background:#101a29c9}.viewer img{display:block;max-width:88vw;max-height:74vh;object-fit:contain}.viewer button{display:block;margin:0 0 10px auto;padding:7px 15px;color:var(--ink);background:#f3f5f7;border:1px solid #cad1d8;border-radius:7px;font:inherit;cursor:pointer}@media(max-width:760px){.guide-row{grid-template-columns:1fr}.guide-image{width:min(100%,560px)}}
+</style>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://yiwuhire.com/instagram-guide.html">
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <span class="top-bar-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    </span>
+    <span>This guide covers common account registration and sign-in steps. Follow the platform’s rules and applicable local laws.</span>
+  </div>
+</div>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo"><span class="logo-dot"></span>Cross-Border Resource Hub</a>
+    <div class="nav-links">
+      <a href="/setup.html" aria-label="Setup guides" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span>Setup guides</span>
+      </a>
+      <a href="/" aria-label="Back to home" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>Back to home</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero"><div class="hero-logo"><img src="/assets/logos/instagram.png" alt="Instagram"></div><h1>How to create an Instagram account</h1><p class="hero-sub"><strong>We recommend signing up in the Instagram mobile app.</strong> Have a Gmail or Outlook inbox ready so you can read the confirmation email.</p><p class="hero-sub">Need an email address first? Follow the <a class="inline-link" href="/gmail-guide.html">Gmail sign-up guide</a> or the <a class="inline-link" href="/outlook-guide.html">Outlook sign-up guide</a>.</p></header>
+<div class="quick-nav" aria-label="On this page"><a href="#download">Get the app</a><a href="#register">Sign up in the app</a><a href="#phone">Add a phone number</a><a href="#sms">Missing SMS</a><a href="#web">Browser sign-up</a></div>
+<main><section class="section" id="download"><h2>Download the app</h2><p class="section-desc">Choose your phone below. If Instagram is already installed, skip to sign-up.</p><div class="steps">
+<article class="step"><span class="step-num">01</span><div class="step-body small-heading"><h3>iPhone: get Instagram from the App Store</h3></div><div class="guide-row"><div class="step-body"><p>Open the <a class="inline-link" href="https://apps.apple.com/us/app/instagram/id389801252">Instagram App Store listing</a>. Check that the developer is <strong>Instagram, Inc.</strong>, then tap <strong>Get</strong> or the cloud icon. When the download finishes, tap <strong>Open</strong>.</p><p>If Instagram is unavailable in your storefront and you use a US Apple ID, switch accounts in the App Store. Leave your iCloud account signed in. See <a class="inline-link" href="/shadowrocket-apple-id.html">the US Apple ID guide</a> for the storefront steps.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/ios.webp" aria-label="Enlarge figure 1"><img src="/assets/instagram-guide/ios.webp" width="1120" height="908" alt="Check the developer before downloading." loading="lazy"></a><figcaption>Figure 1 · Illustration. Check the developer before downloading.</figcaption></figure></div></article>
+<article class="step"><span class="step-num">02</span><div class="step-body small-heading"><h3>Android: install Instagram</h3></div><div class="guide-row"><div class="step-body"><p>Open <a class="inline-link" href="https://play.google.com/store/apps/details?id=com.instagram.android">Instagram on Google Play</a> and tap <strong>Install</strong>. When the button changes to <strong>Open</strong>, tap it to launch the app.</p><p>If your phone has no Play Store, follow <a class="inline-link" href="/android-app-guide.html">How to install international apps on Android</a>, then search for Instagram. Where the store shows the package name, check for <strong>com.instagram.android</strong>.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/android.webp" aria-label="Enlarge figure 2"><img src="/assets/instagram-guide/android.webp" width="1120" height="790" alt="Use the download route available on your phone." loading="lazy"></a><figcaption>Figure 2 · Illustration. Use the download route available on your phone.</figcaption></figure></div></article>
+</div></section>
+<section class="section" id="register"><h2>Sign up with email in the Instagram app</h2><p class="section-desc">Use an inbox you can open on the same phone. The app may ask for your details in a different order.</p><div class="steps">
+<article class="step"><span class="step-num">03</span><div class="step-body small-heading"><h3>Open Instagram and tap Create new account</h3></div><div class="guide-row"><div class="step-body"><p>On the welcome or login screen, tap <strong>Create new account</strong> or <strong>Sign up</strong>.</p><p>Choose the email option if the app asks for a mobile number first. If it shows a single <strong>Mobile number or email</strong> field, enter your email there.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/app-entry.webp" aria-label="Enlarge figure 3"><img src="/assets/instagram-guide/app-entry.webp" width="1120" height="692" alt="Choose the email option to start." loading="lazy"></a><figcaption>Figure 3 · Illustration. Choose the email option to start.</figcaption></figure></div></article>
+<article class="step"><span class="step-num">04</span><div class="step-body small-heading"><h3>Enter your full email address</h3></div><div class="guide-row"><div class="step-body"><p>Type your Gmail or Outlook address, including the part after the @ sign. Check the spelling, then tap <strong>Next</strong>.</p><p>Keep the sign-up screen open while you switch to your email app or web inbox.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/app-email.webp" aria-label="Enlarge figure 4"><img src="/assets/instagram-guide/app-email.webp" width="1120" height="800" alt="Replace the example with your own address." loading="lazy"></a><figcaption>Figure 4 · Illustration. Replace the example with your own address.</figcaption></figure></div></article>
+<article class="step"><span class="step-num">05</span><div class="step-body small-heading"><h3>Confirm your email</h3></div><div class="guide-row"><div class="step-body"><p>Open the newest Instagram confirmation email. If the app asks for a code, enter the emailed digits in Instagram. If it asks you to confirm with a link, use the button in the message.</p><p>No email yet? Check the address on the sign-up screen, search your inbox for Instagram and check spam. If you request another email after the timer expires, use the message from that request.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/mail-code.webp" aria-label="Enlarge figure 5"><img src="/assets/instagram-guide/mail-code.webp" width="1120" height="802" alt="Read the code in your inbox and enter it in Instagram." loading="lazy"></a><figcaption>Figure 5 · Illustration. Read the code in your inbox and enter it in Instagram.</figcaption></figure></div></article>
+<article class="step"><span class="step-num">06</span><div class="step-body small-heading"><h3>Choose a password and username</h3></div><div class="guide-row"><div class="step-body"><p>When prompted, enter a unique password, your birthday and your name. Pick an available username. This is the name other people can find after the @ sign.</p><p>Read the terms, confirm if you agree and finish sign-up. Open your profile and check the username before adding a mobile number.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/app-info.webp" aria-label="Enlarge figure 6"><img src="/assets/instagram-guide/app-info.webp" width="1120" height="908" alt="Your profile shows the username you just chose." loading="lazy"></a><figcaption>Figure 6 · Illustration. Your profile shows the username you just chose.</figcaption></figure></div></article>
+</div></section>
+<section class="section" id="phone"><h2>Add a mobile number</h2><p class="section-desc">A number you keep and an email you can access give you more ways to recover the account.</p><div class="steps">
+<article class="step"><span class="step-num">07</span><div class="step-body small-heading"><h3>Open your account settings</h3></div><div class="guide-row"><div class="step-body"><p>From your Instagram profile, tap your picture at the bottom right, then open the menu at the top right. Look for <strong>Accounts Center</strong>.</p><p>You may see <strong>Meta Account</strong> as Meta rolls out the updated settings. <a class="inline-link" href="https://www.meta.com/account/">About Meta Account</a></p></div><figure class="guide-image"><a href="/assets/instagram-guide/profile-menu.webp" aria-label="Enlarge figure 7"><img src="/assets/instagram-guide/profile-menu.webp" width="1120" height="862" alt="Start in your profile, then open the menu." loading="lazy"></a><figcaption>Figure 7 · Illustration. Start in your profile, then open the menu.</figcaption></figure></div></article>
+<article class="step"><span class="step-num">08</span><div class="step-body small-heading"><h3>Find Contact info</h3></div><div class="guide-row"><div class="step-body"><p>Open <strong>Personal details</strong> or <strong>Profiles and personal details</strong>, then select <strong>Contact info</strong>.</p><p>Choose <strong>Add new contact → Add mobile number</strong>. If your settings already list email addresses and phone numbers, open the relevant contact option there.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/contact.webp" aria-label="Enlarge figure 8"><img src="/assets/instagram-guide/contact.webp" width="1120" height="862" alt="Add the number under account contact details." loading="lazy"></a><figcaption>Figure 8 · Illustration. Add the number under account contact details.</figcaption></figure></div></article>
+<article class="step"><span class="step-num">09</span><div class="step-body small-heading"><h3>Choose the country code and enter the number</h3></div><div class="guide-row"><div class="step-body"><p>Choose the country or region for your own number. For a mainland China number, select <strong>+86</strong> and enter all 11 local digits in the number field. Enter the country code only once.</p><p>If Instagram lists multiple profiles, select the one you just created. Check the number and request the code.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/number.webp" aria-label="Enlarge figure 9"><img src="/assets/instagram-guide/number.webp" width="1120" height="952" alt="The country code and local number may have separate fields." loading="lazy"></a><figcaption>Figure 9 · Illustration. The country code and local number may have separate fields.</figcaption></figure></div></article>
+<article class="step"><span class="step-num">10</span><div class="step-body small-heading"><h3>Enter the SMS code and check the saved number</h3></div><div class="guide-row"><div class="step-body"><p>Open your text messages. Enter the newest code in Instagram, confirm it and return to <strong>Contact info</strong>. Check the last digits of the saved number and keep your recovery email up to date.</p><p>Meta recommends keeping contact details current for recovery. Its published advice does not say that immediately adding a number prevents suspension. If Instagram asks for phone verification during sign-up, follow that prompt. <a class="inline-link" href="https://about.fb.com/news/2021/07/keeping-instagram-safe-and-secure/">Instagram account security guidance</a></p></div><figure class="guide-image"><a href="/assets/instagram-guide/confirm.webp" aria-label="Enlarge figure 10"><img src="/assets/instagram-guide/confirm.webp" width="1120" height="802" alt="Check the saved number against your own." loading="lazy"></a><figcaption>Figure 10 · Illustration. Check the saved number against your own.</figcaption></figure></div></article>
+</div></section>
+<section class="section" id="sms"><h2>If your SMS code does not arrive</h2><p class="section-desc">Use these checks when Instagram asks you to verify a phone number.</p><div class="steps">
+<article class="step"><span class="step-num">11</span><div class="step-body small-heading"><h3>Check the delivery method and your carrier</h3></div><div class="guide-row"><div class="step-body"><p>Check the country code, the last digits and your blocked or spam messages. If Instagram offers WhatsApp under <strong>Try another way</strong> and you already use WhatsApp with that number, you can select it.</p><p>For mainland China SIMs, call your carrier from that SIM. Dial <strong>10010</strong> for China Unicom, <strong>10086</strong> for China Mobile or <strong>10000</strong> for China Telecom. Ask whether incoming international texts, including messages from Hong Kong, Macao and Taiwan, are enabled. Once confirmed, request another code when Instagram allows it. <a class="inline-link" href="https://www.miit.gov.cn/xwfb/mtbd/wzbd/art/2025/art_874dfbd6846849edb74899c7cfb49c1a.html">Official carrier numbers (in Chinese)</a></p></div><figure class="guide-image"><a href="/assets/instagram-guide/carrier.webp" aria-label="Enlarge figure 11"><img src="/assets/instagram-guide/carrier.webp" width="1120" height="734" alt="These service numbers are for mainland China carriers." loading="lazy"></a><figcaption>Figure 11 · Illustration. These service numbers are for mainland China carriers.</figcaption></figure></div></article>
+</div></section>
+<section class="section" id="web"><h2>Use a browser instead</h2><p class="section-desc">If you prefer a computer or cannot install the app, use the official Instagram website. The pictures below show the English sign-up form.</p><div class="steps">
+<article class="step"><span class="step-num">12</span><div class="step-body small-heading"><h3>Enter your email in the first field</h3></div><div class="guide-row"><div class="step-body"><p>Open the <a class="inline-link" href="https://www.instagram.com/accounts/emailsignup/?hl=en">official Instagram sign-up page</a>. Enter your complete Gmail or Outlook address in <strong>Mobile number or email</strong>.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/email.webp" aria-label="Enlarge figure 12"><img src="/assets/instagram-guide/email.webp" width="1192" height="552" alt="The first field accepts your email address." loading="lazy"></a><figcaption>Figure 12 · Web screenshot. The first field accepts your email address.</figcaption></figure></div></article>
+<article class="step"><span class="step-num">13</span><div class="step-body small-heading"><h3>Fill in your account details</h3></div><div class="guide-row"><div class="step-body"><p>Set a unique password, choose your actual birthday and fill in your name. Enter an available username without the @ sign.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/details.webp" aria-label="Enlarge figure 13"><img src="/assets/instagram-guide/details.webp" width="1192" height="928" alt="Password, birthday, name and username in the English web form." loading="lazy"></a><figcaption>Figure 13 · Web screenshot. Password, birthday, name and username in the English web form.</figcaption></figure></div></article>
+<article class="step"><span class="step-num">14</span><div class="step-body small-heading"><h3>Submit and verify your email</h3></div><div class="guide-row"><div class="step-body"><p>Check the email address once more. Read the terms and tap <strong>Submit</strong> if you agree. Open the confirmation email and follow the prompt to enter its code or confirm using its link.</p><p>Once you can open your profile, sign in to the same account in the app to add your mobile number.</p></div><figure class="guide-image"><a href="/assets/instagram-guide/terms.webp" aria-label="Enlarge figure 14"><img src="/assets/instagram-guide/terms.webp" width="1192" height="504" alt="The Submit button appears below the terms." loading="lazy"></a><figcaption>Figure 14 · Web screenshot. The Submit button appears below the terms.</figcaption></figure></div></article>
+</div></section>
+</main>
+<footer>
+  <div class="foot-inner">
+    <div class="logo"><span class="logo-dot"></span>Cross-Border Resource Hub</div>
+    <div>© 2026 yiwuhire.com · ACCOUNT GUIDE</div>
+  </div>
+</footer><dialog class="viewer" aria-label="Enlarged image"><button type="button" autofocus>Close</button><img alt=""></dialog>
+<script>
+const viewer = document.querySelector('.viewer');
+for (const anchor of document.querySelectorAll('.guide-image a')) {
+  anchor.addEventListener('click', event => {
+    if (!viewer.showModal || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    const image = viewer.querySelector('img');
+    image.src = anchor.querySelector('img').src;
+    image.alt = anchor.querySelector('img').alt;
+    viewer.showModal();
+  });
+}
+viewer.querySelector('button').addEventListener('click', () => viewer.close());
+viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
+const nav = document.querySelector('#nav');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled',window.scrollY > 8), {passive:true});
+</script>
+
+</body>
+</html>

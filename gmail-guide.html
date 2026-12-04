@@ -301,6 +301,9 @@ main {
   padding: 18px 22px;
   margin-top: 26px;
 }
+.app-first { max-width: 660px; margin-inline: auto; text-align: left; }
+.app-first p:first-child { font-size: clamp(18px, 3vw, 23px); color: var(--ink); line-height: 1.45; }
+.app-first p + p { margin-top: 6px; }
 .vpn-prep { max-width: 660px; margin-inline: auto; text-align: left; }
 .callout-label {
   font-family: var(--font-mono);
@@ -410,13 +413,16 @@ footer {
   </div>
   <div class="hero-eyebrow">ACCOUNT GUIDE</div>
   <h1>How to create a Gmail account</h1>
-  <p class="hero-sub">You can create a Gmail account in three places: <strong>a desktop browser, a mobile browser or the mobile app</strong>. In a browser, go straight to the <a class="inline-link" href="#register">web sign-up instructions</a>. To use the app, download it as described below, then create the account on your phone.</p>
+  <aside class="callout app-first" aria-label="Recommended sign-up method">
+    <p><strong>Use the Gmail app on your phone to create your account. Avoid signing up on a computer.</strong></p>
+    <p>If Gmail is already installed, <a class="inline-link" href="#iphone">start with the in-app instructions</a>. Otherwise, <a class="inline-link" href="#download">download Gmail for iPhone or Android</a>.</p>
+  </aside>
   <aside class="callout vpn-prep" aria-label="Before you sign up">
-    <p><strong>Connect to a VPN before you start.</strong> If you’re following this guide in mainland China, install and turn on a VPN on the phone or computer you’ll use. Check that Google’s sign-in page opens. If you still need to set up a VPN, see <a class="inline-link" href="/airport-guide.html">How to buy and use a VPN proxy service</a>.</p>
+    <p><strong>Connect to a VPN before you start.</strong> If you’re following this guide in mainland China, install and turn on a VPN on the phone you’ll use. Check that Google’s sign-in page opens. If you still need to set up a VPN, see <a class="inline-link" href="/airport-guide.html">How to buy and use a VPN proxy service</a>.</p>
   </aside>
 </header>
 
-<div class="quick-nav" aria-label="On this page"><a href="#download">Download the app</a><a href="#iphone">Sign up in the app</a><a href="#register">Sign up in a browser</a><a href="#verification">Complete verification</a><a href="#inbox">Send and receive your first email</a></div>
+<div class="quick-nav" aria-label="On this page"><a href="#download">Download the app</a><a href="#iphone">Sign up in the app</a><a href="#register">Mobile browser fallback</a><a href="#verification">Complete verification</a><a href="#inbox">Send and receive your first email</a></div>
 <main>
 <section class="section" id="download">
   <h2>Download the app</h2>
@@ -478,9 +484,9 @@ footer {
   </div>
 </section>
 
-<section class="section" id="register"><div class="section-label">Part 01</div><h2>Create a Gmail account in a desktop or mobile browser</h2><p class="section-desc">The name, birthday and address in the screenshots are examples. Enter your own details when you sign up.</p><div class="steps">
+<section class="section" id="register"><div class="section-label">Part 01</div><h2>Use a mobile browser if the app cannot create an account</h2><p class="section-desc">The name, birthday and address in the screenshots are examples. Enter your own details when you sign up.</p><div class="steps">
 <div class="step"><span class="step-num">01</span><div class="step-body small-heading"><h3>Open Google and select Create account</h3></div><div class="guide-row"><div class="step-body">
-<p>In your phone’s browser or on a computer, open <a class="inline-link" href="https://accounts.google.com/signin?hl=en">Google’s sign-in page</a>. If this is your first account, leave the email field blank and select <strong>Create account</strong>, marked in red in the screenshot.</p>
+<p>In your phone’s browser, open <a class="inline-link" href="https://accounts.google.com/signin?hl=en">Google’s sign-in page</a>. If this is your first account, leave the email field blank and select <strong>Create account</strong>, marked in red in the screenshot.</p>
 <p>If Google asks who the account is for, choose <strong>For my personal use</strong>. If the screen already asks for your name, go to the next step.</p>
 </div><figure class="guide-image"><a href="/assets/youtube-guide/first.png" aria-label="Enlarge the Google sign-in screen showing Create account"><img src="/assets/youtube-guide/first.png" width="430" height="451" loading="lazy" alt="A red box marks Create account in the lower left of the Google sign-in screen."></a><figcaption>Figure 1. A red box marks Create account in the lower left of the Google sign-in screen.</figcaption></figure></div></div>
 <div class="step" id="account-details" style="scroll-margin-top:78px"><span class="step-num">02</span><div class="step-body small-heading"><h3>Enter your name</h3></div><div class="guide-row"><div class="step-body">
