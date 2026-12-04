@@ -376,6 +376,22 @@ footer {
 }
 .guide-image img.store-account-shot { width: auto; max-width: 100%; height: 290px; margin-inline: auto; }
 .app-entry { margin-top: 28px; }
+
+/* Step-by-step Gmail mobile guide */
+#iphone {color-scheme:light}
+#iphone > h3 {font-size:clamp(20px,3vw,26px);margin:30px 0 12px}
+.gmail-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.gmail-screen {min-width:0;display:flex;flex-direction:column;border:1px solid #dce2e8;border-radius:15px;padding:20px;background:#fff;color:#202124}
+.gmail-screen h4 {font-size:18px;line-height:1.45}
+.gmail-screen h4 span {font:600 13px ui-monospace,monospace;color:#165a96;background:#eff6fc;padding:4px 7px;border-radius:6px;vertical-align:2px}
+.gmail-screen p,.gmail-credit {font-size:15px;line-height:1.75;margin:9px 0 14px;color:#444a50}
+.gmail-figures {display:grid;gap:12px;margin-top:4px}
+.gmail-figures figure {margin:0;min-width:0}
+.gmail-figures a {display:flex;justify-content:center;align-items:center;background:white;border:1px solid #e2e6ea;border-radius:9px;padding:8px;cursor:zoom-in}
+.gmail-figures img {display:block;width:auto;max-width:100%;height:auto;max-height:335px;object-fit:contain;background:white}
+.gmail-figures figcaption {font-size:13px;color:#53606b;line-height:1.55;margin-top:5px}
+.gmail-credit {font-size:13px;margin-top:20px}
+@media(max-width:670px){.gmail-grid{grid-template-columns:minmax(0,1fr);gap:13px}.gmail-screen{padding:16px}.gmail-figures img{max-height:390px}}
 </style>
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://yiwuhire.com/gmail-guide.html">
@@ -465,24 +481,18 @@ footer {
     </div>
   </div>
 </section>
-<section class="section" id="iphone">
-  <h2>Create a Gmail account in the mobile app</h2>
-  <div class="guide-row app-entry">
-    <div class="step-body">
-      <h3>1. Find the sign-up option in Gmail</h3>
-      <p>Open Gmail. On the welcome screen, tap Sign in or Add an email address, then choose Google from the list of providers. If you see an inbox, tap the profile picture in the upper right, select Add another account and choose Google.</p>
-    </div>
-    <figure class="guide-image">
-      <a href="/en/assets/guides/gmail-iphone-entry.svg"><img src="/en/assets/guides/gmail-iphone-entry.svg" width="380" height="310" loading="lazy" alt="Sign in or tap your profile picture, choose Google when adding an account, then select Create account and For my personal use"></a>
-      <figcaption>This example shows Gmail on iPhone. Button labels may vary slightly by version.</figcaption>
-    </figure>
-  </div>
-  <div class="step-body app-entry">
-    <h3>2. Fill in your details and check your account in the app</h3>
-    <p>On the Google sign-in screen, tap Create account and choose For my personal use if the account is for you. Enter your name and birthday, choose a Gmail address, set a password and complete any verification Google requests. See the <a class="inline-link" href="#account-details">illustrated account setup steps</a> below. If the app doesn’t offer sign-up, open <a class="inline-link" href="https://accounts.google.com/signup">Google’s sign-up page</a> in your mobile browser, create the account, then return to the app and select it.</p>
-    <p>Back in Gmail, tap the profile picture in the upper right, check your new @gmail.com address and open your inbox.</p>
-  </div>
-</section>
+<section class="section" id="iphone"><h2>Create a Gmail account in the mobile app</h2>
+<p class="section-desc">Open Gmail on your phone. Start with the screen you see below. Both routes lead to Google’s account form. Tap any image for a larger view.</p><h3>Start with the screen on your phone</h3><div class="gmail-grid"><article class="gmail-screen"><h4><span>A</span> First launch: tap Sign in</h4><p>At the bottom of the Gmail welcome screen, tap <strong>Sign in</strong>. If your version opens with <strong>Add an email address</strong>, tap that and continue to Choose Google below.</p><div class="gmail-figures"><figure><a href="assets/gmail-app/welcome.webp" aria-label="Enlarge image"><img src="assets/gmail-app/welcome.webp" width="370" height="658" loading="lazy" alt="Earlier iPhone interface. The red circle marks Sign in at the bottom."></a><figcaption>Earlier iPhone interface. The red circle marks Sign in at the bottom.</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>B</span> Already using Gmail? Open the account menu</h4><p>Tap the <strong>profile picture</strong> on the right of the inbox search bar. In the account menu, tap <strong>Add another account</strong>.</p><div class="gmail-figures"><figure><a href="assets/gmail-app/profile.webp" aria-label="Enlarge image"><img src="assets/gmail-app/profile.webp" width="432" height="133" loading="lazy" alt="1. Tap the circled profile picture."></a><figcaption>1. Tap the circled profile picture.</figcaption></figure><figure><a href="assets/gmail-app/add-account.webp" aria-label="Enlarge image"><img src="assets/gmail-app/add-account.webp" width="415" height="248" loading="lazy" alt="2. Choose Add another account in the menu."></a><figcaption>2. Choose Add another account in the menu.</figcaption></figure></div></article>
+</div><h3>Create your personal Gmail account</h3><div class="gmail-grid"><article class="gmail-screen"><h4><span>01</span> Choose Google</h4><p>In <strong>Add account</strong> or <strong>Set up email</strong>, tap <strong>Google</strong>, next to the multicolored G. If iOS asks whether Gmail can use google.com to sign in, tap Continue.</p><div class="gmail-figures"><figure><a href="assets/gmail-app/provider.webp" aria-label="Enlarge image"><img src="assets/gmail-app/provider.webp" width="359" height="359" loading="lazy" alt="The arrow marks Google in the provider list."></a><figcaption>The arrow marks Google in the provider list.</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>02</span> Tap Create account on the sign-in screen</h4><p>Leave <strong>Email or phone</strong> empty and tap <strong>Create account</strong>. If asked who the account is for, choose personal use. If the name form opens immediately, continue there.</p><div class="gmail-figures"><figure><a href="assets/gmail-app/create.webp" aria-label="Enlarge image"><img src="assets/gmail-app/create.webp" width="850" height="913" loading="lazy" alt="Create account is the text button on the lower left."></a><figcaption>Create account is the text button on the lower left.</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>03</span> Enter your name</h4><p>Use the <strong>First name</strong> and <strong>Last name</strong> labels to put each part of your name in the correct field. Optional fields can be left blank. Tap Next.</p><div class="gmail-figures"><figure><a href="assets/gmail-app/name.webp" aria-label="Enlarge image"><img src="assets/gmail-app/name.webp" width="850" height="1105" loading="lazy" alt="Use the field labels. You will choose your email address later."></a><figcaption>Use the field labels. You will choose your email address later.</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>04</span> Fill in your birthday and gender</h4><p>Enter your actual birthday using the labels for month, day and year. Open Gender, choose an option and tap Next. The date order varies by language.</p><div class="gmail-figures"><figure><a href="assets/gmail-app/birthday.webp" aria-label="Enlarge image"><img src="assets/gmail-app/birthday.webp" width="850" height="1064" loading="lazy" alt="Month and gender are selectors. The date shown is an example."></a><figcaption>Month and gender are selectors. The date shown is an example.</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>05</span> Choose your Gmail address</h4><p>If offered suggested addresses, select one or choose to create your own. If you see the <strong>Username</strong> field right away, type your preferred name. When @gmail.com is printed beside the field, enter only the part before it. Try another name if yours is taken.</p><div class="gmail-figures"><figure><a href="assets/gmail-app/address.webp" aria-label="Enlarge image"><img src="assets/gmail-app/address.webp" width="850" height="939" loading="lazy" alt="Keep the full address you choose, including @gmail.com."></a><figcaption>Keep the full address you choose, including @gmail.com.</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>06</span> Set and confirm your password</h4><p>Enter a unique password in <strong>Password</strong> and type it again in <strong>Confirm</strong>. Tap Next and save your address and password in your password manager.</p><div class="gmail-figures"><figure><a href="assets/gmail-app/password.webp" aria-label="Enlarge image"><img src="assets/gmail-app/password.webp" width="850" height="1238" loading="lazy" alt="Enter the same password in both fields."></a><figcaption>Enter the same password in both fields.</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>07</span> Complete verification if Google asks</h4><p>If Google offers SMS verification, check the country code and number, request the text and enter its digits back in the Google form. Follow any different verification prompt you receive. If no challenge appears, continue. Review your account information and accept the terms if you agree.</p><div class="gmail-figures"><figure><a href="assets/gmail-app/verify.webp" aria-label="Enlarge image"><img src="assets/gmail-app/verify.webp" width="960" height="764" loading="lazy" alt="SMS illustration. The sample digits are placeholders; use the code from your own message."></a><figcaption>SMS illustration. The sample digits are placeholders; use the code from your own message.</figcaption></figure></div></article>
+<article class="gmail-screen"><h4><span>08</span> Return to Gmail and check the new inbox</h4><p>Back in Gmail, tap your picture and check the full address of the selected account. If it is missing, use Add another account → Google and sign in with the address you just created. Tap <strong>Compose</strong> or the pencil icon, send a test message to another inbox you own and reply from there.</p><div class="gmail-figures"><figure><a href="assets/gmail-app/inbox.webp" aria-label="Enlarge image"><img src="assets/gmail-app/inbox.webp" width="430" height="854" loading="lazy" alt="Google’s inbox illustration. Switch accounts at the top or compose using the pencil at the lower right."></a><figcaption>Google’s inbox illustration. Switch accounts at the top or compose using the pencil at the lower right.</figcaption></figure></div></article>
+</div><p class="gmail-credit">Image sources: the welcome screen and provider list are from <a class="inline-link" href="https://it.sonoma.edu/kb/email-calendar/gmail-setup-ios">Sonoma State University’s iOS guide</a>; the account menu and inbox views are from <a class="inline-link" href="https://support.google.com/mail/answer/6078445?co=GENIE.Platform%3DiOS&amp;hl=en">Google’s Gmail walkthrough</a>; the sign-up form images were captured from Google’s mobile-sized registration page.</p></section>
 
 <section class="section" id="register"><div class="section-label">Part 01</div><h2>Use a mobile browser if the app cannot create an account</h2><p class="section-desc">The name, birthday and address in the screenshots are examples. Enter your own details when you sign up.</p><div class="steps">
 <div class="step"><span class="step-num">01</span><div class="step-body small-heading"><h3>Open Google and select Create account</h3></div><div class="guide-row"><div class="step-body">
